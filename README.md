@@ -337,6 +337,7 @@ Model selection starts with [general-purpose LLM capabilities and evaluation tra
 - <a href="https://readdy.ai/" target="_blank">Readdy</a> - AI-driven design platform that creates production-ready UI and outputs code.
 - <a href="https://www.trickle.so/" target="_blank">Trickle</a> - AI app-building platform whose Magic Canvas workspace builds and deploys full-stack apps and AI agents with a built-in database.
 - <a href="https://www.fine.dev/" target="_blank">Fine</a> - AI-driven full-stack development platform that generates, deploys and manages SaaS applications.
+- <a href="https://greta.sh/" target="_blank">Greta</a> - AI app builder from Quest Labs that turns a chat description into a full-stack app with database, auth and access rules, then deploys it to a live URL.
 
 <a id="section-developer-platforms"></a>
 
