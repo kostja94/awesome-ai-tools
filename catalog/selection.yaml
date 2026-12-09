@@ -20,7 +20,17 @@ sections:
   - registry_id: glm
   - registry_id: hunyuan
   - registry_id: minimax-model
-  - registry_id: luminous
+  - registry_id: amazon-nova
+  - registry_id: amazon-ergo
+  - registry_id: bytedance-seed-model
+  - registry_id: baidu-ernie-model
+  - registry_id: cohere-command
+  - registry_id: deepswe
+  - registry_id: skywork-swe
+  - registry_id: lingma-swe-gpt
+  - registry_id: cognition-swe
+  - registry_id: cursor-composer
+  - registry_id: codestral
 - id: image-models
   title: Image Models
   group_id: models
@@ -41,6 +51,10 @@ sections:
   - registry_id: luma-photon
   - registry_id: hidream
   - registry_id: reve-model
+  - registry_id: aurora-image
+  - registry_id: amazon-nova-canvas
+  - registry_id: z-image
+  - registry_id: bria-fibo
 - id: video-models
   title: Video Models
   group_id: models
@@ -56,6 +70,8 @@ sections:
   - registry_id: hunyuan-video
   - registry_id: vidu-model
   - registry_id: mochi
+  - registry_id: world-labs-atlas
+  - registry_id: happywan
 - id: speech-models
   title: Speech Models
   group_id: models
@@ -70,6 +86,10 @@ sections:
   - registry_id: hume-octave
   - registry_id: inworld-tts
   - registry_id: zyphra-zonos
+  - registry_id: cosyvoice
+  - registry_id: chatterbox
+  - registry_id: amazon-nova-sonic
+  - registry_id: deepgram-flux
 - id: music-models
   title: Music Models
   group_id: models
@@ -77,6 +97,10 @@ sections:
   items:
   - registry_id: lyria
   - registry_id: musicgen
+  - registry_id: ace-step
+  - registry_id: elevenlabs-music
+  - registry_id: minimax-music-2-5
+  - registry_id: stable-audio-model
 - id: spatial-models
   title: 3D & Spatial Models
   group_id: models
@@ -84,7 +108,9 @@ sections:
   items:
   - registry_id: hunyuan3d
   - registry_id: rodin
-  - registry_id: magic3d
+  - registry_id: hy-world
+  - registry_id: trellis
+  - registry_id: tripo
 - id: agent-platforms
   title: Agent Frameworks & Infrastructure
   group_id: agents
@@ -129,17 +155,19 @@ sections:
   - registry_id: mcp-run
   - registry_id: promptql
   - registry_id: anon
-  - registry_id: gensx
   - registry_id: praison-ai
   - registry_id: agentstack
   - registry_id: swarms-ai
   - registry_id: raygun
-  - registry_id: metoro
   - registry_id: gradial
   - registry_id: dropzone-ai
-  - registry_id: os-atlas
   - registry_id: fireproof
   - registry_id: bytebot
+  - registry_id: ora-platform
+  - registry_id: deepseek-harness
+  - registry_id: cursor-origin
+  - registry_id: catpaw-managed-agents
+  - registry_id: cloudflare-browser-run
 - id: agent-payments-identity
   title: Agent Payments & Identity
   group_id: agents
@@ -167,7 +195,6 @@ sections:
   - registry_id: coval
   - registry_id: cekura
   - registry_id: hamming
-  - registry_id: canonical-ai
 - id: agent-builders
   title: Agent Development Platforms
   group_id: agents
@@ -187,7 +214,6 @@ sections:
   - registry_id: happyrobot
   - registry_id: thoughtly
   - registry_id: syllable
-  - registry_id: trillet
 - id: llm-frameworks
   title: LLM & Agent Frameworks
   group_id: agents
@@ -220,6 +246,7 @@ sections:
   - registry_id: augment-code
   - registry_id: moderne
   - registry_id: cleric
+  - registry_id: zed-delta
 - id: app-builders
   title: App Builders
   group_id: coding
@@ -232,7 +259,6 @@ sections:
   - registry_id: stitch
   - registry_id: durable
   - registry_id: readdy
-  - registry_id: trickle
   - registry_id: fine
     include_inactive_reason: Historical catalog entry; lifecycle status is displayed, not a claim of current availability.
 - id: developer-platforms
@@ -259,7 +285,6 @@ sections:
   - registry_id: fotor
   - registry_id: pixlr
   - registry_id: photoroom
-  - registry_id: craiyon
   - registry_id: clipdrop
   - registry_id: nightcafe-studio
   - registry_id: openart
@@ -270,14 +295,11 @@ sections:
   - registry_id: airbrush
   - registry_id: headshotpro
   - registry_id: aragon
-  - registry_id: gencraft
   - registry_id: vizcom
   - registry_id: spellbrush
-  - registry_id: basedlabs
   - registry_id: vivago-ai
   - registry_id: kive
   - registry_id: zmo
-  - registry_id: nyxai
   - registry_id: phota-labs
   - registry_id: gendo
   - registry_id: momo
@@ -291,15 +313,12 @@ sections:
   - registry_id: lovart
   - registry_id: uizard
   - registry_id: relume
-  - registry_id: visily
   - registry_id: designs-ai
-  - registry_id: codedesign
   - registry_id: wegic
   - registry_id: ux-pilot
-  - registry_id: my-map-ai
-  - registry_id: molypix
   - registry_id: voicepanel
   - registry_id: pomelli
+  - registry_id: canva-cora
 - id: creative-workflows
   title: Multimodal Creation
   group_id: image-design
@@ -308,9 +327,7 @@ sections:
   - registry_id: simplified
   - registry_id: text-cortex-ai
   - registry_id: glif
-  - registry_id: hypotenuse
   - registry_id: contents
-  - registry_id: reccloud
 - id: video-generation-editing
   title: Video Generation & Editing
   group_id: video-film
@@ -329,7 +346,6 @@ sections:
   - registry_id: d-id
   - registry_id: videoleap
   - registry_id: captions
-  - registry_id: fliki
   - registry_id: submagic
   - registry_id: pictory
   - registry_id: flexclip
@@ -342,24 +358,20 @@ sections:
   - registry_id: tavus
   - registry_id: creatify
   - registry_id: arcads
-  - registry_id: screen-studio
   - registry_id: arcade
-  - registry_id: goenhance
   - registry_id: topview
-  - registry_id: jogg
   - registry_id: argil
-  - registry_id: vidau
-  - registry_id: vmeg
   - registry_id: moments-lab
-  - registry_id: gling
   - registry_id: capsule
   - registry_id: rephrase-ai
   - registry_id: revid
   - registry_id: rotor-videos
-  - registry_id: autoshorts-ai
   - registry_id: async
-  - registry_id: cursorful
-  - registry_id: animon
+  - registry_id: hyperframes
+  - registry_id: remotion
+  - registry_id: revideo
+  - registry_id: motion-canvas
+  - registry_id: shotstack
 - id: filmmaking-localization
   title: Filmmaking & Localization
   group_id: video-film
@@ -378,16 +390,13 @@ sections:
   - registry_id: dramawave
   - registry_id: netshort
   - registry_id: melolo
-  - registry_id: wavel
   - registry_id: sereal
   - registry_id: unireel
   - registry_id: storeel
   - registry_id: freereels
   - registry_id: flickreels
   - registry_id: heitech-hei-io
-  - registry_id: solo
   - registry_id: utopia-studios
-  - registry_id: escape
 - id: speech-applications
   title: Speech & Transcription Applications
   group_id: voice-audio
@@ -411,7 +420,6 @@ sections:
   - registry_id: dialpad
   - registry_id: wispr-flow
   - registry_id: plaud
-  - registry_id: superwhisper
   - registry_id: turboscribe
   - registry_id: polyai
   - registry_id: delphi
@@ -425,6 +433,8 @@ sections:
   - registry_id: clipto-ai
   - registry_id: willow-voice
   - registry_id: autio
+  - registry_id: mistral-voice-agents
+  - registry_id: deepl-voice
 - id: music-podcasts
   title: Music, Audio & Podcasts
   group_id: voice-audio
@@ -447,21 +457,12 @@ sections:
   - registry_id: musicfy
   - registry_id: loudly
   - registry_id: simplecast
-  - registry_id: rss-com
-  - registry_id: fireside
-  - registry_id: snipd
   - registry_id: wombo-ai
   - registry_id: altered
-  - registry_id: musico
   - registry_id: aimi
-  - registry_id: podwise
   - registry_id: wondera
   - registry_id: mozartai
-  - registry_id: tunee
-  - registry_id: mix-audio-agent
-  - registry_id: midi-agent
   - registry_id: rct-studio
-  - registry_id: youai
 - id: search-applications
   title: AI Search Applications
   group_id: search-web-data
@@ -472,7 +473,6 @@ sections:
   - registry_id: consensus
   - registry_id: iask
   - registry_id: andi
-  - registry_id: komo
   - registry_id: yep
 - id: search-api-services
   title: Standalone Web Search APIs
@@ -484,7 +484,6 @@ sections:
   - registry_id: you-com
   - registry_id: bocha
   - registry_id: parallel
-  - registry_id: search1-api
   - registry_id: brave-search-api
   - registry_id: glm-web-search
   - registry_id: keenable
@@ -503,7 +502,6 @@ sections:
   group_title: Search & Web Data
   items:
   - registry_id: serpapi
-  - registry_id: serper
 - id: model-search-tools
   title: Model-Hosted Web Search Tools
   group_id: search-web-data
@@ -540,6 +538,7 @@ sections:
   - registry_id: perplexity-comet
   - registry_id: dia-browser
   - registry_id: strawberrybrowser
+  - registry_id: fellou
 - id: browser-infrastructure
   title: Browser Automation & Infrastructure
   group_id: search-web-data
@@ -549,7 +548,6 @@ sections:
   - registry_id: browserbase
   - registry_id: browserless
   - registry_id: lightpanda
-  - registry_id: outcrawl
 - id: cloud-infrastructure
   title: Cloud & Model Infrastructure
   group_id: data-cloud
@@ -580,8 +578,6 @@ sections:
   - registry_id: daytona
   - registry_id: inngest
   - registry_id: webcontainers
-  - registry_id: scrapybara
-  - registry_id: novita-ai
   - registry_id: platform-sh
   - registry_id: gmi-cloud
   - registry_id: hyperstack
@@ -589,7 +585,6 @@ sections:
   - registry_id: verda-formerly-datacrunch
   - registry_id: jarvis-labs
   - registry_id: leadergpu
-  - registry_id: irender
   - registry_id: algolia
   - registry_id: jina-ai
     include_inactive_reason: Historical catalog entry; lifecycle status is displayed, not a claim of current availability.
@@ -632,9 +627,6 @@ sections:
   - registry_id: informix
   - registry_id: tonic-ai
   - registry_id: mostly-ai
-  - registry_id: morph
-  - registry_id: kater
-  - registry_id: datasquirrel
   - registry_id: datachat
   - registry_id: vizly
   - registry_id: coactive
@@ -643,6 +635,8 @@ sections:
   - registry_id: aindo
   - registry_id: david-ai
   - registry_id: paradigm
+  - registry_id: databricks-genie-code
+  - registry_id: bigquery-data-engineering-agent
 - id: model-access
   title: Model Access & Routing
   group_id: data-cloud
@@ -662,12 +656,14 @@ sections:
   items:
   - registry_id: hugging-face-hub
   - registry_id: civitai
+  - registry_id: modelscope
 - id: model-runtime-tools
   title: Model Runtime Tools
   group_id: data-cloud
   group_title: Data & AI Infrastructure
   items:
   - registry_id: lm-studio
+  - registry_id: ollama
 - id: documents-knowledge
   title: Documents & Knowledge
   group_id: productivity-knowledge
@@ -682,8 +678,6 @@ sections:
   - registry_id: scribe
   - registry_id: updf
   - registry_id: mem
-  - registry_id: feather
-  - registry_id: stenography
 - id: productivity-automation
   title: Productivity & Automation
   group_id: productivity-knowledge
@@ -708,13 +702,14 @@ sections:
   - registry_id: cal
   - registry_id: quip
   - registry_id: tally
-  - registry_id: pig
   - registry_id: flowith
-  - registry_id: induced
-    include_inactive_reason: Historical catalog entry; lifecycle status is displayed, not a claim of current availability.
-  - registry_id: dasis
   - registry_id: airtime
   - registry_id: mana
+  - registry_id: copilot-cowork
+  - registry_id: notion-custom-agents
+  - registry_id: openai-workspace-agents
+  - registry_id: doubao-work
+  - registry_id: qwen-work
 - id: enterprise-assistants
   title: Enterprise Assistants
   group_id: productivity-knowledge
@@ -751,13 +746,7 @@ sections:
   - registry_id: recall-ai
   - registry_id: claap
   - registry_id: grain
-  - registry_id: jamie
   - registry_id: cogram
-  - registry_id: noty-ai
-  - registry_id: leexi
-  - registry_id: paxo
-  - registry_id: fieldy
-  - registry_id: myminutes
   - registry_id: adot
 - id: marketing-content
   title: Marketing & Content
@@ -768,16 +757,13 @@ sections:
   - registry_id: gptzero
   - registry_id: writesonic
   - registry_id: weglot
-  - registry_id: originality-ai
   - registry_id: anyword
-  - registry_id: clearscope
   - registry_id: frase
   - registry_id: undetectable-ai
   - registry_id: beacons
   - registry_id: scrunch-ai
   - registry_id: airops
   - registry_id: pepper-content
-  - registry_id: byword
   - registry_id: regie
   - registry_id: nooks
   - registry_id: hyperbound
@@ -786,11 +772,7 @@ sections:
   - registry_id: bluefish
   - registry_id: evertune
   - registry_id: withdaydream
-  - registry_id: globalseo
   - registry_id: lit-link
-  - registry_id: campsite-bio
-  - registry_id: portaly
-  - registry_id: terrakotta
   - registry_id: digital-first-ai
   - registry_id: anoki
   - registry_id: icon
@@ -798,7 +780,6 @@ sections:
   - registry_id: common-room
   - registry_id: juicebox
   - registry_id: harmonic
-  - registry_id: openvc
   - registry_id: lessie
   - registry_id: clado
 - id: customer-service
@@ -828,7 +809,6 @@ sections:
   - registry_id: voctiv
   - registry_id: marr-labs
   - registry_id: edge-tier
-  - registry_id: smartly-ai
 - id: commerce-shopping
   title: Commerce & Shopping
   group_id: commerce
@@ -844,23 +824,16 @@ sections:
   - registry_id: whering
   - registry_id: acloset
   - registry_id: cladwell
-  - registry_id: indyx
   - registry_id: alta
   - registry_id: faircado
   - registry_id: manifest-ai
   - registry_id: raspberry-ai
   - registry_id: glam-ai
   - registry_id: encore
-  - registry_id: spoken
   - registry_id: phia
   - registry_id: retrofit
-  - registry_id: openwardrobe
-  - registry_id: lookverse
   - registry_id: onton
-  - registry_id: humind
   - registry_id: alhena
-  - registry_id: cherry
-  - registry_id: printgen
 - id: finance-accounting
   title: Finance & Accounting
   group_id: finance
@@ -873,7 +846,6 @@ sections:
   - registry_id: skit-ai
   - registry_id: kastle-ai
   - registry_id: aviary-ai
-  - registry_id: evalyze
 - id: learning-tools
   title: Learning & Teaching
   group_id: education-research
@@ -902,32 +874,26 @@ sections:
   - registry_id: instaread
   - registry_id: solvely
   - registry_id: upstudy
-  - registry_id: mindgrasp
   - registry_id: study-fetch
   - registry_id: scholarcy
   - registry_id: mathgptpro
-  - registry_id: mathgpt
   - registry_id: quanda
-  - registry_id: trancy
-  - registry_id: gliglish
   - registry_id: praktika-ai
   - registry_id: boldvoice
   - registry_id: apeuni
-  - registry_id: penseum
   - registry_id: curipod
   - registry_id: class-companion
-  - registry_id: doctrina-ai
   - registry_id: echolabs
   - registry_id: coconote
-  - registry_id: sobrief
   - registry_id: bohrium
 - id: research-writing
   title: Research & Academic Writing
   group_id: education-research
   group_title: Education & Research
   items:
-  - registry_id: paperguide
-  - registry_id: eduwriter
+  - registry_id: openai-prism
+  - registry_id: paperpal
+  - registry_id: scribbr
 - id: recruiting-careers
   title: Recruiting & Careers
   group_id: hr-recruiting
@@ -944,15 +910,9 @@ sections:
   - registry_id: ribbon
   - registry_id: carv
   - registry_id: joinbrix
-  - registry_id: lightscreen
-  - registry_id: lockedinai
-  - registry_id: sensei-ai
-  - registry_id: verve-ai
   - registry_id: himalayas
-  - registry_id: correlate-ai
   - registry_id: nodeflair
   - registry_id: hello-boss
-  - registry_id: quil
 - id: healthcare
   title: Healthcare
   group_id: healthcare
@@ -972,12 +932,10 @@ sections:
   - registry_id: sonia
   - registry_id: develop-health
   - registry_id: super-dial
-  - registry_id: arini
   - registry_id: hello-patient
   - registry_id: standard-practice
   - registry_id: assort-health
   - registry_id: clarion
-  - registry_id: health-harbor
   - registry_id: magical
 - id: legal
   title: Legal
@@ -989,6 +947,7 @@ sections:
   - registry_id: evenup
   - registry_id: legora
   - registry_id: supio
+  - registry_id: gc-ai
 - id: spatial-3d
   title: 3D & Spatial Tools
   group_id: spatial
@@ -1006,6 +965,7 @@ sections:
   - registry_id: ai-build
   - registry_id: spline
   - registry_id: csm
+  - registry_id: marble
 - id: games-interactive
   title: Games & Interactive Media
   group_id: games
@@ -1020,12 +980,7 @@ sections:
   - registry_id: layer
   - registry_id: modl-ai
   - registry_id: regression-games
-  - registry_id: agentic
-  - registry_id: epoch
   - registry_id: gg-predict
-  - registry_id: incymo
-  - registry_id: oneirocom
-  - registry_id: the-culture-dao
 - id: writing-publishing
   title: Writing & Publishing
   group_id: writing
@@ -1045,28 +1000,10 @@ sections:
   - registry_id: fizzo
   - registry_id: prezent
   - registry_id: squibler
-  - registry_id: audiopen
-  - registry_id: bedtimestory-ai
   - registry_id: compose
-  - registry_id: cleft
   - registry_id: rosebud
-  - registry_id: mindsera
-  - registry_id: go-moonbeam
-  - registry_id: pirr
   - registry_id: presentations-ai
-  - registry_id: slidesgpt-ai
-  - registry_id: storybee
-  - registry_id: storiesforkids-ai
-  - registry_id: storywizard-ai
-  - registry_id: storybooks
-  - registry_id: ai-story-generator
   - registry_id: story-com
-  - registry_id: storybook-ai
-  - registry_id: story-spark
-  - registry_id: fabled-ai
-  - registry_id: child-book
-  - registry_id: scarlett-panda
-  - registry_id: bookbildr
   - registry_id: ainia
   - registry_id: story-lumi
 - id: chat-social
@@ -1084,16 +1021,13 @@ sections:
   - registry_id: spicychat
   - registry_id: crushon
   - registry_id: polybuzz
-  - registry_id: chub-ai
   - registry_id: joyland
   - registry_id: yodayo
+    include_inactive_reason: Rebranded to Moescape AI
   - registry_id: chaton
   - registry_id: novaapp
-  - registry_id: popai
   - registry_id: chatbox
   - registry_id: genie
-  - registry_id: autoresponder-ai
-  - registry_id: bible-chat-ai
 - id: industry-operations
   title: Industry Operations
   group_id: industry-solutions
@@ -1128,16 +1062,15 @@ sections:
   - registry_id: slang-ai
   - registry_id: loman-ai
   - registry_id: avoca
-  - registry_id: sameday-ai
   - registry_id: fleetworks
   - registry_id: plantin
-  - registry_id: celebrateally
 - id: tool-discovery
   title: AI Tool Directories
   group_id: discovery
   group_title: Tool Discovery
   items:
-  - registry_id: generative-ai
+  - registry_id: toolify
+  - registry_id: futurepedia
 - id: deep-research-applications
   title: Deep Research Applications
   group_id: research
@@ -1182,8 +1115,6 @@ sections:
     reference_only: true
     include_inactive_reason: Existing platform lifecycle is shown; this references documented research interfaces, not a fresh
       operating-status assertion.
-  - registry_id: valyu
-    reference_only: true
   - registry_id: perplexity-agent-api
     reference_only: true
   - registry_id: google-gemini-api

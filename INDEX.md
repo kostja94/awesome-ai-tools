@@ -17,14 +17,24 @@ Quick reference index of selected products.
 | [GLM](https://docs.z.ai/) | Language & Search Models | active |
 | [Hunyuan](https://hunyuan.tencent.com/) | Language & Search Models | active |
 | [MiniMax](https://www.minimax.io/) | Language & Search Models | active |
-| [Luminous](https://aleph-alpha.com) | Language & Search Models | active |
+| [Amazon Nova](https://aws.amazon.com/ai/generative-ai/nova/) | Language & Search Models | active |
+| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Language & Search Models | active |
+| [Seed](https://seed.bytedance.com/en/models) | Language & Search Models | active |
+| [ERNIE](https://huggingface.co/baidu) | Language & Search Models | active |
+| [Cohere Command](https://docs.cohere.com/docs/models) | Language & Search Models | active |
+| [DeepSWE](https://huggingface.co/agentica-org/DeepSWE-Preview) | Language & Search Models | active |
+| [Skywork-SWE](https://huggingface.co/Skywork/Skywork-SWE-32B) | Language & Search Models | active |
+| [Lingma SWE-GPT](https://arxiv.org/abs/2411.00622) | Language & Search Models | active |
+| [SWE](https://docs.devin.ai/desktop/models) | Language & Search Models | active |
+| [Cursor Composer](https://cursor.com/composer) | Language & Search Models | active |
+| [Codestral](https://mistral.ai/news/) | Language & Search Models | active |
 | [Midjourney](https://www.midjourney.com/) | Image Models | active |
 | [GPT Image](https://developers.openai.com/api/docs/models/gpt-image-2) | Image Models | active |
-| [Nano Banana](https://aistudio.google.com/models/nano-banana) | Image Models | active |
+| [Nano Banana 2](https://aistudio.google.com/models/nano-banana) | Image Models | active |
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Image Models | active |
 | [Stable Diffusion](https://stability.ai/core-models) | Image Models | active |
 | [FLUX](https://bfl.ai/models/) | Image Models | active |
-| [Seedream](https://seed.bytedance.com/en/tech/seedream3_0) | Image Models | active |
+| [Seedream](https://seed.bytedance.com/en/seedream5_5) | Image Models | active |
 | [Ideogram](https://ideogram.ai/models/4.0/) | Image Models | active |
 | [Qwen Image](https://chat.qwen.ai) | Image Models | active |
 | [Tencent Hunyuan Image](https://hunyuan.tencent.com/image/en) | Image Models | active |
@@ -33,16 +43,22 @@ Quick reference index of selected products.
 | [Luma Photon](https://lumalabs.ai/photon) | Image Models | active |
 | [HiDream](https://hidreamai.com/) | Image Models | active |
 | [Reve](https://reve.com/) | Image Models | active |
-| [Google Veo](https://deepmind.google/technologies/veo/) | Video Models | active |
+| [Aurora](https://x.ai/news/grok-image-generation-release) | Image Models | active |
+| [Amazon Nova Canvas](https://docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html) | Image Models | active |
+| [Z-Image](https://github.com/Tongyi-MAI/Z-Image) | Image Models | active |
+| [Bria FIBO](https://bria.ai/) | Image Models | active |
+| [Veo](https://deepmind.google/models/veo/) | Video Models | active |
 | [Kling](https://kling.ai/) | Video Models | active |
 | [Runway Gen](https://runway.com/) | Video Models | active |
-| [Seedance](https://seed.bytedance.com/en/seedance) | Video Models | active |
+| [Seedance](https://seed.bytedance.com/en/seedance2_5) | Video Models | active |
 | [Luma Ray](https://lumalabs.ai/ray) | Video Models | active |
 | [Pika](https://pika.art/) | Video Models | active |
 | [WAN](https://tongyi.aliyun.com/wanxiang/) | Video Models | active |
 | [Tencent Hunyuan Video](https://aivideo.hunyuan.tencent.com/) | Video Models | active |
 | [Vidu](https://www.vidu.com/) | Video Models | active |
 | [Mochi](https://www.genmo.ai/) | Video Models | active |
+| [World Labs Atlas](https://www.worldlabs.ai/blog/atlas) | Video Models | active |
+| [HappyWan](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happywan) | Video Models | active |
 | [OpenAI Whisper](https://github.com/openai/whisper) | Speech Models | active |
 | [ElevenLabs Scribe](https://elevenlabs.io/speech-to-text) | Speech Models | active |
 | [Google Chirp](https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3) | Speech Models | active |
@@ -52,11 +68,21 @@ Quick reference index of selected products.
 | [Octave](https://dev.hume.ai/voice/docs/text-to-speech-tts/overview) | Speech Models | active |
 | [Inworld TTS](https://docs.inworld.ai/models) | Speech Models | active |
 | [ZONOS](https://www.zyphra.com/models/zonos2) | Speech Models | active |
+| [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) | Speech Models | active |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Speech Models | active |
+| [Amazon Nova Sonic](https://docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html) | Speech Models | active |
+| [Deepgram Flux](https://developers.deepgram.com/docs/models-languages-overview) | Speech Models | active |
 | [Lyria](https://deepmind.google/models/lyria/) | Music Models | active |
 | [MusicGen](https://github.com/facebookresearch/audiocraft) | Music Models | active |
+| [ACE-Step](https://github.com/ACE-Step/ACE-Step) | Music Models | active |
+| [Eleven Music](https://elevenlabs.io/docs/overview/models) | Music Models | active |
+| [MiniMax Music](https://www.minimax.io/audio/music) | Music Models | active |
+| [Stable Audio](https://stability.ai/stable-audio) | Music Models | active |
 | [Hunyuan3D](https://3d.hunyuan.tencent.com/) | 3D & Spatial Models | active |
 | [Rodin](https://hyper3d.ai/) | 3D & Spatial Models | active |
-| [Magic3D](https://deepimagination.cc/Magic3D/) | 3D & Spatial Models | active |
+| [HY-World](https://github.com/Tencent-Hunyuan/HY-World-2.0) | 3D & Spatial Models | active |
+| [TRELLIS](https://github.com/microsoft/TRELLIS.2) | 3D & Spatial Models | active |
+| [Tripo](https://www.tripo3d.ai/) | 3D & Spatial Models | active |
 | [LangGraph](https://www.langchain.com/langgraph) | Agent Frameworks & Infrastructure | active |
 | [CrewAI](https://crewai.com) | Agent Frameworks & Infrastructure | active |
 | [LangSmith](https://www.langchain.com/langsmith-platform) | Agent Frameworks & Infrastructure | active |
@@ -95,17 +121,19 @@ Quick reference index of selected products.
 | [Turbo MCP](https://turbomcp.ai/) | Agent Frameworks & Infrastructure | active |
 | [PromptQL](https://promptql.io) | Agent Frameworks & Infrastructure | active |
 | [Anon](https://anon.com) | Agent Frameworks & Infrastructure | active |
-| [GenSX](https://gensx.com) | Agent Frameworks & Infrastructure | active |
 | [Praison AI](https://praison.ai) | Agent Frameworks & Infrastructure | active |
 | [AgentStack](https://agentstack.sh) | Agent Frameworks & Infrastructure | active |
 | [Swarms.ai](https://www.swarms.ai) | Agent Frameworks & Infrastructure | active |
 | [Raygun](https://raygun.com) | Agent Frameworks & Infrastructure | active |
-| [Metoro](https://metoro.io) | Agent Frameworks & Infrastructure | active |
 | [Gradial](https://gradial.com) | Agent Frameworks & Infrastructure | active |
 | [Dropzone AI](https://www.dropzone.ai) | Agent Frameworks & Infrastructure | active |
-| [OS-Atlas](https://osatlas.github.io) | Agent Frameworks & Infrastructure | active |
 | [Fireproof](https://fireproof.storage) | Agent Frameworks & Infrastructure | active |
 | [Bytebot](https://www.bytebot.ai) | Agent Frameworks & Infrastructure | active |
+| [Ora Platform](https://ora.ai) | Agent Frameworks & Infrastructure | active |
+| [DeepSeek Harness](https://www.deepseek.com/harness/en/) | Agent Frameworks & Infrastructure | active |
+| [Cursor Origin](https://cursor.com/docs/origin) | Agent Frameworks & Infrastructure | active |
+| [CatPaw Managed Agents](https://catpaw.meituan.com/) | Agent Frameworks & Infrastructure | active |
+| [Cloudflare Browser Run](https://developers.cloudflare.com/browser-run/) | Agent Frameworks & Infrastructure | active |
 | [Stripe Agent SDK](https://docs.stripe.com/agents) | Agent Payments & Identity | active |
 | [Auth0](https://auth0.com) | Agent Payments & Identity | active |
 | [Clerk](https://clerk.com) | Agent Payments & Identity | active |
@@ -123,7 +151,6 @@ Quick reference index of selected products.
 | [Coval](https://www.coval.ai/) | Agent & Model Evaluation | active |
 | [Cekura](https://www.cekura.ai/) | Agent & Model Evaluation | active |
 | [Hamming](https://hamming.ai/) | Agent & Model Evaluation | active |
-| [Canonical AI](https://canonical.chat) | Agent & Model Evaluation | active |
 | [Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform) | Agent Development Platforms | active |
 | [RASA](https://rasa.com/) | Agent Development Platforms | active |
 | [Kore.ai](https://kore.ai/) | Agent Development Platforms | active |
@@ -138,7 +165,6 @@ Quick reference index of selected products.
 | [HappyRobot](https://happyrobot.ai/) | Agent Development Platforms | active |
 | [Thoughtly](https://thoughtly.com/) | Agent Development Platforms | active |
 | [Syllable](https://syllable.ai/) | Agent Development Platforms | active |
-| [Trillet](https://trillet.ai/) | Agent Development Platforms | active |
 | [LangChain](https://www.langchain.com/) | LLM & Agent Frameworks | active |
 | [LlamaIndex](https://www.llamaindex.ai) | LLM & Agent Frameworks | active |
 | [Dify](https://dify.ai) | LLM & Agent Frameworks | active |
@@ -160,6 +186,7 @@ Quick reference index of selected products.
 | [Augment Code](https://www.augmentcode.com/) | Coding Tools | active |
 | [Moderne](https://moderne.ai/) | Coding Tools | active |
 | [Cleric](https://cleric.ai/) | Coding Tools | active |
+| [Zed Delta](https://zed.dev) | Coding Tools | active |
 | [Lovable](https://lovable.dev/) | App Builders | active |
 | [v0](https://v0.app/) | App Builders | active |
 | [Bolt](https://bolt.new) | App Builders | active |
@@ -167,7 +194,6 @@ Quick reference index of selected products.
 | [Google Stitch](https://stitch.withgoogle.com/) | App Builders | active |
 | [Durable](https://durable.com/) | App Builders | active |
 | [Readdy](https://readdy.ai/) | App Builders | active |
-| [Trickle](https://www.trickle.so/) | App Builders | active |
 | [Fine](https://www.fine.dev/) | App Builders | acquired |
 | [Rapid API](https://rapidapi.com/) | Developer Platforms | active |
 | [APILayer](https://apilayer.com/) | Developer Platforms | active |
@@ -183,7 +209,6 @@ Quick reference index of selected products.
 | [Fotor](https://www.fotor.com) | Image Creation & Editing | active |
 | [Pixlr](https://pixlr.com/) | Image Creation & Editing | active |
 | [Photoroom](https://www.photoroom.com) | Image Creation & Editing | active |
-| [Craiyon](https://www.craiyon.com/) | Image Creation & Editing | active |
 | [Clipdrop](https://clipdrop.co) | Image Creation & Editing | active |
 | [Nightcafe Studio](https://creator.nightcafe.studio/) | Image Creation & Editing | active |
 | [OpenArt](https://openart.ai/) | Image Creation & Editing | active |
@@ -194,14 +219,11 @@ Quick reference index of selected products.
 | [Airbrush](https://airbrush.com/) | Image Creation & Editing | active |
 | [HeadshotPro](https://www.headshotpro.com) | Image Creation & Editing | active |
 | [Aragon](https://www.aragon.ai) | Image Creation & Editing | active |
-| [Gencraft](https://gencraft.com/) | Image Creation & Editing | active |
 | [Vizcom](https://vizcom.com/) | Image Creation & Editing | active |
 | [Spellbrush](https://spellbrush.com/) | Image Creation & Editing | active |
-| [BasedLabs](https://www.basedlabs.ai) | Image Creation & Editing | active |
 | [Vivago AI](https://vivago.ai/) | Image Creation & Editing | active |
 | [Kive](https://kive.ai/) | Image Creation & Editing | active |
 | [Creati Studio](https://www.creati.studio/) | Image Creation & Editing | active |
-| [NyxAI](https://nyx.gallery/) | Image Creation & Editing | active |
 | [Phota Labs](https://www.photalabs.com/) | Image Creation & Editing | active |
 | [Gendo](https://www.gendo.ai/) | Image Creation & Editing | active |
 | [Momo](https://momoai.co/) | Image Creation & Editing | active |
@@ -210,21 +232,16 @@ Quick reference index of selected products.
 | [Lovart AI](https://www.lovart.ai/) | Design & User Research | active |
 | [Uizard](https://uizard.io) | Design & User Research | active |
 | [Relume](https://www.relume.ai/) | Design & User Research | active |
-| [Visily](https://www.visily.ai/) | Design & User Research | active |
 | [Designs.ai](https://designs.ai) | Design & User Research | active |
-| [CodeDesign](https://codedesign.ai/) | Design & User Research | active |
 | [Wegic](https://wegic.ai/) | Design & User Research | active |
 | [UX Pilot](https://uxpilot.ai/) | Design & User Research | active |
-| [My Map AI](https://www.mymap.ai/cheat-sheet-maker) | Design & User Research | active |
-| [MolyPix](https://molypix.ai/) | Design & User Research | active |
 | [Voicepanel](https://www.voicepanel.com/) | Design & User Research | active |
-| [Pomelli](https://labs.google.com/pomelli/about/) | Design & User Research | active |
+| [Pomelli](https://labs.google.com/pomelli/about) | Design & User Research | active |
+| [Cora](https://www.canva.com/canva-cora/) | Design & User Research | active |
 | [Simplified](https://simplified.com/) | Multimodal Creation | active |
 | [Text Cortex AI](https://textcortex.com/) | Multimodal Creation | active |
 | [Glif](https://glif.app/) | Multimodal Creation | active |
-| [Hypotenuse](https://hypotenuse.ai/) | Multimodal Creation | active |
 | [Contents](https://www.contents.com/) | Multimodal Creation | active |
-| [RecCloud](https://reccloud.com/) | Multimodal Creation | active |
 | [Synthesia](https://www.synthesia.io/) | Video Generation & Editing | active |
 | [HeyGen](https://www.heygen.com) | Video Generation & Editing | active |
 | [Descript](https://www.descript.com/) | Video Generation & Editing | active |
@@ -238,7 +255,6 @@ Quick reference index of selected products.
 | [D-ID](https://www.d-id.com/) | Video Generation & Editing | active |
 | [Videoleap](https://www.videoleapapp.com/) | Video Generation & Editing | active |
 | [Mirage](https://captions.ai) | Video Generation & Editing | active |
-| [Fliki](https://fliki.ai) | Video Generation & Editing | active |
 | [Submagic](https://www.submagic.co) | Video Generation & Editing | active |
 | [Pictory](https://pictory.ai) | Video Generation & Editing | active |
 | [Flexclip](https://www.flexclip.com/) | Video Generation & Editing | active |
@@ -251,24 +267,20 @@ Quick reference index of selected products.
 | [Tavus](https://www.tavus.io) | Video Generation & Editing | active |
 | [Creatify](https://creatify.ai) | Video Generation & Editing | active |
 | [Arcads](https://www.arcads.ai) | Video Generation & Editing | active |
-| [Screen Studio](https://screen.studio/) | Video Generation & Editing | active |
 | [Arcade](https://www.arcade.software/) | Video Generation & Editing | active |
-| [GoEnhance](https://www.goenhance.ai/) | Video Generation & Editing | active |
 | [TopView AI](https://www.topview.ai/) | Video Generation & Editing | active |
-| [JoggAI](https://www.jogg.ai) | Video Generation & Editing | active |
 | [Argil](https://www.argil.ai/) | Video Generation & Editing | active |
-| [VidAU](https://www.vidau.ai/) | Video Generation & Editing | active |
-| [VMEG](https://www.vmeg.ai/) | Video Generation & Editing | active |
 | [Moments Lab](https://www.momentslab.com/) | Video Generation & Editing | active |
-| [Gling](https://www.gling.ai) | Video Generation & Editing | active |
 | [Capsule](https://capsule.video/) | Video Generation & Editing | active |
 | [Rephrase.ai](https://www.rephraseai.com/) | Video Generation & Editing | active |
 | [revid.ai](https://www.revid.ai) | Video Generation & Editing | active |
 | [Rotor Videos](https://rotorvideos.com/) | Video Generation & Editing | active |
-| [AutoShorts AI](https://autoshorts.ai/) | Video Generation & Editing | active |
 | [Async](https://async.com) | Video Generation & Editing | active |
-| [Cursorful](https://cursorful.com/) | Video Generation & Editing | active |
-| [Animon](https://www.animon.ai/) | Video Generation & Editing | active |
+| [HyperFrames](https://hyperframes.studio) | Video Generation & Editing | active |
+| [Remotion](https://www.remotion.dev) | Video Generation & Editing | active |
+| [Revideo](https://re.video) | Video Generation & Editing | active |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Video Generation & Editing | active |
+| [Shotstack](https://shotstack.io) | Video Generation & Editing | active |
 | [DramaBox](https://www.dramaboxdb.com/) | Filmmaking & Localization | active |
 | [LTX Studio](https://ltx.io/studio) | Filmmaking & Localization | active |
 | [Rask](https://www.rask.ai) | Filmmaking & Localization | active |
@@ -281,16 +293,13 @@ Quick reference index of selected products.
 | [DramaWave](https://mydramawave.com/) | Filmmaking & Localization | active |
 | [NetShort](https://netshort.com/) | Filmmaking & Localization | active |
 | [Melolo](https://www.melolo.org) | Filmmaking & Localization | active |
-| [Wavel](https://wavel.ai/) | Filmmaking & Localization | active |
 | [Sereal+](https://www.sereal.com/) | Filmmaking & Localization | active |
 | [UniReel](https://www.unireel.tv/) | Filmmaking & Localization | active |
 | [StoReel](https://storeel.com/) | Filmmaking & Localization | active |
 | [FreeReels](https://free-reels.com/) | Filmmaking & Localization | active |
 | [FlickReels](https://flickreels.net/) | Filmmaking & Localization | active |
 | [HeiTech (Hei.io)](https://hei.io/) | Filmmaking & Localization | active |
-| [SOLO](https://www.solotwinstudios.com/) | Filmmaking & Localization | active |
 | [Utopai Studios](https://www.utopaistudios.com/) | Filmmaking & Localization | active |
-| [Escape](https://escape.ai/) | Filmmaking & Localization | active |
 | [ElevenLabs](https://elevenlabs.io) | Speech & Transcription Applications | active |
 | [AssemblyAI](https://www.assemblyai.com/) | Speech & Transcription Applications | active |
 | [Amazon Polly](https://aws.amazon.com/polly/) | Speech & Transcription Applications | active |
@@ -309,7 +318,6 @@ Quick reference index of selected products.
 | [Dialpad](https://www.dialpad.com/) | Speech & Transcription Applications | active |
 | [Wispr Flow](https://wisprflow.ai/) | Speech & Transcription Applications | active |
 | [PLAUD](https://www.plaud.ai/) | Speech & Transcription Applications | active |
-| [Superwhisper](https://superwhisper.com/) | Speech & Transcription Applications | active |
 | [TurboScribe](https://turboscribe.ai/) | Speech & Transcription Applications | active |
 | [PolyAI](https://poly.ai/en) | Speech & Transcription Applications | active |
 | [Delphi](https://www.delphi.co/) | Speech & Transcription Applications | active |
@@ -323,6 +331,8 @@ Quick reference index of selected products.
 | [Clipto.AI](https://www.clipto.com/) | Speech & Transcription Applications | active |
 | [Willow Voice](https://willowvoice.com/) | Speech & Transcription Applications | active |
 | [Autio](https://autio.com/) | Speech & Transcription Applications | active |
+| [Mistral Voice Agents](https://docs.mistral.ai/studio/audio/voice-agents/overview) | Speech & Transcription Applications | active |
+| [DeepL Voice](https://www.deepl.com/voice) | Speech & Transcription Applications | active |
 | [Suno](https://suno.com) | Music, Audio & Podcasts | active |
 | [Udio](https://www.udio.com) | Music, Audio & Podcasts | active |
 | [Google Flow Music](https://www.flowmusic.app/) | Music, Audio & Podcasts | active |
@@ -340,34 +350,23 @@ Quick reference index of selected products.
 | [Musicfy](https://musicfy.lol) | Music, Audio & Podcasts | active |
 | [Loudly](https://www.loudly.com) | Music, Audio & Podcasts | active |
 | [Simplecast](https://www.simplecast.com/) | Music, Audio & Podcasts | active |
-| [RSS.com](https://rss.com/) | Music, Audio & Podcasts | active |
-| [Fireside](https://fireside.fm/) | Music, Audio & Podcasts | active |
-| [Snipd](https://www.snipd.com) | Music, Audio & Podcasts | active |
 | [W.AI](https://w.ai/) | Music, Audio & Podcasts | active |
 | [Altered](https://altered.ai/) | Music, Audio & Podcasts | active |
-| [Musico](https://musi-co.com/) | Music, Audio & Podcasts | active |
 | [AiMi](https://aimi.fm/) | Music, Audio & Podcasts | active |
-| [Podwise](https://podwise.ai) | Music, Audio & Podcasts | active |
 | [Wondera](https://www.wondera.ai/) | Music, Audio & Podcasts | active |
 | [Mozartai](https://mozartai.app/) | Music, Audio & Podcasts | active |
-| [Tunee](https://tunee.ai) | Music, Audio & Podcasts | active |
-| [Mix Audio Agent](https://agent.mix.audio/) | Music, Audio & Podcasts | active |
-| [MIDI Agent](https://www.midiagent.com/) | Music, Audio & Podcasts | active |
 | [RCT Studio](https://www.rct.ai/) | Music, Audio & Podcasts | active |
-| [YouAI](https://www.you-ai.nl/) | Music, Audio & Podcasts | active |
 | [Perplexity](https://www.perplexity.ai) | AI Search Applications | active |
 | [Brave Search](https://brave.com/search/) | AI Search Applications | active |
 | [Consensus](https://consensus.app) | AI Search Applications | active |
 | [iAsk](https://iask.ai/) | AI Search Applications | active |
 | [Andi](https://andisearch.com/) | AI Search Applications | active |
-| [Komo](https://komo.ai/) | AI Search Applications | active |
 | [Yep](https://yep.com/) | AI Search Applications | active |
 | [Exa](https://exa.ai) | Standalone Web Search APIs | active |
 | [Tavily](https://tavily.com) | Standalone Web Search APIs | active |
 | [You.com](https://you.com) | Standalone Web Search APIs | active |
 | [博查 (Bocha)](https://bochaai.com/) | Standalone Web Search APIs | active |
 | [Parallel AI](https://parallel.ai) | Standalone Web Search APIs | active |
-| [Search1 API](https://s1.dev/) | Standalone Web Search APIs | active |
 | [Brave Search API](https://brave.com/search/api/) | Standalone Web Search APIs | active |
 | [GLM Web Search](https://open.bigmodel.cn/) | Standalone Web Search APIs | active |
 | [Keenable](https://keenable.ai/) | Standalone Web Search APIs | active |
@@ -381,7 +380,6 @@ Quick reference index of selected products.
 | [Tencent Cloud Web Search API](https://cloud.tencent.com/product/wsa) | Standalone Web Search APIs | active |
 | [TinyFish](https://www.tinyfish.ai/) | Standalone Web Search APIs | active |
 | [SerpApi](https://serpapi.com) | SERP APIs | active |
-| [Serper](https://serper.dev) | SERP APIs | active |
 | [OpenAI Web Search](https://developers.openai.com/api/docs/guides/tools-web-search) | Model-Hosted Web Search Tools | active |
 | [Claude Web Search](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) | Model-Hosted Web Search Tools | active |
 | [Google Gemini API](https://ai.google.dev) | Model-Hosted Web Search Tools | active |
@@ -398,11 +396,11 @@ Quick reference index of selected products.
 | [Perplexity Comet](https://www.perplexity.ai/comet) | Web Browsers | active |
 | [Dia Browser](https://www.diabrowser.com) | Web Browsers | active |
 | [Strawberry](https://strawberrybrowser.com) | Web Browsers | active |
+| [Fellou](https://fellou.ai) | Web Browsers | active |
 | [Browser-Use](https://browser-use.com) | Browser Automation & Infrastructure | active |
 | [Browserbase](https://www.browserbase.com) | Browser Automation & Infrastructure | active |
 | [Browserless](https://www.browserless.io/) | Browser Automation & Infrastructure | active |
 | [Lightpanda](https://lightpanda.io) | Browser Automation & Infrastructure | active |
-| [Outcrawl](https://outcrawl.ai/) | Browser Automation & Infrastructure | active |
 | [Azure AI Foundry](https://ai.azure.com/) | Cloud & Model Infrastructure | active |
 | [Vertex AI](https://cloud.google.com/vertex-ai) | Cloud & Model Infrastructure | active |
 | [NVIDIA NIM](https://build.nvidia.com/) | Cloud & Model Infrastructure | active |
@@ -428,8 +426,6 @@ Quick reference index of selected products.
 | [Daytona](https://www.daytona.io) | Cloud & Model Infrastructure | active |
 | [Inngest](https://www.inngest.com/) | Cloud & Model Infrastructure | active |
 | [WebContainers](https://webcontainers.io) | Cloud & Model Infrastructure | active |
-| [Scrapybara](https://scrapybara.com) | Cloud & Model Infrastructure | active |
-| [Novita AI](https://novita.ai) | Cloud & Model Infrastructure | active |
 | [Upsun](https://upsun.com/) | Cloud & Model Infrastructure | active |
 | [GMI Cloud](https://www.gmicloud.ai/) | Cloud & Model Infrastructure | active |
 | [Hyperstack](https://www.hyperstack.cloud/) | Cloud & Model Infrastructure | active |
@@ -437,7 +433,6 @@ Quick reference index of selected products.
 | [Verda (formerly DataCrunch)](https://verda.com/) | Cloud & Model Infrastructure | active |
 | [Jarvis Labs](https://jarvislabs.ai/) | Cloud & Model Infrastructure | active |
 | [LeaderGPU](https://www.leadergpu.it/) | Cloud & Model Infrastructure | active |
-| [iRender](https://irendering.net/) | Cloud & Model Infrastructure | active |
 | [Algolia](https://www.algolia.com/) | Cloud & Model Infrastructure | active |
 | [Jina AI](https://jina.ai/) | Cloud & Model Infrastructure | acquired |
 | [Meilisearch](https://www.meilisearch.com) | Cloud & Model Infrastructure | active |
@@ -473,9 +468,6 @@ Quick reference index of selected products.
 | [Informix](https://www.ibm.com/products/informix) | Data Platforms & Analytics | active |
 | [Tonic.ai](https://www.tonic.ai) | Data Platforms & Analytics | active |
 | [Mostly AI](https://mostly.ai) | Data Platforms & Analytics | active |
-| [Morph](https://www.morph-data.io/) | Data Platforms & Analytics | active |
-| [Kater](https://www.kater.ai/) | Data Platforms & Analytics | active |
-| [DataSquirrel](https://datasquirrel.ai/) | Data Platforms & Analytics | active |
 | [DataChat](https://datachat.ai/) | Data Platforms & Analytics | active |
 | [Vizly](https://vizly.ai/) | Data Platforms & Analytics | active |
 | [Coactive](https://www.coactive.ai/) | Data Platforms & Analytics | active |
@@ -484,6 +476,8 @@ Quick reference index of selected products.
 | [Aindo](https://aindo.com) | Data Platforms & Analytics | active |
 | [David AI](https://www.withdavid.ai/) | Data Platforms & Analytics | active |
 | [Paradigm](https://paradigmai.com) | Data Platforms & Analytics | active |
+| [Databricks Genie Code](https://www.databricks.com/product/genie/code) | Data Platforms & Analytics | active |
+| [BigQuery Data Engineering Agent](https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview) | Data Platforms & Analytics | active |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock/) | Model Access & Routing | active |
 | [OpenRouter](https://openrouter.ai/) | Model Access & Routing | active |
 | [Eden AI](https://www.edenai.co/) | Model Access & Routing | active |
@@ -493,7 +487,9 @@ Quick reference index of selected products.
 | [EachLabs](https://www.eachlabs.ai/) | Model Access & Routing | active |
 | [Hugging Face Hub](https://huggingface.co) | Model Hubs & Communities | active |
 | [Civitai](https://civitai.com/) | Model Hubs & Communities | active |
+| [ModelScope](https://modelscope.cn/) | Model Hubs & Communities | active |
 | [LM Studio](https://lmstudio.ai/) | Model Runtime Tools | active |
+| [Ollama](https://ollama.com) | Model Runtime Tools | active |
 | [Evernote](https://evernote.com/) | Documents & Knowledge | active |
 | [Obsidian](https://obsidian.md) | Documents & Knowledge | active |
 | [Gemini Notebook](https://notebook.google/) | Documents & Knowledge | active |
@@ -503,8 +499,6 @@ Quick reference index of selected products.
 | [Scribe](https://scribe.com) | Documents & Knowledge | active |
 | [UPDF](https://updf.com/) | Documents & Knowledge | active |
 | [Mem](https://get.mem.ai/) | Documents & Knowledge | active |
-| [Feather](https://feather.so/) | Documents & Knowledge | active |
-| [Stenography](https://stenography.dev/) | Documents & Knowledge | active |
 | [Notion](https://www.notion.com) | Productivity & Automation | active |
 | [Zapier](https://zapier.com) | Productivity & Automation | active |
 | [Trello](https://trello.com/) | Productivity & Automation | active |
@@ -524,12 +518,14 @@ Quick reference index of selected products.
 | [Cal.com](https://cal.com) | Productivity & Automation | active |
 | [Quip](https://quip.com/) | Productivity & Automation | active |
 | [Tally](https://tally.so/) | Productivity & Automation | active |
-| [Pig](https://pig.dev) | Productivity & Automation | active |
 | [Flowith](https://flowith.io) | Productivity & Automation | active |
-| [Induced](https://www.induced.ai/) | Productivity & Automation | shutdown |
-| [Dasis](https://www.dasis.ai/) | Productivity & Automation | active |
 | [Airtime](https://www.airtime.com/) | Productivity & Automation | active |
 | [Mana](https://withmana.com) | Productivity & Automation | active |
+| [Copilot Cowork](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/) | Productivity & Automation | active |
+| [Notion Custom Agents](https://www.notion.com/help/custom-agents) | Productivity & Automation | active |
+| [OpenAI Workspace Agents](https://openai.com/index/introducing-workspace-agents-in-chatgpt/) | Productivity & Automation | active |
+| [Doubao Work](https://www.doubao.com/work/) | Productivity & Automation | active |
+| [QwenWork](https://qwenwork.ai/) | Productivity & Automation | active |
 | [Moveworks](https://www.moveworks.com/) | Enterprise Assistants | acquired |
 | [Aisera](https://aisera.com/) | Enterprise Assistants | active |
 | [Contextual AI](https://contextual.ai/) | Enterprise Assistants | active |
@@ -555,28 +551,19 @@ Quick reference index of selected products.
 | [Recall.ai](https://www.recall.ai/) | Meeting Notes & Summaries | active |
 | [Claap](https://www.claap.io/) | Meeting Notes & Summaries | active |
 | [Grain](https://grain.com/) | Meeting Notes & Summaries | active |
-| [Jamie](https://www.meetjamie.ai/) | Meeting Notes & Summaries | active |
 | [Cogram](https://cogram.com/) | Meeting Notes & Summaries | active |
-| [Noty.ai](https://noty.ai/) | Meeting Notes & Summaries | active |
-| [Leexi](https://www.leexi.ai/) | Meeting Notes & Summaries | active |
-| [Paxo](https://paxo.ai/) | Meeting Notes & Summaries | active |
-| [Fieldy](https://www.fieldy.ai/) | Meeting Notes & Summaries | active |
-| [MyMinutes](https://myminutes.ai/) | Meeting Notes & Summaries | active |
 | [Adot](https://adot.ai) | Meeting Notes & Summaries | active |
 | [Linktree](https://linktr.ee/) | Marketing & Content | active |
 | [GPTZero](https://gptzero.me/) | Marketing & Content | active |
 | [Writesonic](https://writesonic.com) | Marketing & Content | active |
 | [Weglot](https://www.weglot.com/) | Marketing & Content | active |
-| [Originality AI](https://originality.ai/) | Marketing & Content | active |
 | [Anyword](https://anyword.com/) | Marketing & Content | active |
-| [Clearscope](https://www.clearscope.io/) | Marketing & Content | active |
 | [Frase](https://www.frase.io/) | Marketing & Content | active |
 | [Undetectable.ai](https://undetectable.ai/) | Marketing & Content | active |
 | [Beacons](https://beacons.ai) | Marketing & Content | active |
 | [Scrunch AI](https://scrunch.com/) | Marketing & Content | active |
 | [Airops](https://www.airops.com/) | Marketing & Content | active |
 | [Pepper Content](https://www.pepper.inc/) | Marketing & Content | active |
-| [Byword](https://byword.ai/) | Marketing & Content | active |
 | [Regie](https://regie.ai/) | Marketing & Content | active |
 | [Nooks](https://nooks.ai/) | Marketing & Content | active |
 | [Hyperbound](https://hyperbound.ai/) | Marketing & Content | active |
@@ -585,11 +572,7 @@ Quick reference index of selected products.
 | [Bluefish](https://www.bluefishai.com/) | Marketing & Content | active |
 | [Evertune](https://www.evertune.ai/) | Marketing & Content | active |
 | [Daydream](https://www.withdaydream.com) | Marketing & Content | active |
-| [GlobalSEO](https://www.globalseo.ai/) | Marketing & Content | active |
 | [lit.link](https://lit.link/) | Marketing & Content | active |
-| [Campsite.bio](https://campsite.bio/) | Marketing & Content | active |
-| [Portaly](https://portaly.cc/) | Marketing & Content | active |
-| [Terrakotta](https://terrakotta.ai/) | Marketing & Content | active |
 | [Digital First AI](https://digitalfirst.ai/) | Marketing & Content | active |
 | [Anoki](https://www.anoki.ai/) | Marketing & Content | active |
 | [Icon](https://icon.com) | Marketing & Content | active |
@@ -597,7 +580,6 @@ Quick reference index of selected products.
 | [Common Room](https://www.commonroom.io/) | Marketing & Content | active |
 | [Juicebox](https://juicebox.ai) | Marketing & Content | active |
 | [Harmonic](https://harmonic.ai) | Marketing & Content | active |
-| [OpenVC](https://www.openvc.app) | Marketing & Content | active |
 | [Lessie AI](https://lessie.ai/) | Marketing & Content | active |
 | [Clado](https://www.clado.ai) | Marketing & Content | active |
 | [Zendesk](https://www.zendesk.com/) | Customer Service & Sales Intelligence | active |
@@ -622,7 +604,6 @@ Quick reference index of selected products.
 | [Voctiv](https://voctiv.com/) | Customer Service & Sales Intelligence | active |
 | [Marr Labs](https://marrlabs.com/) | Customer Service & Sales Intelligence | active |
 | [Edge Tier](https://www.edgetier.com/) | Customer Service & Sales Intelligence | active |
-| [Smartly.ai](https://smartly.ai/) | Customer Service & Sales Intelligence | active |
 | [Amazon Rufus](https://www.amazon.com/Rufus/b?ie=UTF8&node=121214013011) | Commerce & Shopping | active |
 | [Accio](https://www.accio.com) | Commerce & Shopping | active |
 | [Karma](https://www.karmanow.com) | Commerce & Shopping | active |
@@ -633,23 +614,16 @@ Quick reference index of selected products.
 | [Whering](https://www.whering.co/) | Commerce & Shopping | active |
 | [Acloset](https://www.acloset.app/) | Commerce & Shopping | active |
 | [Cladwell](https://cladwell.com/) | Commerce & Shopping | active |
-| [Indyx](https://www.myindyx.com/) | Commerce & Shopping | active |
 | [Alta](https://www.altadaily.com/) | Commerce & Shopping | active |
 | [Faircado](https://faircado.com/) | Commerce & Shopping | active |
 | [Manifest AI](https://getmanifest.ai/) | Commerce & Shopping | active |
 | [Raspberry AI](https://raspberry.ai/) | Commerce & Shopping | active |
 | [Glam AI](https://glam.ai/) | Commerce & Shopping | active |
 | [Encore](https://www.shopencore.ai/) | Commerce & Shopping | active |
-| [Spoken](https://spoken.ai/) | Commerce & Shopping | active |
 | [Phia](https://phia.ai/) | Commerce & Shopping | active |
 | [Retrofit](https://retrofit.ai/) | Commerce & Shopping | active |
-| [OpenWardrobe](https://www.openwardrobe.co) | Commerce & Shopping | active |
-| [Lookverse](https://lookverse.ai/) | Commerce & Shopping | active |
 | [Onton](https://onton.com/) | Commerce & Shopping | active |
-| [Humind](https://thehumind.com/) | Commerce & Shopping | active |
 | [Alhena](https://alhena.ai/) | Commerce & Shopping | active |
-| [Cherry](https://cherry.ai/) | Commerce & Shopping | active |
-| [PrintGen](https://printgen.ai/) | Commerce & Shopping | active |
 | [Bill](https://www.bill.com/) | Finance & Accounting | active |
 | [Rogo AI](https://rogo.com/) | Finance & Accounting | active |
 | [Rillet](https://www.rillet.com/) | Finance & Accounting | active |
@@ -657,7 +631,6 @@ Quick reference index of selected products.
 | [Skit.ai](https://skit.ai/) | Finance & Accounting | active |
 | [Kastle AI](https://www.kastle.ai/) | Finance & Accounting | active |
 | [Aviary AI](https://www.aviaryai.co/) | Finance & Accounting | active |
-| [Evalyze](https://www.evalyze.ai) | Finance & Accounting | active |
 | [Duolingo](https://www.duolingo.com) | Learning & Teaching | active |
 | [Quizlet](https://quizlet.com) | Learning & Teaching | active |
 | [Khanmigo](https://www.khanmigo.ai) | Learning & Teaching | active |
@@ -681,27 +654,21 @@ Quick reference index of selected products.
 | [Instaread](https://instaread.co/) | Learning & Teaching | active |
 | [Solvely](https://solvely.ai) | Learning & Teaching | active |
 | [UpStudy](https://cameramath.com/) | Learning & Teaching | active |
-| [Mindgrasp](https://www.mindgrasp.ai/) | Learning & Teaching | active |
 | [Study Fetch](https://www.studyfetch.com/) | Learning & Teaching | active |
 | [Scholarcy](https://www.scholarcy.com) | Learning & Teaching | active |
 | [Mathos](https://www.mathos.ai/) | Learning & Teaching | active |
-| [MathGPT](https://math-gpt.org/) | Learning & Teaching | active |
 | [QANDA](https://qanda.ai/) | Learning & Teaching | active |
-| [Trancy](https://www.trancy.org/) | Learning & Teaching | active |
-| [Gliglish](https://gliglish.com/) | Learning & Teaching | active |
 | [Praktika.ai](https://praktika.ai/) | Learning & Teaching | active |
 | [BoldVoice](https://www.boldvoice.com) | Learning & Teaching | active |
 | [APEUni](https://www.apeuni.com/) | Learning & Teaching | active |
-| [Penseum](https://penseum.com/) | Learning & Teaching | active |
 | [Curipod](https://curipod.com/) | Learning & Teaching | active |
 | [Class Companion](https://classcompanion.com/) | Learning & Teaching | active |
-| [Doctrina AI](https://www.doctrina.ai/) | Learning & Teaching | active |
 | [Echolabs](https://echolabs.ai/) | Learning & Teaching | active |
 | [Coconote](https://www.coconote.app/) | Learning & Teaching | active |
-| [Sobrief](https://sobrief.com/) | Learning & Teaching | active |
 | [Bohrium](https://www.bohrium.com/en) | Learning & Teaching | active |
-| [Paperguide](https://paperguide.ai/) | Research & Academic Writing | active |
-| [EduWriter](https://eduwriter.ai/) | Research & Academic Writing | active |
+| [Prism](https://openai.com/index/introducing-prism) | Research & Academic Writing | active |
+| [Paperpal](https://paperpal.com/) | Research & Academic Writing | active |
+| [Scribbr](https://www.scribbr.com) | Research & Academic Writing | active |
 | [Mercor](https://www.mercor.com) | Recruiting & Careers | active |
 | [Turing](https://www.turing.com/) | Recruiting & Careers | active |
 | [BrightHire](https://www.brighthire.com/) | Recruiting & Careers | active |
@@ -713,15 +680,9 @@ Quick reference index of selected products.
 | [Ribbon](https://www.ribbon.ai/) | Recruiting & Careers | active |
 | [Carv](https://www.carv.com) | Recruiting & Careers | active |
 | [Brix](https://joinbrix.com) | Recruiting & Careers | active |
-| [Lightscreen](https://lightscreen.ai/) | Recruiting & Careers | active |
-| [LockedIn AI](https://www.lockedinai.com) | Recruiting & Careers | active |
-| [Sensei AI](https://www.senseicopilot.com/) | Recruiting & Careers | active |
-| [Verve AI](https://www.vervecopilot.com/) | Recruiting & Careers | active |
 | [Himalayas](https://himalayas.app/) | Recruiting & Careers | active |
-| [Correlate AI](https://www.thecorrelate.com) | Recruiting & Careers | active |
 | [NODEFLAIR](https://nodeflair.com/) | Recruiting & Careers | active |
 | [Hello Boss](https://helloboss.com/) | Recruiting & Careers | active |
-| [CoRecruit](https://corecruit.com/) | Recruiting & Careers | active |
 | [Flo](https://flo.health/) | Healthcare | active |
 | [Cal AI](https://www.calai.app) | Healthcare | active |
 | [Hippocratic AI](https://www.hippocratic.ai/) | Healthcare | active |
@@ -736,18 +697,17 @@ Quick reference index of selected products.
 | [Sonia](https://www.soniahealth.com) | Healthcare | active |
 | [Develop Health](https://www.develophealth.ai/) | Healthcare | active |
 | [Super Dial](https://superdial.com/) | Healthcare | active |
-| [Arini](https://arini.ai/) | Healthcare | active |
 | [Hello Patient](https://www.hellopatient.com) | Healthcare | active |
 | [Standard Practice](https://standardpractice.ai/) | Healthcare | active |
 | [Assort Health](https://assorthealth.com/) | Healthcare | active |
 | [Clarion](https://www.clarionhealth.com/) | Healthcare | active |
-| [Health Harbor](https://healthharbor.co) | Healthcare | active |
 | [Magical](https://www.getmagical.com/) | Healthcare | active |
 | [Harvey AI](https://www.harvey.ai/) | Legal | active |
 | [Casetext](https://www.thomsonreuters.com/en/cocounsel) | Legal | active |
 | [EvenUp](https://www.evenuplaw.com/) | Legal | active |
 | [Legora](https://legora.com/) | Legal | active |
 | [Supio](https://www.supio.com/) | Legal | active |
+| [GC AI](https://gc.ai/) | Legal | active |
 | [Meshy](https://www.meshy.ai/) | 3D & Spatial Tools | active |
 | [Tripo](https://www.tripo3d.ai) | 3D & Spatial Tools | active |
 | [Kaedim](https://www.kaedim3d.com) | 3D & Spatial Tools | active |
@@ -760,6 +720,7 @@ Quick reference index of selected products.
 | [AI Build](https://ai-build.com/) | 3D & Spatial Tools | active |
 | [Spline](https://spline.design) | 3D & Spatial Tools | active |
 | [CSM](https://csm.ai) | 3D & Spatial Tools | active |
+| [Marble](https://marble.worldlabs.ai/) | 3D & Spatial Tools | active |
 | [AI Dungeon](https://www.aidungeon.com/) | Games & Interactive Media | active |
 | [Aimlabs](https://aimlabs.com/) | Games & Interactive Media | active |
 | [Mobalytics](https://mobalytics.gg/) | Games & Interactive Media | active |
@@ -769,12 +730,7 @@ Quick reference index of selected products.
 | [Layer](https://www.layer.ai/) | Games & Interactive Media | active |
 | [Modl.ai](https://modl.ai/) | Games & Interactive Media | active |
 | [Regression Games](https://regression.gg/) | Games & Interactive Media | active |
-| [Agentic](https://agentic.xyz/) | Games & Interactive Media | active |
-| [Epoch](https://epochml.com/) | Games & Interactive Media | active |
 | [GG Predict](https://www.ggpredict.io/) | Games & Interactive Media | active |
-| [Incymo](https://incymo.ai/) | Games & Interactive Media | active |
-| [Oneirocom](https://www.oneirocom.ai/) | Games & Interactive Media | active |
-| [The Culture DAO](https://theculturedao.com/) | Games & Interactive Media | active |
 | [Grammarly](https://www.grammarly.com/) | Writing & Publishing | active |
 | [Jasper](https://jasper.ai) | Writing & Publishing | active |
 | [Gamma](https://gamma.app/) | Writing & Publishing | active |
@@ -789,28 +745,10 @@ Quick reference index of selected products.
 | [Fizzo](https://fizzo.org/) | Writing & Publishing | active |
 | [Prezent](https://www.prezent.ai/) | Writing & Publishing | active |
 | [Squibler](https://www.squibler.io/) | Writing & Publishing | active |
-| [AudioPen](https://audiopen.ai/) | Writing & Publishing | active |
-| [Bedtimestory.ai](https://www.bedtimestory.ai/) | Writing & Publishing | active |
 | [Compose](https://www.compose.ai/) | Writing & Publishing | active |
-| [Cleft](https://cleftnotes.com/) | Writing & Publishing | active |
 | [Rosebud](https://www.rosebud.app/) | Writing & Publishing | active |
-| [mindsera](https://mindsera.com/) | Writing & Publishing | active |
-| [Go Moonbeam](https://www.gomoonbeam.com/) | Writing & Publishing | active |
-| [Pirr](https://www.pirr.ai/) | Writing & Publishing | active |
 | [Presentations.AI](https://www.presentations.ai/) | Writing & Publishing | active |
-| [SlidesGPT AI](https://slidesgpt.com/) | Writing & Publishing | active |
-| [StoryBee](https://storybee.app/) | Writing & Publishing | active |
-| [StoriesForKids.ai](https://www.storiesforkids.ai/) | Writing & Publishing | active |
-| [Storywizard.ai](https://www.storywizard.ai/) | Writing & Publishing | active |
-| [Storybooks](https://www.storybooks.app/) | Writing & Publishing | active |
-| [AI Story Generator](https://www.aistorygenerator.org/) | Writing & Publishing | active |
 | [Story.com](https://www.story.com/) | Writing & Publishing | active |
-| [StoryBook AI](https://www.storybookai.app/) | Writing & Publishing | active |
-| [Story Spark](https://storyspark.ai/) | Writing & Publishing | active |
-| [Fabled AI](https://fabled.ai/) | Writing & Publishing | active |
-| [Child Book](https://www.childbook.ai/) | Writing & Publishing | active |
-| [Scarlett Panda](https://www.scarlettpanda.com/) | Writing & Publishing | active |
-| [BookBildr](https://www.bookbildr.com/) | Writing & Publishing | active |
 | [Ainia](https://www.ainia.ai/) | Writing & Publishing | active |
 | [Story Lumi](https://www.lumistory.ai/) | Writing & Publishing | active |
 | [Character AI](https://character.ai) | Chat & Social | active |
@@ -823,16 +761,12 @@ Quick reference index of selected products.
 | [Spicychat.ai](https://spicychat.ai) | Chat & Social | active |
 | [CrushOn.AI](https://crushon.ai) | Chat & Social | active |
 | [Polybuzz](https://www.polybuzz.ai) | Chat & Social | active |
-| [Chub AI](https://www.chub.ai/) | Chat & Social | active |
 | [Joyland](https://www.joyland.ai) | Chat & Social | active |
 | [Moescape AI](https://moescape.ai/) | Chat & Social | renamed |
 | [ChatOn](https://chaton.ai/) | Chat & Social | active |
 | [Nova](https://novaapp.ai) | Chat & Social | active |
-| [PopAi](https://www.popai.pro/) | Chat & Social | active |
 | [ChatBox](https://chatboxai.app/) | Chat & Social | active |
 | [Genie](https://chatbotai.com/) | Chat & Social | active |
-| [AutoResponder.ai](https://www.autoresponder.ai/) | Chat & Social | active |
-| [CrossTalk](https://crosstalk.ai/) | Chat & Social | active |
 | [Toast](https://pos.toasttab.com/) | Industry Operations | active |
 | [ServiceTitan](https://www.servicetitan.com/) | Industry Operations | active |
 | [Mindbody](https://www.mindbodyonline.com/) | Industry Operations | active |
@@ -862,11 +796,10 @@ Quick reference index of selected products.
 | [slang.ai](https://slang.ai/) | Industry Operations | active |
 | [Loman.ai](https://loman.ai/) | Industry Operations | active |
 | [Avoca](https://avoca.ai/) | Industry Operations | active |
-| [Sameday AI](https://sameday.ai/) | Industry Operations | active |
 | [Fleetworks](https://www.fleetworks.ai/) | Industry Operations | active |
 | [Plantin](https://myplantin.com/) | Industry Operations | active |
-| [CelebrateAlly](https://www.celebrateally.com/) | Industry Operations | active |
-| [Generative AI](http://generativeai.net/) | AI Tool Directories | active |
+| [Toolify.ai](https://www.toolify.ai) | AI Tool Directories | active |
+| [Futurepedia](https://futurepedia.io) | AI Tool Directories | active |
 | [ChatGPT](https://chatgpt.com/) | Deep Research Applications | active |
 | [Gemini](https://gemini.google.com) | Deep Research Applications | active |
 | [Claude (assistant)](https://claude.ai) | Deep Research Applications | active |
@@ -883,7 +816,6 @@ Quick reference index of selected products.
 | [TinyFish](https://www.tinyfish.ai/) | Managed Research APIs | active |
 | [You.com](https://you.com) | Managed Research APIs | active |
 | [Jina AI](https://jina.ai/) | Managed Research APIs | acquired |
-| [Valyu](https://www.valyu.ai) | Managed Research APIs | active |
 | [Perplexity Agent API](https://docs.perplexity.ai/docs/agent-api/quickstart) | Managed Research APIs | active |
 | [Google Gemini API](https://ai.google.dev) | Managed Research APIs | active |
 | [OpenAI API](https://platform.openai.com) | Programmable Research Workflows | active |

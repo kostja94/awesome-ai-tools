@@ -111,10 +111,6 @@ descriptions:
     status: approved
     text: AutoGen 团队开源的多 agent 框架，用于构建和编排多个 AI agent 协同工作的系统
     source: approved zh translation; facts per registry entity, 2026-10-19
-  agentic:
-    status: approved
-    text: Agentic 是虚拟世界创建平台，可训练并部署 AI 玩家
-    source: approved zh translation; facts per registry entity, 2026-10-19
   agentops:
     status: approved
     text: 专注 AI agent 可观测性的开发者平台，用 SDK 实现跨框架的会话追踪、调试、回放与成本监控
@@ -130,10 +126,6 @@ descriptions:
   ai-dungeon:
     status: approved
     text: AI Dungeon 是一款 AI 驱动的开放式文字冒险游戏，玩家自由输入，故事情节可以无限延展
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  ai-story-generator:
-    status: approved
-    text: AI Story Generator 是免费的 AI 写作工具，可快速生成故事
     source: approved zh translation; facts per registry entity, 2026-10-19
   aidash:
     status: approved
@@ -223,10 +215,6 @@ descriptions:
     status: approved
     text: Andi 用自然语言对话的方式搜索，用于推荐与知识发现
     source: approved zh translation; facts per registry entity, 2026-10-19
-  animon:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 东京 Animon 推出的动漫专用 AI 视频生成平台，订阅制不限量生成
   anoki:
     status: approved
     text: 面向 CTV 广告的多模态 AI 平台，提供场景级上下文视频智能和品牌安全保障，支持用 GenAI 创建和个性化广告
@@ -299,10 +287,6 @@ descriptions:
     status: approved
     text: Argil 把文章或单个句子变成以人物或品牌为主角的 AI 视频
     source: approved zh translation; facts per registry entity, 2026-10-19
-  arini:
-    status: approved
-    text: 牙科诊所的 AI 电话前台与患者互动软件
-    source: approved zh translation; facts per registry entity, 2026-10-19
   arize-ai:
     status: approved
     text: Arize AI 是机器学习可观测性平台，用来监控、调试和改进 ML 模型
@@ -326,10 +310,6 @@ descriptions:
   async:
     status: approved
     text: Async 通过对话完成视频剪辑，能切素材、清理音频、添加字幕，还可按提示生成语音和音乐
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  audiopen:
-    status: approved
-    text: 录音转文字应用，把口述录音整理、编辑成有条理的文字
     source: approved zh translation; facts per registry entity, 2026-10-19
   augment-code:
     status: approved
@@ -359,14 +339,6 @@ descriptions:
     status: approved
     text: 面向端到端流程自动化的 RPA 平台
     source: approved zh translation; facts per registry entity, 2026-10-19
-  autoresponder-ai:
-    status: approved
-    text: AI 自动回复机器人生成器，支持 WhatsApp、Telegram 等平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  autoshorts-ai:
-    status: approved
-    text: AutoShorts AI 一键生成无人出镜短视频并自动发布，专为 TikTok 和 YouTube Shorts 设计
-    source: approved zh translation; facts per registry entity, 2026-10-19
   aviary-ai:
     status: approved
     text: 面向金融服务运营的语音 AI agent 平台
@@ -387,10 +359,6 @@ descriptions:
     status: approved
     text: 一键将 3D 扫描转换为 CAD 模型的 AI 工具
     source: approved zh translation; facts per registry entity, 2026-10-19
-  basedlabs:
-    status: approved
-    text: BasedLabs 汇集一批 AI 模型，用来生成和编辑图像、视频与音频
-    source: approved zh translation; facts per registry entity, 2026-10-19
   beacons:
     status: approved
     text: 创作者平台，提供「Link in Bio」页面、媒体资料包、在线店面和粉丝变现工具
@@ -407,18 +375,10 @@ descriptions:
     status: approved
     text: 自拍与视频处理工具，内置 50 多种 AI 滤镜和一键美颜
     source: approved zh translation; facts per registry entity, 2026-10-19
-  bedtimestory-ai:
-    status: approved
-    text: Bedtimestory.ai 根据提示词即时生成高度个性化的睡前故事
-    source: approved zh translation; facts per registry entity, 2026-10-19
   beni:
     source: approved zh translation; facts per registry entity, 2026-10-19
     status: approved
     text: 专注二手时尚的搜索引擎，一次搜索四十多个转售平台，支持图片搜索与上架提醒
-  bible-chat-ai:
-    status: approved
-    text: 基于圣经的对话式 AI 助手，用于互动学习、经文索引与祷告交流
-    source: approved zh translation; facts per registry entity, 2026-10-19
   bill:
     status: approved
     text: 面向中小企业的财务运营平台，自动处理发票生成、收付款、账单、费用管理与预算控制
@@ -471,10 +431,6 @@ descriptions:
     status: approved
     text: 运行在浏览器里的 AI Agent，按自然语言提示生成、编辑并部署全栈 Web 应用
     source: approved zh translation; facts per registry entity, 2026-10-19
-  bookbildr:
-    status: approved
-    text: BookBildr 是在线图画书编辑平台，集成 AI 插画、排版和 PDF/打印导出
-    source: approved zh translation; facts per registry entity, 2026-10-19
   boomy:
     status: approved
     text: Boomy 是 AI 音乐创作平台，用来生成原创歌曲
@@ -524,10 +480,6 @@ descriptions:
     status: approved
     text: Bytebot 是开源的浏览器自动化 agent 框架，采用 Apache-2.0 许可，代码仓库已归档
     source: approved zh translation; facts per registry entity, 2026-10-19
-  byword:
-    status: approved
-    text: AI SEO 写作助手，一键生成结构化、利于排名的文案
-    source: approved zh translation; facts per registry entity, 2026-10-19
   cal:
     status: approved
     text: 开源且可自托管的会议预约基础设施，服务个人、团队与开发者
@@ -544,17 +496,9 @@ descriptions:
     status: approved
     text: 开源多 agent 框架，用来构建和研究 LLM 驱动的 agent 应用，涵盖角色扮演型 agent 社会和工具使用
     source: approved zh translation; facts per registry entity, 2026-10-19
-  campsite-bio:
-    status: approved
-    text: 制作适配移动端的「Link in Bio」页面，用来整理和追踪社交媒体链接
-    source: approved zh translation; facts per registry entity, 2026-10-19
   candy:
     status: approved
     text: AI 陪伴平台，用户可创建可定制的虚拟角色并在角色扮演场景中对话，含成人内容
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  canonical-ai:
-    status: approved
-    text: 面向语音 agent 的分析与评估平台
     source: approved zh translation; facts per registry entity, 2026-10-19
   canva:
     status: approved
@@ -588,10 +532,6 @@ descriptions:
     status: approved
     text: 针对生产环境语音与聊天 AI agent 的测试、监控和评估平台
     source: approved zh translation; facts per registry entity, 2026-10-19
-  celebrateally:
-    status: approved
-    text: AI 庆典助手，可生成定制演讲稿与贺卡文案，并辅助派对策划
-    source: approved zh translation; facts per registry entity, 2026-10-19
   chai-research:
     status: approved
     text: 对话式 AI 平台，供用户与 AI 角色聊天
@@ -616,21 +556,9 @@ descriptions:
     status: approved
     text: 全天候在线作业辅导与教材租赁平台
     source: approved zh translation; facts per registry entity, 2026-10-19
-  cherry:
-    status: approved
-    text: 面向成年用户（18+）的 AI 伴侣与角色扮演聊天应用，支持图像生成
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  child-book:
-    status: approved
-    text: Child Book 是 AI 儿童故事生成工具，可快速制作个性化儿童书
-    source: approved zh translation; facts per registry entity, 2026-10-19
   chroma:
     status: approved
     text: Apache-2.0 开源向量数据库，支持词法、正则与元数据检索，可自托管或使用无服务器云服务 Chroma Cloud，用作 AI 应用与 agent 的数据存储
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  chub-ai:
-    status: approved
-    text: 角色扮演 AI 聊天平台，支持自定义角色体验与互动叙事
     source: approved zh translation; facts per registry entity, 2026-10-19
   circleback:
     status: approved
@@ -665,14 +593,6 @@ descriptions:
     status: approved
     text: Anthropic 开发的语言模型家族，通过 API 提供，并内置于 Claude 助手产品
     source: approved zh translation; facts per registry entity, 2026-10-19
-  clearscope:
-    status: approved
-    text: 内容优先的 AI SEO 工具，通过关键词优化和竞争分析带动流量增长
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  cleft:
-    status: approved
-    text: 语音笔记应用，把口述的想法转写成结构化的文字笔记
-    source: approved zh translation; facts per registry entity, 2026-10-19
   cleric:
     status: approved
     text: Agentik 的 AI SRE Agent，自主承担值班工作：过滤误报告警、调查事故、准备修复 PR，并验证上线后的修复是否解决问题
@@ -704,10 +624,6 @@ descriptions:
   coconote:
     status: approved
     text: AI 笔记与学习 App，把课堂录音、文档和视频转成笔记、转录、测验、闪卡与模拟试卷，并可生成播客摘要；已并入 Quizlet，仍作为独立应用运营
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  codedesign:
-    status: approved
-    text: CodeDesign 从文本提示生成完整的响应式网站，并负责托管
     source: approved zh translation; facts per registry entity, 2026-10-19
   codesandbox:
     status: approved
@@ -757,10 +673,6 @@ descriptions:
     status: approved
     text: CoreWeave 是面向 AI 负载的 GPU 云平台，提供 NVIDIA GPU 基础设施
     source: approved zh translation; facts per registry entity, 2026-10-19
-  correlate-ai:
-    status: approved
-    text: 求职工具，按岗位定制简历并一键投递匹配职位
-    source: approved zh translation; facts per registry entity, 2026-10-19
   course-hero:
     status: approved
     text: 在线学习平台，提供与课程配套的学习资料、作业帮助和在线辅导
@@ -769,10 +681,6 @@ descriptions:
     status: approved
     text: 评估和测试语音、对话式 AI agent 的平台，提供场景模拟与端点测试
     source: approved zh translation; facts per registry entity, 2026-10-19
-  craiyon:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 免费的网页版文生图工具，前身为 DALL-E mini，按提示词秒级生成照片、插画、动漫与标志
   creatify:
     status: approved
     text: Creatify 从产品页 URL 生成广告视频，搭配 AI 数字人、脚本和批量制作工具
@@ -801,10 +709,6 @@ descriptions:
     status: approved
     text: AI 代码编辑器，自动补全理解整个代码库，另带 Chat 与 Agent 模式处理软件开发任务
     source: approved zh translation; facts per registry entity, 2026-10-19
-  cursorful:
-    status: approved
-    text: Cursorful 是浏览器录制插件，录演示视频时自动放大光标焦点区域
-    source: approved zh translation; facts per registry entity, 2026-10-19
   cutout-pro:
     status: approved
     text: AI 图像处理平台，主打背景去除、图像修复和自动设计
@@ -816,10 +720,6 @@ descriptions:
   daily:
     status: approved
     text: 面向开发者的视频与语音基础设施平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  dasis:
-    status: approved
-    text: 团队工作区，借助 AI 辅助的工作流协同处理运营任务
     source: approved zh translation; facts per registry entity, 2026-10-19
   datacamp:
     status: approved
@@ -833,10 +733,6 @@ descriptions:
   dataloop:
     status: approved
     text: 端到端 AI 数据管理与标注平台，内置可视化与流水线自动化
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  datasquirrel:
-    status: approved
-    text: 无代码 BI 工具，自动完成数据清洗、分析与可视化
     source: approved zh translation; facts per registry entity, 2026-10-19
   david-ai:
     status: approved
@@ -910,10 +806,6 @@ descriptions:
     status: approved
     text: 营销平台，用 AI 制定并执行营销计划
     source: approved zh translation; facts per registry entity, 2026-10-19
-  doctrina-ai:
-    status: approved
-    text: AI 教育平台，可生成笔记、测验、作文与对话
-    source: approved zh translation; facts per registry entity, 2026-10-19
   doji:
     status: approved
     text: 生成 AI 虚拟形象，用于时装的在线虚拟试穿
@@ -974,10 +866,6 @@ descriptions:
     status: approved
     text: 用 NLP 优化客服对话质量的技术，支持异常检测与自动化决策辅助
     source: approved zh translation; facts per registry entity, 2026-10-19
-  eduwriter:
-    status: approved
-    text: AI 辅助论文写作工具，实时生成可下载的论文草稿
-    source: approved zh translation; facts per registry entity, 2026-10-19
   elai:
     status: approved
     text: Elai 是 AI 视频生成工具，把文字脚本转成多语言虚拟主持人视频
@@ -1010,21 +898,9 @@ descriptions:
     status: approved
     text: Endel 根据用户的活动与所处情境生成个性化声音环境
     source: approved zh translation; facts per registry entity, 2026-10-19
-  epoch:
-    status: approved
-    text: Epoch 是游戏 QA 测试工具，支持机器学习任务
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  escape:
-    status: approved
-    text: Escape 是 AI 艺术聚合平台，展示并推广新形态的数字娱乐
-    source: approved zh translation; facts per registry entity, 2026-10-19
   eufymake:
     status: approved
     text: 无代码 AI 工具，可生成、编辑 3D 场景并支持团队协作
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  evalyze:
-    status: approved
-    text: AI 融资平台，审阅路演 PPT、评估融资准备度，并帮创始人匹配投资人
     source: approved zh translation; facts per registry entity, 2026-10-19
   evenup:
     status: approved
@@ -1046,10 +922,6 @@ descriptions:
     status: approved
     text: Exa 是面向 AI 应用的搜索 API 服务，提供网页搜索、抓取与内容提取，为 LLM 和 agent 返回结构化结果
     source: approved zh translation; facts per registry entity, 2026-10-19
-  fabled-ai:
-    status: approved
-    text: Fabled AI 支持上传书籍并与书中角色对话，展开互动式文学冒险
-    source: approved zh translation; facts per registry entity, 2026-10-19
   faceapp:
     status: approved
     text: 移动端人像 AI 编辑器，可改变年龄、发型与妆容
@@ -1070,17 +942,9 @@ descriptions:
     status: approved
     text: AI 会议记录员，自动录制、转录并总结通话，提炼出重点片段和行动项
     source: approved zh translation; facts per registry entity, 2026-10-19
-  feather:
-    status: approved
-    text: 发布平台，把 Notion 页面变成面向 SEO 的博客
-    source: approved zh translation; facts per registry entity, 2026-10-19
   fellow:
     status: approved
     text: 会议管理与笔记软件，覆盖议程准备、讨论记录和行动项跟进
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  fieldy:
-    status: approved
-    text: 可穿戴设备加配套应用，捕捉线下面对面谈话并生成笔记
     source: approved zh translation; facts per registry entity, 2026-10-19
   finalroundai:
     status: approved
@@ -1102,10 +966,6 @@ descriptions:
     status: approved
     text: 开源的嵌入式 JavaScript 数据库，采用可验证的账本结构，支持浏览器端存储和加密同步，常用于 agent 与本地优先应用
     source: approved zh translation; facts per registry entity, 2026-10-19
-  fireside:
-    status: approved
-    text: Fireside 是播客托管平台，提供响应式网站、定时发布、可嵌入播放器和数据统计，支持自定义域名并可以从其他平台一键导入
-    source: approved zh translation; facts per registry entity, 2026-10-19
   fish-audio:
     status: approved
     text: Fish Audio 语音合成与声音克隆平台，生产级 TTS 线涵盖 S2 Pro 与现行 S2.1 Pro，支持括号标记控制韵律与情绪，覆盖 83 种语言
@@ -1125,10 +985,6 @@ descriptions:
   flickreels:
     status: approved
     text: FlickReels 汇集悬疑、奇幻等微短剧，全天候都能观看
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  fliki:
-    status: approved
-    text: Fliki 把脚本转成视频，配上 AI 配音、素材库画面和虚拟数字人
     source: approved zh translation; facts per registry entity, 2026-10-19
   flo:
     status: approved
@@ -1198,25 +1054,13 @@ descriptions:
     status: approved
     text: Google 开放权重模型家族，基于 Gemini 技术构建，版本跨度至 Gemma 4
     source: approved zh translation; facts per registry entity, 2026-10-19
-  gencraft:
-    status: approved
-    text: AI 艺术生成器，支持多种模型，按文字提示生成图像和视频
-    source: approved zh translation; facts per registry entity, 2026-10-19
   gendo:
     status: approved
     text: Gendo 是面向建筑师和设计师的浏览器端 AI 渲染平台，用来生成 CGI 图像
     source: approved zh translation; facts per registry entity, 2026-10-19
-  generative-ai:
-    status: approved
-    text: Generative AI 是独立博客兼咨询服务，做生成式 AI 的科普教学与资源汇总
-    source: approved zh translation; facts per registry entity, 2026-10-19
   genie:
     status: approved
     text: 集成 GPT-4o、Gemini 等模型的 AI 聊天助手，可用于写作、客服等场景
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  gensx:
-    status: approved
-    text: 开源的 TypeScript 框架，将 AI agent 与多步工作流写成可组合的组件
     source: approved zh translation; facts per registry entity, 2026-10-19
   gg-predict:
     status: approved
@@ -1242,21 +1086,9 @@ descriptions:
     status: approved
     text: Glif 是 AI 创作平台，通过可自定义的工作流生成图像、视频、音频和文本
     source: approved zh translation; facts per registry entity, 2026-10-19
-  gliglish:
-    status: approved
-    text: 通过与 AI 角色的语音对话练习，提升口语和听力
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  gling:
-    status: approved
-    text: Gling 自动剪掉废镜头、静音和口头禅，还会加字幕并生成 YouTube 标题与章节
-    source: approved zh translation; facts per registry entity, 2026-10-19
   glm:
     status: approved
     text: Zhipu AI（Z.ai）推出的语言模型家族，覆盖 GLM-4、GLM-4.5 与 GLM-5，通过 Z.ai API 提供，2025 年起以 MIT 许可开放权重
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  globalseo:
-    status: approved
-    text: 用 AI 自动把网站翻译成多种语言，带动国际自然搜索流量增长
     source: approved zh translation; facts per registry entity, 2026-10-19
   gloo:
     status: approved
@@ -1265,14 +1097,6 @@ descriptions:
   gmi-cloud:
     status: approved
     text: GMI Cloud 是全球化 AI 云平台，提供 GPU 实例、集群和高吞吐推理 API
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  go-moonbeam:
-    status: approved
-    text: Go Moonbeam 是文本内容生成服务，覆盖多种内容类型
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  goenhance:
-    status: approved
-    text: GoEnhance 是 AI 视频与图像生成及风格化平台，支持角色动画和镜头构图，能把实拍视频转成动漫、3D 或像素风
     source: approved zh translation; facts per registry entity, 2026-10-19
   goodcall:
     status: approved
@@ -1394,10 +1218,6 @@ descriptions:
     status: approved
     text: 15 分钟书籍摘要，提供文本与音频版本，配可视化呈现和个性化推荐
     source: approved zh translation; facts per registry entity, 2026-10-19
-  health-harbor:
-    status: approved
-    text: 帮医疗机构自动拨打保险福利核验电话并接听患者来电的软件
-    source: approved zh translation; facts per registry entity, 2026-10-19
   hedra:
     status: approved
     text: Hedra 是专注角色表演的 AI 视频平台，用 Character 模型和实时数字人把图像与文本变成会说话的角色视频
@@ -1462,10 +1282,6 @@ descriptions:
     status: approved
     text: Hume 推出的语音语言模型系列，用于生成富有表现力的语音
     source: approved zh translation; facts per registry entity, 2026-10-19
-  humind:
-    status: approved
-    text: 面向网店的购物助手，回答商品问题并通过同步的商品目录引导顾客
-    source: approved zh translation; facts per registry entity, 2026-10-19
   hunyuan:
     status: approved
     text: Tencent 的 Hunyuan 模型家族，覆盖语言、图像、视频与三维内容生成
@@ -1494,10 +1310,6 @@ descriptions:
     status: approved
     text: Hyperstack 是欧洲的绿色 GPU 云，为训练与推理提供 NVIDIA 基础设施
     source: approved zh translation; facts per registry entity, 2026-10-19
-  hypotenuse:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 面向电商的 AI 写作平台，以品牌语感生成商品文案，并针对搜索引擎与电商平台优化
   hyro:
     status: approved
     text: 医疗语音与聊天自动化工具，覆盖患者接入、预约排期与咨询支持
@@ -1513,18 +1325,6 @@ descriptions:
   ideogram-model:
     status: approved
     text: 以图像内文字渲染见长的文生图模型
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  incymo:
-    status: approved
-    text: Incymo 是游戏变现平台，提供广告优化和玩家行为分析
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  induced:
-    status: approved
-    text: Human-in-the-loop 的 RPA，用 AI 自动执行网页端任务
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  indyx:
-    status: approved
-    text: 数字衣橱应用，支持登记衣物、规划穿搭并记录穿着情况
     source: approved zh translation; facts per registry entity, 2026-10-19
   infinitus:
     status: approved
@@ -1558,14 +1358,6 @@ descriptions:
     status: approved
     text: Inworld 的实时文本转语音模型，支持多种语言
     source: approved zh translation; facts per registry entity, 2026-10-19
-  irender:
-    status: approved
-    text: iRender 是面向创作者的 GPU 渲染云，为 Blender、Unreal 等软件提供渲染加速
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  jamie:
-    status: approved
-    text: 会议助手，记录谈话内容，生成笔记、摘要和行动项
-    source: approved zh translation; facts per registry entity, 2026-10-19
   jarvis-labs:
     status: approved
     text: Jarvis Labs 是 GPU 云平台，一键即可创建预置深度学习框架的环境
@@ -1585,10 +1377,6 @@ descriptions:
   jobright:
     status: approved
     text: AI 求职副驾驶，匹配岗位、自动填写申请，并优化简历、生成求职信
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  jogg:
-    status: approved
-    text: JoggAI 是 AI 视频平台，用会说话的数字人制作短视频，还能把播客音频转成视频、翻译视频并做对口型
     source: approved zh translation; facts per registry entity, 2026-10-19
   joinbrix:
     status: approved
@@ -1623,10 +1411,6 @@ descriptions:
     status: approved
     text: 金融服务语音 AI agent 平台，专注抵押贷款业务
     source: approved zh translation; facts per registry entity, 2026-10-19
-  kater:
-    status: approved
-    text: 企业 AI 报表平台，用自然语言提问即可获得决策洞察与分析流程
-    source: approved zh translation; facts per registry entity, 2026-10-19
   kea:
     status: approved
     text: 餐厅电话与短信点餐软件，与 POS 系统对接
@@ -1658,10 +1442,6 @@ descriptions:
   knowt:
     status: approved
     text: 学习工具，把笔记、视频和 PDF 变成 AI 闪卡与练习测验，支持间隔重复复习和课堂笔记记录
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  komo:
-    status: approved
-    text: Komo 是无广告的生成式 AI 搜索平台，支持对话式搜索与社区驱动的发现
     source: approved zh translation; facts per registry entity, 2026-10-19
   kore-ai:
     source: approved zh translation; facts per registry entity, 2026-10-19
@@ -1715,10 +1495,6 @@ descriptions:
     status: approved
     text: LeaderGPU 提供 GPU 服务器租用，专注深度学习负载，涵盖训练与图像处理
     source: approved zh translation; facts per registry entity, 2026-10-19
-  leexi:
-    status: approved
-    text: 会议助手，录制并转录通话，生成摘要和后续待办
-    source: approved zh translation; facts per registry entity, 2026-10-19
   legora:
     status: approved
     text: 律师的 AI 工作空间，加速文书起草、法律检索与团队协作
@@ -1747,10 +1523,6 @@ descriptions:
     status: approved
     text: Lightpanda 是用 Zig 写的开源无头浏览器，兼容 Puppeteer 和 Playwright，面向网页自动化、抓取与 AI agent，另提供云服务
     source: approved zh translation; facts per registry entity, 2026-10-19
-  lightscreen:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 语音 AI 招聘平台，AI 面试官评估沟通与匹配度，自动完成简历筛选、背调与约面
   lingokids:
     status: approved
     text: 面向 2-8 岁儿童的语言学习应用，借助互动游戏与语音识别教学
@@ -1783,10 +1555,6 @@ descriptions:
     status: approved
     text: 让用户盲测并排比较 LLM 回答并投票的平台，汇总大众投票生成模型排行榜
     source: approved zh translation; facts per registry entity, 2026-10-19
-  lockedinai:
-    status: approved
-    text: 实时面试与会议助手，提供回答建议、编程副驾驶，并支持自动投递求职申请
-    source: approved zh translation; facts per registry entity, 2026-10-19
   logseq:
     status: approved
     text: 以隐私为先的本地知识库，构建在 Markdown 与双向链接之上
@@ -1795,10 +1563,6 @@ descriptions:
     status: approved
     text: 为餐厅接听电话的 AI，处理点餐、订位和顾客咨询
     source: approved zh translation; facts per registry entity, 2026-10-19
-  lookverse:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 主打时尚品类的 AI 视觉购物平台，把商品搜索与发现做成个性化、预测式体验
   loom:
     status: approved
     text: Loom 支持一键录屏和分享，附带 AI 视频增强、文本剪辑与跨平台协作功能
@@ -1827,17 +1591,9 @@ descriptions:
     status: approved
     text: Luma 的 Ray 模型家族，支持以文本、图像或视频为条件的视频生成与编辑，可通过 Luma Dream Machine 和 Luma API 使用
     source: approved zh translation; facts per registry entity, 2026-10-19
-  luminous:
-    status: approved
-    text: Aleph Alpha 推出的语言模型家族，支持多语言文本与图像分析
-    source: approved zh translation; facts per registry entity, 2026-10-19
   lyria:
     status: approved
     text: Google 推出的音乐生成模型，已与 YouTube 集成
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  magic3d:
-    status: approved
-    text: Magic3D 是高分辨率的文本到 3D 内容生成模型，面向图形与视觉技术研究
     source: approved zh translation; facts per registry entity, 2026-10-19
   magical:
     status: approved
@@ -1871,10 +1627,6 @@ descriptions:
   martian:
     status: approved
     text: 模型路由平台，为每个请求自动选择 LLM，在成本、延迟与输出质量之间取得平衡
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  mathgpt:
-    status: approved
-    text: 图片识题的数学计算器，用视频和动画演示解题过程
     source: approved zh translation; facts per registry entity, 2026-10-19
   mathgptpro:
     status: approved
@@ -1940,10 +1692,6 @@ descriptions:
     source: approved zh translation; facts per registry entity, 2026-10-19
     status: approved
     text: agent 化的招聘平台，AI 自动寻访候选人并生成面试笔记与评分卡，对接主流 ATS
-  metoro:
-    status: approved
-    text: 面向 Kubernetes 的 AI SRE 与可观测性平台，基于 eBPF 遥测发现生产问题并排查告警
-    source: approved zh translation; facts per registry entity, 2026-10-19
   metronome:
     status: approved
     text: Metronome 是用量计费平台，自动化计费模型，支持实时调价
@@ -1951,10 +1699,6 @@ descriptions:
   micro1:
     status: approved
     text: AI 招聘平台，内置语音面试官 Zara，并提供承接数据标注与 AI 训练数据业务的全球人才队伍
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  midi-agent:
-    status: approved
-    text: MIDI Agent 是 VST 与 AU 插件，借助自然语言与主流 AI 模型（ChatGPT、Claude、Gemini、Grok）生成和转录 MIDI
     source: approved zh translation; facts per registry entity, 2026-10-19
   midjourney-model:
     source: approved zh translation; facts per registry entity, 2026-10-19
@@ -1964,14 +1708,6 @@ descriptions:
     status: approved
     text: Mindbody 服务健身、水疗与养生行业，预约、收款和营销都在一个平台上完成
     source: approved zh translation; facts per registry entity, 2026-10-19
-  mindgrasp:
-    status: approved
-    text: AI 学习平台，上传文档即可生成笔记、闪卡与测验
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  mindsera:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: AI 心理健身日记应用，支持文字、语音与拍照记录，自动分析情绪并内置 50 多种思维模型模板
   minimax-model:
     status: approved
     text: MiniMax 的语言模型家族，权重开放，覆盖文本生成、编码与工具辅助工作流，当前版本 M2.7
@@ -1996,10 +1732,6 @@ descriptions:
     status: approved
     text: Mistral AI 的通用语言模型家族，按 Small、Medium、Large 分档（如 Mistral Large 2、Mistral Medium 3），通过 la Plateforme API 提供并支持企业部署
     source: approved zh translation; facts per registry entity, 2026-10-19
-  mix-audio-agent:
-    status: approved
-    text: Mix Audio Agent 是一套 AI 音乐工具集，覆盖配乐、Remix、分轨分离和音乐分析
-    source: approved zh translation; facts per registry entity, 2026-10-19
   mobalytics:
     status: approved
     text: Mobalytics 是游戏数据分析工具，支持多款热门游戏
@@ -2019,10 +1751,6 @@ descriptions:
   moego:
     status: approved
     text: 面向宠物寄养、美容和日托门店的运营管理软件
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  molypix:
-    status: approved
-    text: MolyPix 是 AI 平面设计工具，从文本提示生成可编辑的分层图像
     source: approved zh translation; facts per registry entity, 2026-10-19
   moments-lab:
     status: approved
@@ -2047,10 +1775,6 @@ descriptions:
   monograph:
     status: approved
     text: Monograph 是建筑与工程设计团队的项目管理平台，统一管理项目预算、排期与开票
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  morph:
-    status: approved
-    text: 集表格、数据库与 AI 分析于一体的无代码数据工作室
     source: approved zh translation; facts per registry entity, 2026-10-19
   mostly-ai:
     status: approved
@@ -2091,18 +1815,6 @@ descriptions:
   musicgen:
     status: approved
     text: Meta 开源的音乐生成模型，属于 AudioCraft 仓库的一部分
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  musico:
-    status: approved
-    text: Musico 是生成式音乐引擎，产出可自适应的免版税配乐
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  my-map-ai:
-    status: approved
-    text: My Map AI 在聊天界面中生成条理清晰的 AI 学习速查表和快速参考指南
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  myminutes:
-    status: approved
-    text: 音频笔记应用，转录录音并整理成结构化笔记
     source: approved zh translation; facts per registry entity, 2026-10-19
   n8n:
     status: approved
@@ -2180,17 +1892,9 @@ descriptions:
     status: approved
     text: Notte 是面向 AI agent 的浏览器平台，提供具有持久身份的托管云浏览器会话、登录凭证库和为语言模型优化的页面提取
     source: approved zh translation; facts per registry entity, 2026-10-19
-  noty-ai:
-    status: approved
-    text: 会议助手，转录并总结谈话，把讨论内容转成待办任务
-    source: approved zh translation; facts per registry entity, 2026-10-19
   novaapp:
     status: approved
     text: 基于 GPT-4o 和 Gemini 的跨平台聊天助手，提供问答、写作帮助和文字校对
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  novita-ai:
-    status: approved
-    text: 通过 API 调用大量 AI 模型的云平台，同时提供面向训练与推理的弹性 GPU 算力
     source: approved zh translation; facts per registry entity, 2026-10-19
   numa:
     status: approved
@@ -2200,17 +1904,9 @@ descriptions:
     status: approved
     text: 基于微服务的 GPU 加速推理平台，支持自托管或在云端部署 AI 模型
     source: approved zh translation; facts per registry entity, 2026-10-19
-  nyxai:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: NyxAI 出品的全合成 AI 摄影图库，覆盖食物、动物与风景，由扩散模型与 GAN 生成，可免费商用
   obsidian:
     status: approved
     text: 本地优先的 Markdown 笔记应用，具备双向链接、关系图谱、画布和可扩展的插件生态
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  oneirocom:
-    status: approved
-    text: Oneirocom 是元宇宙平台，将 AI 与分布式沉浸式叙事技术结合，提供互动体验
     source: approved zh translation; facts per registry entity, 2026-10-19
   onton:
     source: approved zh translation; facts per registry entity, 2026-10-19
@@ -2244,14 +1940,6 @@ descriptions:
     status: approved
     text: 统一的 LLM API 平台，单一端点即可调用多家提供商的众多语言模型
     source: approved zh translation; facts per registry entity, 2026-10-19
-  openvc:
-    status: approved
-    text: OpenVC 是免费平台，帮初创公司创始人对接庞大的投资人数据库，并提供路演 Deck 分享、CRM 和自动跟进功能
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  openwardrobe:
-    status: approved
-    text: 数字衣橱应用，用来整理衣物和创建穿搭
-    source: approved zh translation; facts per registry entity, 2026-10-19
   opik:
     status: approved
     text: Comet 开源的 LLM 与 AI agent 应用追踪、评估及监控平台（Apache-2.0 许可证），覆盖开发与生产环境
@@ -2259,14 +1947,6 @@ descriptions:
   opus:
     status: approved
     text: OpusClip 用 AI 把长录像剪成短片，自动加字幕、调整画幅、去除静音，还支持基于文本的剪辑
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  originality-ai:
-    status: approved
-    text: 内容质量工具，集 AI 检测、抄袭查重、事实核查和可读性评估于一体
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  os-atlas:
-    status: approved
-    text: OS-Atlas 是开源的 GUI grounding 基础动作模型，在大规模跨平台界面元素数据集上训练，面向通用 GUI agent
     source: approved zh translation; facts per registry entity, 2026-10-19
   otter:
     status: approved
@@ -2292,10 +1972,6 @@ descriptions:
     status: approved
     text: 端到端 AI 配音与视频本地化平台，配人工质检，2025 年被 RWS 收购
     source: approved zh translation; facts per registry entity, 2026-10-19
-  paperguide:
-    status: approved
-    text: AI 研究助手，自动检索文献、起草文献综述并管理引用
-    source: approved zh translation; facts per registry entity, 2026-10-19
   paradigm:
     status: approved
     text: 电子表格形态的智能体研究平台，单元格内可运行 AI agent，并行完成数据搜索、增强与操作
@@ -2316,18 +1992,10 @@ descriptions:
     status: approved
     text: LLM 与 AI agent 的评估测试平台，提供自动化评分基准和 agent 模拟
     source: approved zh translation; facts per registry entity, 2026-10-19
-  paxo:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 移动端优先的 AI 会议速记应用，在 iPhone 上录音并生成清晰可执行的笔记，主打随身速记场景
   payman:
     source: approved zh translation; facts per registry entity, 2026-10-19
     status: approved
     text: 面向银行与信用社的 AI agent 支付设施，以语音或文字执行付款、转账与账户分析，通过 SOC 2 Type II 认证
-  penseum:
-    status: approved
-    text: 按上传资料定制笔记、闪卡与测验内容的 AI 学习平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
   pepper-content:
     status: approved
     text: 具备 AI 能力的内容营销平台，同时运营一个由专家把关的创作者人才市场
@@ -2376,10 +2044,6 @@ descriptions:
     status: approved
     text: 面向品牌的电商平台，把采购、履约、营销与 AI 辅助运营放进同一套系统
     source: approved zh translation; facts per registry entity, 2026-10-19
-  pig:
-    status: approved
-    text: 用 computer-use AI 操作 Windows 桌面应用的自动化平台，提供聊天界面、agent API 和 SDK，默认自托管
-    source: approved zh translation; facts per registry entity, 2026-10-19
   pika:
     source: approved zh translation; facts per registry entity, 2026-10-19
     status: approved
@@ -2387,10 +2051,6 @@ descriptions:
   pinecone:
     status: approved
     text: 全托管无服务器向量数据库服务，提供语义搜索与推荐查询 API，不支持自托管
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  pirr:
-    status: approved
-    text: Pirr 是创作浪漫与情色故事的 AI 平台
     source: approved zh translation; facts per registry entity, 2026-10-19
   pixelcut:
     status: approved
@@ -2424,10 +2084,6 @@ descriptions:
     status: approved
     text: Podbean 集播客录制、发布、分发与变现于一体，并提供音频/视频托管与直播能力
     source: approved zh translation; facts per registry entity, 2026-10-19
-  podwise:
-    status: approved
-    text: Podwise 是播客学习应用，转录单集并生成结构化摘要、思维导图和笔记
-    source: approved zh translation; facts per registry entity, 2026-10-19
   poe:
     status: approved
     text: Quora 旗下平台，在一个界面中使用多个 AI 聊天机器人与语言模型，支持用户自建 bot 并提供 API
@@ -2443,14 +2099,6 @@ descriptions:
   pomelli:
     status: approved
     text: Pomelli 是 AI 设计工具，分析企业网站 URL 后生成与品牌相符的营销物料
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  popai:
-    status: approved
-    text: AI 助手应用，支持与文档对话、制作幻灯片、解答作业和生成图像
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  portaly:
-    status: approved
-    text: AI 平台，从社交媒体内容一键生成品牌展示页
     source: approved zh translation; facts per registry entity, 2026-10-19
   praison-ai:
     status: approved
@@ -2472,10 +2120,6 @@ descriptions:
     status: approved
     text: Prezent 是面向生命科学与科技企业的一体化 AI 演示平台，按行业、公司和受众定制，结合 AI agent、软件与专家服务
     source: approved zh translation; facts per registry entity, 2026-10-19
-  printgen:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 按需定制印花服务，把文字描述变成 T 恤与卫衣图案，下单才生产、无起订量，美国境内免运费
   prisma-labs:
     status: approved
     text: Prisma Labs 是一家专注深度学习产品的移动技术公司
@@ -2512,11 +2156,6 @@ descriptions:
     status: approved
     text: AI 作业助手，用分步讲解回答数学、科学等学科问题
     source: approved zh translation; facts per registry entity, 2026-10-19
-  quil:
-    status: approved
-    text: 招聘机构 AI 助手（原 Quil，更名 CoRecruit），自动写面试笔记并同步 ATS
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    verified: '2026-10-18'
   quip:
     status: approved
     text: 嵌入 Salesforce 的实时文档协作工具，整合了电子表格与聊天功能
@@ -2576,10 +2215,6 @@ descriptions:
   recall-ai:
     status: approved
     text: 统一 API，一个接口即可获取 Zoom/Meet 会议录制、实时转录和元数据
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  reccloud:
-    status: approved
-    text: RecCloud 是 AI 音视频工具集，支持转写、配音、字幕和短视频生成
     source: approved zh translation; facts per registry entity, 2026-10-19
   recraft-model:
     status: approved
@@ -2697,10 +2332,6 @@ descriptions:
     status: approved
     text: Rotor Videos 是面向音乐人的 AI 剪辑平台，专注生成音乐视频
     source: approved zh translation; facts per registry entity, 2026-10-19
-  rss-com:
-    status: approved
-    text: RSS.com 是播客托管服务，提供无限存储、跨平台统计与动态广告
-    source: approved zh translation; facts per registry entity, 2026-10-19
   runpod:
     status: approved
     text: RunPod 是全球分布的 GPU 云，可即时部署 Llama 等模型用于训练和推理
@@ -2717,17 +2348,9 @@ descriptions:
     status: approved
     text: 为金融服务与投行领域专家打造的 AI 知识发现平台
     source: approved zh translation; facts per registry entity, 2026-10-19
-  sameday-ai:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 面向暖通、水管、屋顶、光伏等上门服务行业的语音 AI 接线平台，全天候接听并下单，发起外呼营销，对接 ServiceTitan
   scale:
     status: approved
     text: 为 AI 实验室、企业与政府提供数据标注、数据整理与模型评估服务的平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  scarlett-panda:
-    status: approved
-    text: Scarlett Panda 能在 30 秒内生成定制插画的睡前故事，适合家庭亲子共读
     source: approved zh translation; facts per registry entity, 2026-10-19
   scholarcy:
     status: approved
@@ -2741,14 +2364,6 @@ descriptions:
     status: approved
     text: ScrapingBee 提供网页抓取 REST API，绕过反爬虫限制提取网页数据
     source: approved zh translation; facts per registry entity, 2026-10-19
-  scrapybara:
-    status: approved
-    text: Scrapybara 为 AI agent 即时开通云端桌面环境，让 agent 远程操作浏览器与计算机
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  screen-studio:
-    status: approved
-    text: Screen Studio 是 Mac 专用录屏软件，自动平滑光标轨迹、放大重点区域并优化动态效果
-    source: approved zh translation; facts per registry entity, 2026-10-19
   scribe:
     status: approved
     text: 录制屏幕上的操作，自动生成带截图的分步指南，可用于培训、客服支持和流程文档
@@ -2756,10 +2371,6 @@ descriptions:
   scrunch-ai:
     status: approved
     text: Agent Experience Platform（AXP），把品牌内容以压缩、结构化、机器可读的形式提供给 AI agent 和爬虫，按 LLM 解析、理解与返回内容的方式做了优化
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  search1-api:
-    status: approved
-    text: Search1 API 为 AI agent 提供网页访问基础设施，经由 REST、MCP 和 CLI 交付多引擎网页与新闻搜索、agentic 搜索、抓取及 sitemap API
     source: approved zh translation; facts per registry entity, 2026-10-19
   second-nature:
     status: approved
@@ -2777,10 +2388,6 @@ descriptions:
     status: approved
     text: 会议助手，录制并转录会议，整理出笔记、待办和摘要
     source: approved zh translation; facts per registry entity, 2026-10-19
-  sensei-ai:
-    status: approved
-    text: 浏览器内的面试助手，实时生成结构化回答
-    source: approved zh translation; facts per registry entity, 2026-10-19
   sereal:
     status: approved
     text: Sereal+ 是免费短剧平台，收录多国迷你剧，用 AI 做个性化推荐
@@ -2788,10 +2395,6 @@ descriptions:
   serpapi:
     status: approved
     text: SerpApi 抓取 Google 等搜索引擎的结果，返回结构化数据，代理、验证码和解析都由它处理
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  serper:
-    status: approved
-    text: Serper 是搜索 API 服务，为应用和 AI agent 返回结构化的 Google 搜索结果
     source: approved zh translation; facts per registry entity, 2026-10-19
   servicetitan:
     status: approved
@@ -2845,33 +2448,13 @@ descriptions:
     status: approved
     text: Slidesgo 提供数万套免费 Google/PowerPoint 模板下载
     source: approved zh translation; facts per registry entity, 2026-10-19
-  slidesgpt-ai:
-    status: approved
-    text: SlidesGPT AI 基于文本提示生成幻灯片，输出自带备注和主题样式
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  smartly-ai:
-    status: approved
-    text: 用于搭建跨设备对话式应用的平台，覆盖 Messenger、Alexa 等渠道
-    source: approved zh translation; facts per registry entity, 2026-10-19
   smolagents:
     status: approved
     text: Hugging Face 出品的极简开源 agent 库，CodeAgent 把动作写成 Python 代码执行，可对接任意语言模型
     source: approved zh translation; facts per registry entity, 2026-10-19
-  snipd:
-    status: approved
-    text: Snipd 是 AI 播客播放器，自动转录单集，听众可保存高光片段、与单集对话并导出笔记
-    source: approved zh translation; facts per registry entity, 2026-10-19
   snorkel-ai:
     status: approved
     text: 以数据为中心的 AI 平台，用程序化方式标注训练数据、生成合成数据，支撑机器学习模型的构建与调整
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  sobrief:
-    status: approved
-    text: 书籍摘要库，提供 10 分钟 AI 音频与文本摘要，支持 40 种语言
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  solo:
-    status: approved
-    text: SOLO 是 AI 影视制作公司，用 AI 制作短片和广告
     source: approved zh translation; facts per registry entity, 2026-10-19
   solvely:
     status: approved
@@ -2909,10 +2492,6 @@ descriptions:
     status: approved
     text: 网页端角色扮演聊天平台，不设内容审查，用户创建的 AI 角色库庞大，含成人（NSFW）内容
     source: approved zh translation; facts per registry entity, 2026-10-19
-  spoken:
-    status: approved
-    text: 围绕价格进行商品发现与搜索的平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
   spothopper:
     status: approved
     text: 餐饮营销平台，覆盖建站、社交媒体、邮件和订位管理
@@ -2937,10 +2516,6 @@ descriptions:
     status: approved
     text: 内置 AI 教练的瞄准训练器，含 Valorant 等游戏官方训练内容
     source: approved zh translation; facts per registry entity, 2026-10-19
-  stenography:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 结合 AI 与代码解析的代码文档工具，保存即更新文档，提供 VS Code 插件与解释 API
   stitch:
     status: approved
     text: Google 的免费实验项目，按文字与图片提示生成 UI 设计和前端代码，可导出到 Figma 和 React
@@ -2949,10 +2524,6 @@ descriptions:
     status: approved
     text: StoReel 是专注 1-2 分钟短剧的手机应用，片库收韩剧和华语剧，支持按集付费或看广告解锁
     source: approved zh translation; facts per registry entity, 2026-10-19
-  storiesforkids-ai:
-    status: approved
-    text: StoriesForKids.ai 是把真实情境转化为图画书故事和插画的 AI 平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
   story-com:
     status: approved
     text: Story.com 用于创作带互动选项和 AI 动画视频的 AI 故事
@@ -2960,26 +2531,6 @@ descriptions:
   story-lumi:
     status: approved
     text: Story Lumi 由 Colin Kaepernick 创立，帮助创作者发布文字和图像内容
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  story-spark:
-    status: approved
-    text: Story Spark 是不限长度的 AI 故事生成器，支持续写和记忆
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  storybee:
-    status: approved
-    text: StoryBee 是专注童话题材的 AI 故事与插画生成平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  storybook-ai:
-    status: approved
-    text: StoryBook AI 是根据提示词创作互动儿童睡前故事与插画的平台
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  storybooks:
-    status: approved
-    text: Storybooks 是 AI 平台，一键生成可互动的儿童故事和插画
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  storywizard-ai:
-    status: approved
-    text: Storywizard.ai 是 AI 教育工具，为孩子生成个性化的学习故事
     source: approved zh translation; facts per registry entity, 2026-10-19
   strawberrybrowser:
     status: approved
@@ -3024,10 +2575,6 @@ descriptions:
   supernormal:
     status: approved
     text: 会议笔记软件，录制谈话内容，生成摘要和行动项，还能撰写跟进文档
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  superwhisper:
-    status: approved
-    text: Superwhisper 是语音听写应用，把说话转成带格式的文字，桌面和移动应用都能用
     source: approved zh translation; facts per registry entity, 2026-10-19
   supio:
     status: approved
@@ -3090,19 +2637,11 @@ descriptions:
     status: approved
     text: 持久化执行平台，故障时保留工作流状态、恢复崩溃进程，并为 LangGraph、OpenAI Agents SDK 等 agent 框架提供官方 SDK 集成
     source: approved zh translation; facts per registry entity, 2026-10-19
-  terrakotta:
-    status: approved
-    text: 商业地产行业的潜客开发平台，把房源数据与电话外呼流程结合起来
-    source: approved zh translation; facts per registry entity, 2026-10-19
   text-cortex-ai:
     status: approved
     text: 可嵌入任意文本框的 AI 写作助手，提供改写与摘要等工具，已转向企业级 AI 智能体平台
     source: approved zh translation; facts per registry entity, 2026-10-19
     verified: '2026-10-18'
-  the-culture-dao:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 用 $CULTUR 代币资助虚拟人、AI 游戏与电影创作的 Web3 组织
   thoughtly:
     status: approved
     text: 语音 agent 开发平台，主打销售触达场景
@@ -3147,33 +2686,17 @@ descriptions:
     status: approved
     text: 字节跳动推出的 AI 原生 IDE，把编程任务拆解成步骤逐一实现，并提供端到端完成任务的自主模式
     source: approved zh translation; facts per registry entity, 2026-10-19
-  trancy:
-    status: approved
-    text: 自动为视频生成双语字幕，并配套生成学习卡片
-    source: approved zh translation; facts per registry entity, 2026-10-19
   trello:
     status: approved
     text: 看板式协作工具，用卡片和列表直观管理项目任务
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  trickle:
-    status: approved
-    text: AI 应用构建平台，其 Magic Canvas 工作区负责构建与部署全栈应用和 AI Agent，并自带内置数据库
     source: approved zh translation; facts per registry entity, 2026-10-19
   trigger-dev:
     status: approved
     text: 开源的 TypeScript 框架和云平台，用于构建持久化后台工作流与编排 AI agent，内置重试、状态管理和可观测性
     source: approved zh translation; facts per registry entity, 2026-10-19
-  trillet:
-    status: approved
-    text: 用于客户互动和业务流程的 AI 语音呼叫软件
-    source: approved zh translation; facts per registry entity, 2026-10-19
   tripo3d:
     status: approved
     text: 网页端 3D 生成平台，从文本、图片或草图生成成品级 3D 模型，支持 AI 贴图与自动绑定
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  tunee:
-    status: approved
-    text: Tunee 是 AI 音乐创作平台，可从文字、图片、音频或视频生成歌曲，内置母带处理、Remix、分轨分离与音乐视频工具
     source: approved zh translation; facts per registry entity, 2026-10-19
   turboscribe:
     status: approved
@@ -3267,14 +2790,6 @@ descriptions:
     status: approved
     text: Google Cloud 的机器学习平台，提供模型训练与 MLOps 工具，并通过统一 API 托管调用 Gemini 模型
     source: approved zh translation; facts per registry entity, 2026-10-19
-  verve-ai:
-    status: approved
-    text: AI 面试陪练助手，实时给出建议，并优化冷邮件与简历
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  vidau:
-    status: approved
-    text: VidAU 把产品 URL 转成短视频广告，附带 AI 数字人、去字幕和多语言配音功能
-    source: approved zh translation; facts per registry entity, 2026-10-19
   videoleap:
     status: approved
     text: Videoleap 是 AI 视频编辑器，带特效、无限变焦和面向社交媒体内容的模板
@@ -3283,10 +2798,6 @@ descriptions:
     source: approved zh translation; facts per registry entity, 2026-10-19
     status: approved
     text: 生数科技的视频生成模型家族，支持文生视频与多参考生成，含实时交互的 Vidu S
-  visily:
-    status: approved
-    text: Visily 面向非设计师，从截图、草图或文本提示生成可编辑的线框图和样机
-    source: approved zh translation; facts per registry entity, 2026-10-19
   vivago-ai:
     status: approved
     text: Vivago AI 是免费 AI 创作平台，支持文生视频、图生视频和图像编辑
@@ -3298,10 +2809,6 @@ descriptions:
   vizly:
     status: approved
     text: AI 数据分析师，支持聊天式提问并自动生成可视化报告
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  vmeg:
-    status: approved
-    text: VMEG 是 AI 视频本地化平台，支持 170 多种语言的配音、翻译和对口型，也能生成短视频
     source: approved zh translation; facts per registry entity, 2026-10-19
   voctiv:
     status: approved
@@ -3338,10 +2845,6 @@ descriptions:
   wave-ai:
     status: approved
     text: Wave AI 是会议录音助手，自动完成多语言转录并生成摘要
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  wavel:
-    status: approved
-    text: Wavel 是 AI 语音平台，提供自然语音克隆、多语言配音和视频剪辑
     source: approved zh translation; facts per registry entity, 2026-10-19
   weaviate:
     status: approved
@@ -3428,10 +2931,6 @@ descriptions:
     status: approved
     text: You.com 现为 LLM 和企业应用提供网页搜索 API，此前曾做消费级 AI 搜索引擎
     source: approved zh translation; facts per registry entity, 2026-10-19
-  youai:
-    source: approved zh translation; facts per registry entity, 2026-10-19
-    status: approved
-    text: 阿姆斯特丹工作室，用 GAN 让历史画像与老照片开口说话，为博物馆与品牌定制会说话的肖像
   yuma:
     status: approved
     text: 电商客服平台，跨渠道接待并处理买家咨询
@@ -3541,10 +3040,6 @@ descriptions:
     status: approved
     text: 读取已知 URL 并返回干净 Markdown、语义 HTML 或结构化 JSON 的网页正文 API。
     source: Registry official product and API evidence review, 2026-11-06
-  valyu:
-    status: approved
-    text: 提供证据检索与 DeepResearch 服务的平台，可交付带引用的报告、结构化结果和文件。
-    source: Registry directed research evidence review, 2026-11-06
   felo:
     status: approved
     text: 提供搜索、深度研究及 Agent 集成的应用平台。
@@ -3609,7 +3104,239 @@ descriptions:
     status: approved
     text: 提供 Deep Review 等多篇论文综合与文献分析流程的学术研究平台。
     source: Registry official research feature documentation, 2026-11-06
-  outcrawl:
+  openai-prism:
     status: approved
-    text: 面向 AI Agent 的网页基础设施，提供通过 CDP 连接的云浏览器会话、网页搜索、抓取与爬取 API、会话回放，以及开源浏览器 Agent。
-    source: Registry product description and official Scout repository review, 2026-11-09
+    text: OpenAI 推出的科研写作与论文辅助环境。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  paperpal:
+    status: approved
+    text: 面向学术研究者与期刊投稿的 AI 英文论文润色与写作助手。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  scribbr:
+    status: approved
+    text: 提供学术校对、引用生成与查重服务的科研写作平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  toolify:
+    status: approved
+    text: 收录全球 AI 产品、流量排行与分类导航的 AI 工具目录平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  futurepedia:
+    status: approved
+    text: 按工作流与行业分类的 AI 工具发现与评测目录。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  ollama:
+    status: approved
+    text: 支持本地一键运行与管理开源大语言模型的跨平台运行时工具。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  modelscope:
+    status: approved
+    text: 阿里云推出的开源 AI 模型社区与托管平台（魔搭社区）。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  ace-step:
+    status: approved
+    text: 开源音乐生成基础模型，支持高质量歌曲与伴奏合成。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  elevenlabs-music:
+    status: approved
+    text: ElevenLabs 推出的多风格商业级 AI 音乐生成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  minimax-music-2-5:
+    status: approved
+    text: MiniMax 推出的多语言人声与编曲音乐生成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  stable-audio-model:
+    status: approved
+    text: Stability AI 推出的音频与音乐生成模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  hy-world:
+    status: approved
+    text: 腾讯混元推出的开源 3D 世界生成与空间建模模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  trellis:
+    status: approved
+    text: 微软研究院推出的原生 3D 资产生成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  tripo:
+    status: approved
+    text: VAST 推出的高速文本/图像转 3D 模型生成基础模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  marble:
+    status: approved
+    text: World Labs 推出的交互式 3D 空间世界生成与编辑产品。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  world-labs-atlas:
+    status: approved
+    text: World Labs 推出的 14B 参数空间智能多模态世界模型，统一 3D 生成、重建与仿真。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  happywan:
+    status: approved
+    text: 阿里云推出的全流程开源视频生成与多镜头叙事模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  amazon-nova:
+    status: approved
+    text: 亚马逊推出的多模态基础模型家族，涵盖文本、图像与视频理解生成。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  amazon-ergo:
+    status: approved
+    text: Amazon Frontier Model Research 推出的 1.1T 参数开源权重稀疏 MoE 编程与智能体模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  bytedance-seed-model:
+    status: approved
+    text: 字节跳动 Seed 团队推出的多模态与代码基础模型家族。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  baidu-ernie-model:
+    status: approved
+    text: 百度文心大模型系列，覆盖通用对话、推理与多模态能力。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cohere-command:
+    status: approved
+    text: Cohere 面向企业检索增强与工具调用的 Command 模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  deepswe:
+    status: approved
+    text: Agentica 推出的开源强化学习软件工程推理模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  skywork-swe:
+    status: approved
+    text: 昆仑万维天工推出的开源软件工程代码修复模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  lingma-swe-gpt:
+    status: approved
+    text: 阿里通义灵码推出的面向软件开发全流程的开源代码模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cognition-swe:
+    status: approved
+    text: Cognition 为 Devin 与 Windsurf 打造的软件工程专用模型家族。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cursor-composer:
+    status: approved
+    text: Cursor 面向快速代码编辑与多文件重构的专用编程模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  codestral:
+    status: approved
+    text: Mistral AI 推出的代码生成与补全专用模型系列。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  aurora-image:
+    status: approved
+    text: xAI 推出的高保真图像生成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  amazon-nova-canvas:
+    status: approved
+    text: 亚马逊推出的企业级图像生成与编辑模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  z-image:
+    status: approved
+    text: 阿里巴巴通义实验室推出的高效文生图基础模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  bria-fibo:
+    status: approved
+    text: Bria AI 推出的合规可商用视觉生成基础模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cosyvoice:
+    status: approved
+    text: 阿里通义实验室推出的开源多语言零样本语音合成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  chatterbox:
+    status: approved
+    text: Resemble AI 推出的开源低延迟情绪可控语音合成模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  amazon-nova-sonic:
+    status: approved
+    text: 亚马逊推出的实时双向语音理解与合成基础模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  deepgram-flux:
+    status: approved
+    text: Deepgram 推出的低延迟对话式语音识别模型。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  zed-delta:
+    status: approved
+    text: Zed 推出的高速协作代码与开发状态协同平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  canva-cora:
+    status: approved
+    text: Canva 推出的多步骤设计智能体，支持端到端品牌视觉创作。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  hyperframes:
+    status: approved
+    text: HeyGen 推出的开源代码驱动视频生成与渲染框架。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  remotion:
+    status: approved
+    text: 使用 React 编程式构建、预览与批量渲染视频的开源框架。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  revideo:
+    status: approved
+    text: 基于 TypeScript 的开源自动化代码视频生成框架。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  motion-canvas:
+    status: approved
+    text: 用于制作程序化矢量动画与技术演示视频的 TypeScript 开源框架。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  shotstack:
+    status: approved
+    text: 面向开发者的云端代码化视频剪辑与批量渲染 API 平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  ora-platform:
+    status: approved
+    text: 面向企业与开发者的全栈 AI 智能体编排与运行平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  deepseek-harness:
+    status: approved
+    text: DeepSeek 推出的开源智能体工具调用与执行框架。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cursor-origin:
+    status: approved
+    text: Cursor 推出的智能体工作流与执行环境。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  catpaw-managed-agents:
+    status: approved
+    text: 美团推出的企业级托管式 AI 智能体工作台与开发平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  cloudflare-browser-run:
+    status: approved
+    text: Cloudflare 提供的边缘无头浏览器运行与网页自动化基础设施。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  fellou:
+    status: approved
+    text: 支持跨网页深度操作与任务执行的智能体浏览器。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  databricks-genie-code:
+    status: approved
+    text: Databricks 推出的面向数据工程与 SQL 分析的 AI 编程助手。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  bigquery-data-engineering-agent:
+    status: approved
+    text: Google Cloud BigQuery 内置的数据管道与工程智能体。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  copilot-cowork:
+    status: approved
+    text: 微软 Microsoft 365 推出的企业协同工作智能体。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  notion-custom-agents:
+    status: approved
+    text: Notion 推出的可定制知识库与工作流智能体。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  openai-workspace-agents:
+    status: approved
+    text: OpenAI 在 ChatGPT 中推出的面向企业办公协同的 Workspace Agents。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  doubao-work:
+    status: approved
+    text: 字节跳动豆包推出的企业级办公与协同智能体套件。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  qwen-work:
+    status: approved
+    text: 阿里巴巴通义千问与钉钉深度集成的企业办公智能体平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  mistral-voice-agents:
+    status: approved
+    text: Mistral 推出的低延迟实时语音对话智能体平台。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  deepl-voice:
+    status: approved
+    text: DeepL 推出的实时跨语言会议语音同传翻译产品。
+    source: approved zh translation; facts per registry entity, 2026-12-10
+  gc-ai:
+    status: approved
+    text: 面向企业法务团队与总法律顾问的 AI 合同与合规助手。
+    source: approved zh translation; facts per registry entity, 2026-12-10

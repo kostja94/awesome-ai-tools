@@ -111,7 +111,17 @@
 - <a href="https://docs.z.ai/" target="_blank">GLM</a> - Zhipu AI（Z.ai）推出的语言模型家族，覆盖 GLM-4、GLM-4.5 与 GLM-5，通过 Z.ai API 提供，2025 年起以 MIT 许可开放权重
 - <a href="https://hunyuan.tencent.com/" target="_blank">Hunyuan</a> - Tencent 的 Hunyuan 模型家族，覆盖语言、图像、视频与三维内容生成
 - <a href="https://www.minimax.io/" target="_blank">MiniMax</a> - MiniMax 的语言模型家族，权重开放，覆盖文本生成、编码与工具辅助工作流，当前版本 M2.7
-- <a href="https://aleph-alpha.com" target="_blank">Luminous</a> - Aleph Alpha 推出的语言模型家族，支持多语言文本与图像分析
+- <a href="https://aws.amazon.com/ai/generative-ai/nova/" target="_blank">Amazon Nova</a> - 亚马逊推出的多模态基础模型家族，涵盖文本、图像与视频理解生成。
+- <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank">Amazon Ergo</a> - Amazon Frontier Model Research 推出的 1.1T 参数开源权重稀疏 MoE 编程与智能体模型。
+- <a href="https://seed.bytedance.com/en/models" target="_blank">Seed</a> - 字节跳动 Seed 团队推出的多模态与代码基础模型家族。
+- <a href="https://huggingface.co/baidu" target="_blank">ERNIE</a> - 百度文心大模型系列，覆盖通用对话、推理与多模态能力。
+- <a href="https://docs.cohere.com/docs/models" target="_blank">Cohere Command</a> - Cohere 面向企业检索增强与工具调用的 Command 模型系列。
+- <a href="https://huggingface.co/agentica-org/DeepSWE-Preview" target="_blank">DeepSWE</a> - Agentica 推出的开源强化学习软件工程推理模型系列。
+- <a href="https://huggingface.co/Skywork/Skywork-SWE-32B" target="_blank">Skywork-SWE</a> - 昆仑万维天工推出的开源软件工程代码修复模型系列。
+- <a href="https://arxiv.org/abs/2411.00622" target="_blank">Lingma SWE-GPT</a> - 阿里通义灵码推出的面向软件开发全流程的开源代码模型系列。
+- <a href="https://docs.devin.ai/desktop/models" target="_blank">SWE</a> - Cognition 为 Devin 与 Windsurf 打造的软件工程专用模型家族。
+- <a href="https://cursor.com/composer" target="_blank">Cursor Composer</a> - Cursor 面向快速代码编辑与多文件重构的专用编程模型。
+- <a href="https://mistral.ai/news/" target="_blank">Codestral</a> - Mistral AI 推出的代码生成与补全专用模型系列。
 
 <a id="section-image-models"></a>
 
@@ -119,11 +129,11 @@
 
 - <a href="https://www.midjourney.com/" target="_blank">Midjourney</a> - 独立实验室 Midjourney 的文生图与视频模型，以艺术质感著称，图像模型已至 V8，经网站与 Discord 使用
 - <a href="https://developers.openai.com/api/docs/models/gpt-image-2" target="_blank">GPT Image</a> - OpenAI 图像生成与编辑模型家族，现行 gpt-image-2.5 可从提示词、草图与参考图生成和编辑图像，支持多语言图内文字，经 ChatGPT 与 API 提供
-- <a href="https://aistudio.google.com/models/nano-banana" target="_blank">Nano Banana</a> - Google 图像生成与编辑模型家族，现行 Nano Banana 2.1 取代基于 Gemini 3.1 Flash Image 的前代，经 Gemini 应用、AI Studio 与 API 提供
+- <a href="https://aistudio.google.com/models/nano-banana" target="_blank">Nano Banana 2</a> - Google 图像生成与编辑模型家族，现行 Nano Banana 2.1 取代基于 Gemini 3.1 Flash Image 的前代，经 Gemini 应用、AI Studio 与 API 提供
 - <a href="https://www.adobe.com/products/firefly.html" target="_blank">Adobe Firefly</a> - Adobe 的文生图模型，与 Creative Cloud 集成
 - <a href="https://stability.ai/core-models" target="_blank">Stable Diffusion</a> - 开源文生图模型系列，提供 API 访问
 - <a href="https://bfl.ai/models/" target="_blank">FLUX</a> - Black Forest Labs 推出的文生图模型
-- <a href="https://seed.bytedance.com/en/tech/seedream3_0" target="_blank">Seedream</a> - 字节跳动 Seed 图像模型家族，Seedream 4.0 统一生成与编辑，支持文本与多图参考输入、最高 4K 输出
+- <a href="https://seed.bytedance.com/en/seedream5_5" target="_blank">Seedream</a> - 字节跳动 Seed 图像模型家族，Seedream 4.0 统一生成与编辑，支持文本与多图参考输入、最高 4K 输出
 - <a href="https://ideogram.ai/models/4.0/" target="_blank">Ideogram</a> - 以图像内文字渲染见长的文生图模型
 - <a href="https://chat.qwen.ai" target="_blank">Qwen Image</a> - Alibaba Qwen 图像生成家族，从 Qwen-Image-2.0 迭代至现行 3.0，支持中英文图内文字，经 DashScope 与 Qwen Chat 提供，基础权重开源
 - <a href="https://hunyuan.tencent.com/image/en" target="_blank">Tencent Hunyuan Image</a> - Tencent Hunyuan 图像家族，3.0 版开源，3.5 预览版支持多轮对话编辑
@@ -132,21 +142,27 @@
 - <a href="https://lumalabs.ai/photon" target="_blank">Luma Photon</a> - Luma Labs 的文生图模型系列，photon-1 支持多图参考与角色一致性
 - <a href="https://hidreamai.com/" target="_blank">HiDream</a> - HiDream 的全模态基础模型覆盖图像、视频与 3D，并开源 E1.1 图像编辑模型
 - <a href="https://reve.com/" target="_blank">Reve</a> - Reve 的文生图模型，配套统一网页应用，支持创建、编辑与重混图像，将自然语言指令与拖拽式编辑器相结合
+- <a href="https://x.ai/news/grok-image-generation-release" target="_blank">Aurora</a> - xAI 推出的高保真图像生成模型。
+- <a href="https://docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html" target="_blank">Amazon Nova Canvas</a> - 亚马逊推出的企业级图像生成与编辑模型。
+- <a href="https://github.com/Tongyi-MAI/Z-Image" target="_blank">Z-Image</a> - 阿里巴巴通义实验室推出的高效文生图基础模型。
+- <a href="https://bria.ai/" target="_blank">Bria FIBO</a> - Bria AI 推出的合规可商用视觉生成基础模型。
 
 <a id="section-video-models"></a>
 
 ### 视频模型
 
-- <a href="https://deepmind.google/technologies/veo/" target="_blank">Google Veo</a> - Google 文生视频模型家族，现行 Veo 3.1 原生输出配套音频，支持 4K 分辨率并嵌入 SynthID 水印，经 Gemini 应用与 API 提供
+- <a href="https://deepmind.google/models/veo/" target="_blank">Veo</a> - Google 文生视频模型家族，现行 Veo 3.1 原生输出配套音频，支持 4K 分辨率并嵌入 SynthID 水印，经 Gemini 应用与 API 提供
 - <a href="https://kling.ai/" target="_blank">Kling</a> - 快手旗下的 AI 视频与图像平台，视频模型已迭代至可灵 4.0，图像支持原生 4K 直出
 - <a href="https://runway.com/" target="_blank">Runway Gen</a> - Runway 的视频生成模型家族，以 Gen-4.5 为主打，强调运动质量与提示遵循，另有 GWM-1 世界模型，经其应用与 API 提供
-- <a href="https://seed.bytedance.com/en/seedance" target="_blank">Seedance</a> - ByteDance Seed 团队的视频生成模型家族，版本自 1.0 迭代至 2.5，音视频一体生成，支持参考控制与编辑，另经 Dreamina 平台提供
+- <a href="https://seed.bytedance.com/en/seedance2_5" target="_blank">Seedance</a> - ByteDance Seed 团队的视频生成模型家族，版本自 1.0 迭代至 2.5，音视频一体生成，支持参考控制与编辑，另经 Dreamina 平台提供
 - <a href="https://lumalabs.ai/ray" target="_blank">Luma Ray</a> - Luma 的 Ray 模型家族，支持以文本、图像或视频为条件的视频生成与编辑，可通过 Luma Dream Machine 和 Luma API 使用
 - <a href="https://pika.art/" target="_blank">Pika</a> - Pika Labs 推出的文生视频模型家族，Pika 2.2 可生成 1080p、最长 10 秒的视频，并提供 Pikaframes 关键帧控制与 Pikaffects 物理特效
 - <a href="https://tongyi.aliyun.com/wanxiang/" target="_blank">WAN</a> - Alibaba 的 Wan 模型家族，支持从文本或图像生成视频
 - <a href="https://aivideo.hunyuan.tencent.com/" target="_blank">Tencent Hunyuan Video</a> - Tencent Hunyuan 视频生成模型家族，可从文本和图像输入生成视频
 - <a href="https://www.vidu.com/" target="_blank">Vidu</a> - 生数科技的视频生成模型家族，支持文生视频与多参考生成，含实时交互的 Vidu S
 - <a href="https://www.genmo.ai/" target="_blank">Mochi</a> - Genmo 的开源文生视频模型，Mochi 1 权重在 Hugging Face，支持本地运行
+- <a href="https://www.worldlabs.ai/blog/atlas" target="_blank">World Labs Atlas</a> - World Labs 推出的 14B 参数空间智能多模态世界模型，统一 3D 生成、重建与仿真。
+- <a href="https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happywan" target="_blank">HappyWan</a> - 阿里云推出的全流程开源视频生成与多镜头叙事模型。
 
 <a id="section-speech-models"></a>
 
@@ -161,6 +177,10 @@
 - <a href="https://dev.hume.ai/voice/docs/text-to-speech-tts/overview" target="_blank">Octave</a> - Hume 推出的语音语言模型系列，用于生成富有表现力的语音
 - <a href="https://docs.inworld.ai/models" target="_blank">Inworld TTS</a> - Inworld 的实时文本转语音模型，支持多种语言
 - <a href="https://www.zyphra.com/models/zonos2" target="_blank">ZONOS</a> - ZONOS 是 Zyphra 的语音生成模型系列，包含声音克隆与实时文本转语音版本
+- <a href="https://github.com/FunAudioLLM/CosyVoice" target="_blank">CosyVoice</a> - 阿里通义实验室推出的开源多语言零样本语音合成模型。
+- <a href="https://github.com/resemble-ai/chatterbox" target="_blank">Chatterbox</a> - Resemble AI 推出的开源低延迟情绪可控语音合成模型。
+- <a href="https://docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html" target="_blank">Amazon Nova Sonic</a> - 亚马逊推出的实时双向语音理解与合成基础模型。
+- <a href="https://developers.deepgram.com/docs/models-languages-overview" target="_blank">Deepgram Flux</a> - Deepgram 推出的低延迟对话式语音识别模型。
 
 <a id="section-music-models"></a>
 
@@ -168,6 +188,10 @@
 
 - <a href="https://deepmind.google/models/lyria/" target="_blank">Lyria</a> - Google 推出的音乐生成模型，已与 YouTube 集成
 - <a href="https://github.com/facebookresearch/audiocraft" target="_blank">MusicGen</a> - Meta 开源的音乐生成模型，属于 AudioCraft 仓库的一部分
+- <a href="https://github.com/ACE-Step/ACE-Step" target="_blank">ACE-Step</a> - 开源音乐生成基础模型，支持高质量歌曲与伴奏合成。
+- <a href="https://elevenlabs.io/docs/overview/models" target="_blank">Eleven Music</a> - ElevenLabs 推出的多风格商业级 AI 音乐生成模型。
+- <a href="https://www.minimax.io/audio/music" target="_blank">MiniMax Music</a> - MiniMax 推出的多语言人声与编曲音乐生成模型。
+- <a href="https://stability.ai/stable-audio" target="_blank">Stable Audio</a> - Stability AI 推出的音频与音乐生成模型系列。
 
 <a id="section-spatial-models"></a>
 
@@ -175,7 +199,9 @@
 
 - <a href="https://3d.hunyuan.tencent.com/" target="_blank">Hunyuan3D</a> - Hunyuan3D 从文本和图像生成几何结构干净、外观逼真的 3D 模型，尤其擅长角色生成
 - <a href="https://hyper3d.ai/" target="_blank">Rodin</a> - Rodin 支持从文本提示和图像生成 3D 模型，并能导出多种格式
-- <a href="https://deepimagination.cc/Magic3D/" target="_blank">Magic3D</a> - Magic3D 是高分辨率的文本到 3D 内容生成模型，面向图形与视觉技术研究
+- <a href="https://github.com/Tencent-Hunyuan/HY-World-2.0" target="_blank">HY-World</a> - 腾讯混元推出的开源 3D 世界生成与空间建模模型系列。
+- <a href="https://github.com/microsoft/TRELLIS.2" target="_blank">TRELLIS</a> - 微软研究院推出的原生 3D 资产生成模型。
+- <a href="https://www.tripo3d.ai/" target="_blank">Tripo</a> - VAST 推出的高速文本/图像转 3D 模型生成基础模型。
 
 <a id="group-agents"></a>
 
@@ -223,17 +249,19 @@
 - <a href="https://turbomcp.ai/" target="_blank">Turbo MCP</a> - Dylibso 推出的自托管 MCP 网关与管理平台，由 MCP.run 沙箱运行时演进而来
 - <a href="https://promptql.io" target="_blank">PromptQL</a> - PromptQL 是 Hasura 团队开发的代理式数据访问层，让 AI agent 对已连接的数据库和 API 生成并执行查询计划
 - <a href="https://anon.com" target="_blank">Anon</a> - Anon 是开发者工具包，让 AI agent 在没有官方 API 的网站上代表用户完成认证并执行操作
-- <a href="https://gensx.com" target="_blank">GenSX</a> - 开源的 TypeScript 框架，将 AI agent 与多步工作流写成可组合的组件
 - <a href="https://praison.ai" target="_blank">Praison AI</a> - 开源低代码框架，负责多 agent LLM 应用的构建、管理和部署
 - <a href="https://agentstack.sh" target="_blank">AgentStack</a> - 开源框架和 CLI，用于快速搭建多 agent LLM 应用并集成各类工具
 - <a href="https://www.swarms.ai" target="_blank">Swarms.ai</a> - 多 agent 框架兼托管平台，支持用 Python 和 Rust 构建、部署与扩展 AI agent，附带 agent 市场
 - <a href="https://raygun.com" target="_blank">Raygun</a> - 面向开发团队的错误追踪、崩溃报告与应用性能监控软件
-- <a href="https://metoro.io" target="_blank">Metoro</a> - 面向 Kubernetes 的 AI SRE 与可观测性平台，基于 eBPF 遥测发现生产问题并排查告警
 - <a href="https://gradial.com" target="_blank">Gradial</a> - Gradial 是面向企业的平台，用 AI agent 自动完成营销活动组装、内容撰写、QA 和品牌检查
 - <a href="https://www.dropzone.ai" target="_blank">Dropzone AI</a> - Dropzone AI 是面向安全运营的 agent 平台，能在 SOC 工作流中自主调查告警、开展威胁狩猎
-- <a href="https://osatlas.github.io" target="_blank">OS-Atlas</a> - OS-Atlas 是开源的 GUI grounding 基础动作模型，在大规模跨平台界面元素数据集上训练，面向通用 GUI agent
 - <a href="https://fireproof.storage" target="_blank">Fireproof</a> - 开源的嵌入式 JavaScript 数据库，采用可验证的账本结构，支持浏览器端存储和加密同步，常用于 agent 与本地优先应用
 - <a href="https://www.bytebot.ai" target="_blank">Bytebot</a> - Bytebot 是开源的浏览器自动化 agent 框架，采用 Apache-2.0 许可，代码仓库已归档
+- <a href="https://ora.ai" target="_blank">Ora Platform</a> - 面向企业与开发者的全栈 AI 智能体编排与运行平台。
+- <a href="https://www.deepseek.com/harness/en/" target="_blank">DeepSeek Harness</a> - DeepSeek 推出的开源智能体工具调用与执行框架。
+- <a href="https://cursor.com/docs/origin" target="_blank">Cursor Origin</a> - Cursor 推出的智能体工作流与执行环境。
+- <a href="https://catpaw.meituan.com/" target="_blank">CatPaw Managed Agents</a> - 美团推出的企业级托管式 AI 智能体工作台与开发平台。
+- <a href="https://developers.cloudflare.com/browser-run/" target="_blank">Cloudflare Browser Run</a> - Cloudflare 提供的边缘无头浏览器运行与网页自动化基础设施。
 
 <a id="section-agent-payments-identity"></a>
 
@@ -263,7 +291,6 @@
 - <a href="https://www.coval.ai/" target="_blank">Coval</a> - 评估和测试语音、对话式 AI agent 的平台，提供场景模拟与端点测试
 - <a href="https://www.cekura.ai/" target="_blank">Cekura</a> - 针对生产环境语音与聊天 AI agent 的测试、监控和评估平台
 - <a href="https://hamming.ai/" target="_blank">Hamming</a> - 面向语音 AI agent 的测试与监控平台
-- <a href="https://canonical.chat" target="_blank">Canonical AI</a> - 面向语音 agent 的分析与评估平台
 
 <a id="section-agent-builders"></a>
 
@@ -283,7 +310,6 @@
 - <a href="https://happyrobot.ai/" target="_blank">HappyRobot</a> - 面向物流的语音 AI agent 平台，自动处理承运商销售与在途追踪，DHL 等企业在用
 - <a href="https://thoughtly.com/" target="_blank">Thoughtly</a> - 语音 agent 开发平台，主打销售触达场景
 - <a href="https://syllable.ai/" target="_blank">Syllable</a> - 构建、部署和监控对话式 AI 系统的平台，覆盖语音、消息和 Web 渠道
-- <a href="https://trillet.ai/" target="_blank">Trillet</a> - 用于客户互动和业务流程的 AI 语音呼叫软件
 
 <a id="section-llm-frameworks"></a>
 
@@ -321,6 +347,7 @@
 - <a href="https://www.augmentcode.com/" target="_blank">Augment Code</a> - 面向 IDE 的 AI 编码 Agent 平台，结合本地与云端智能
 - <a href="https://moderne.ai/" target="_blank">Moderne</a> - 基于 OpenRewrite 的代码修复平台，以配方批量修补漏洞、升级框架，覆盖整个代码库
 - <a href="https://cleric.ai/" target="_blank">Cleric</a> - Agentik 的 AI SRE Agent，自主承担值班工作：过滤误报告警、调查事故、准备修复 PR，并验证上线后的修复是否解决问题
+- <a href="https://zed.dev" target="_blank">Zed Delta</a> - Zed 推出的高速协作代码与开发状态协同平台。
 
 <a id="section-app-builders"></a>
 
@@ -335,7 +362,6 @@
 - <a href="https://stitch.withgoogle.com/" target="_blank">Google Stitch</a> - Google 的免费实验项目，按文字与图片提示生成 UI 设计和前端代码，可导出到 Figma 和 React
 - <a href="https://durable.com/" target="_blank">Durable</a> - AI 建站工具，同时是面向小企业的软件平台
 - <a href="https://readdy.ai/" target="_blank">Readdy</a> - AI 设计平台，产出生产级 UI 并输出代码
-- <a href="https://www.trickle.so/" target="_blank">Trickle</a> - AI 应用构建平台，其 Magic Canvas 工作区负责构建与部署全栈应用和 AI Agent，并自带内置数据库
 - <a href="https://www.fine.dev/" target="_blank">Fine</a> - AI 全栈开发平台，负责 SaaS 应用的生成、部署与管理
 
 <a id="section-developer-platforms"></a>
@@ -367,7 +393,6 @@
 - <a href="https://www.fotor.com" target="_blank">Fotor</a> - 在线修图工具，提供 AI 增强、背景去除、批量编辑、拼贴与文生图
 - <a href="https://pixlr.com/" target="_blank">Pixlr</a> - 跨平台在线 AI 图像编辑器，支持图像生成、背景去除、增强与批量编辑
 - <a href="https://www.photoroom.com" target="_blank">Photoroom</a> - 面向产品摄影的 AI 修图应用，提供背景去除、AI 背景和批量编辑，用于电商商品图制作
-- <a href="https://www.craiyon.com/" target="_blank">Craiyon</a> - 免费的网页版文生图工具，前身为 DALL-E mini，按提示词秒级生成照片、插画、动漫与标志
 - <a href="https://clipdrop.co" target="_blank">Clipdrop</a> - AI 图像编辑工具集，涵盖背景、物体与文字去除、图像放大、重打光、文生图和外扩补图（Uncrop），通过网页端和 API 提供
 - <a href="https://creator.nightcafe.studio/" target="_blank">Nightcafe Studio</a> - Nightcafe Studio 支持用多个模型生成 AI 艺术作品，并围绕公开画廊、聊天室和每日挑战形成创作者社区
 - <a href="https://openart.ai/" target="_blank">OpenArt</a> - AI 艺术创作与作品发现平台，汇集社区模型与公开画廊，支持免提示词绘画和迭代
@@ -378,14 +403,11 @@
 - <a href="https://airbrush.com/" target="_blank">Airbrush</a> - 移动与网页端 AI 美颜图像编辑工具，提供背景去除、美颜和滤镜
 - <a href="https://www.headshotpro.com" target="_blank">HeadshotPro</a> - AI 头像生成器，把自拍变成专业商务肖像，可选多种风格与背景
 - <a href="https://www.aragon.ai" target="_blank">Aragon</a> - AI 头像生成器，用自拍生成专业肖像照，无需进棚拍摄
-- <a href="https://gencraft.com/" target="_blank">Gencraft</a> - AI 艺术生成器，支持多种模型，按文字提示生成图像和视频
 - <a href="https://vizcom.com/" target="_blank">Vizcom</a> - 面向工业与产品设计师的 AI 渲染工具，可将草图转为照片级渲染图与 3D 模型并支持实时渲染
 - <a href="https://spellbrush.com/" target="_blank">Spellbrush</a> - 专注动漫生图的 AI 工作室，代表作有 niji・journey 与 Waifu Labs
-- <a href="https://www.basedlabs.ai" target="_blank">BasedLabs</a> - BasedLabs 汇集一批 AI 模型，用来生成和编辑图像、视频与音频
 - <a href="https://vivago.ai/" target="_blank">Vivago AI</a> - Vivago AI 是免费 AI 创作平台，支持文生视频、图生视频和图像编辑
 - <a href="https://kive.ai/" target="_blank">Kive</a> - Kive 用 AI 帮用户整理和检索视觉素材
 - <a href="https://www.creati.studio/" target="_blank">Creati Studio</a> - 生成产品视频广告与 UGC 风格短片的 AI 创意平台，前身为 ZMO.ai
-- <a href="https://nyx.gallery/" target="_blank">NyxAI</a> - NyxAI 出品的全合成 AI 摄影图库，覆盖食物、动物与风景，由扩散模型与 GAN 生成，可免费商用
 - <a href="https://www.photalabs.com/" target="_blank">Phota Labs</a> - 人像一致性平台，约 5 张照片数分钟训练出可复用的个人形象模型，跨场景与底模保持同一身份
 - <a href="https://www.gendo.ai/" target="_blank">Gendo</a> - Gendo 是面向建筑师和设计师的浏览器端 AI 渲染平台，用来生成 CGI 图像
 - <a href="https://momoai.co/" target="_blank">Momo</a> - 大众 AI 写真应用，上传 8 至 12 张自拍训练专属模型，即可生成职业头像与风格写真
@@ -401,15 +423,12 @@
 - <a href="https://www.lovart.ai/" target="_blank">Lovart AI</a> - Lovart AI 是设计 agent，在画布工作区里把从概念到图像、视频和 3D 素材的设计工作自动化
 - <a href="https://uizard.io" target="_blank">Uizard</a> - Uizard 从文本、草图或截图为应用和网站生成可编辑的线框图、样机和原型
 - <a href="https://www.relume.ai/" target="_blank">Relume</a> - Relume 用 AI 生成站点地图、线框图和样式指南
-- <a href="https://www.visily.ai/" target="_blank">Visily</a> - Visily 面向非设计师，从截图、草图或文本提示生成可编辑的线框图和样机
 - <a href="https://designs.ai" target="_blank">Designs.ai</a> - Designs.ai 是在线创意套件，从文本输入生成 logo、图像、视频、横幅和营销文案
-- <a href="https://codedesign.ai/" target="_blank">CodeDesign</a> - CodeDesign 从文本提示生成完整的响应式网站，并负责托管
 - <a href="https://wegic.ai/" target="_blank">Wegic</a> - Wegic 通过对话完成网站的设计与开发
 - <a href="https://uxpilot.ai/" target="_blank">UX Pilot</a> - UX Pilot 用 AI 自动生成屏幕流程图和高保真 UX/UI 原型
-- <a href="https://www.mymap.ai/cheat-sheet-maker" target="_blank">My Map AI</a> - My Map AI 在聊天界面中生成条理清晰的 AI 学习速查表和快速参考指南
-- <a href="https://molypix.ai/" target="_blank">MolyPix</a> - MolyPix 是 AI 平面设计工具，从文本提示生成可编辑的分层图像
 - <a href="https://www.voicepanel.com/" target="_blank">Voicepanel</a> - Voicepanel 用 AI 自动开展文字、语音和视频用户访谈，并分析反馈
-- <a href="https://labs.google.com/pomelli/about/" target="_blank">Pomelli</a> - Pomelli 是 AI 设计工具，分析企业网站 URL 后生成与品牌相符的营销物料
+- <a href="https://labs.google.com/pomelli/about" target="_blank">Pomelli</a> - Pomelli 是 AI 设计工具，分析企业网站 URL 后生成与品牌相符的营销物料
+- <a href="https://www.canva.com/canva-cora/" target="_blank">Cora</a> - Canva 推出的多步骤设计智能体，支持端到端品牌视觉创作。
 
 <a id="section-creative-workflows"></a>
 
@@ -418,9 +437,7 @@
 - <a href="https://simplified.com/" target="_blank">Simplified</a> - Simplified 是 AI 内容创作平台，集设计、文案、视频生成和社媒管理工具于一体
 - <a href="https://textcortex.com/" target="_blank">Text Cortex AI</a> - 可嵌入任意文本框的 AI 写作助手，提供改写与摘要等工具，已转向企业级 AI 智能体平台
 - <a href="https://glif.app/" target="_blank">Glif</a> - Glif 是 AI 创作平台，通过可自定义的工作流生成图像、视频、音频和文本
-- <a href="https://hypotenuse.ai/" target="_blank">Hypotenuse</a> - 面向电商的 AI 写作平台，以品牌语感生成商品文案，并针对搜索引擎与电商平台优化
 - <a href="https://www.contents.com/" target="_blank">Contents</a> - 企业级内容平台，整合 AI 写作、图像生成与翻译，可编排多家大模型并统一品牌口径
-- <a href="https://reccloud.com/" target="_blank">RecCloud</a> - RecCloud 是 AI 音视频工具集，支持转写、配音、字幕和短视频生成
 
 <a id="group-video-film"></a>
 
@@ -445,7 +462,6 @@
 - <a href="https://www.d-id.com/" target="_blank">D-ID</a> - D-ID 用 AI 生成数字人视频，服务营销、培训和多语言客户服务场景
 - <a href="https://www.videoleapapp.com/" target="_blank">Videoleap</a> - Videoleap 是 AI 视频编辑器，带特效、无限变焦和面向社交媒体内容的模板
 - <a href="https://captions.ai" target="_blank">Mirage</a> - Mirage（原 Captions）是移动端 AI 视频剪辑应用，自动完成字幕、配音、B-roll 插入和纠错，也能用 AI 数字人生成内容
-- <a href="https://fliki.ai" target="_blank">Fliki</a> - Fliki 把脚本转成视频，配上 AI 配音、素材库画面和虚拟数字人
 - <a href="https://www.submagic.co" target="_blank">Submagic</a> - Submagic 用来剪辑竖屏短视频，可用 AI 生成字幕和 B-roll，并发布到多个社交平台
 - <a href="https://pictory.ai" target="_blank">Pictory</a> - Pictory 自动把脚本、博客文章、URL 和演示文稿剪成视频，配上 AI 配音、字幕和素材画面
 - <a href="https://www.flexclip.com/" target="_blank">Flexclip</a> - Flexclip 是在线 AI 视频制作与剪辑平台，为营销、教育类视频提供拖放式模板
@@ -458,24 +474,20 @@
 - <a href="https://www.tavus.io" target="_blank">Tavus</a> - Tavus 是面向开发者的对话式视频平台，提供 AI 视频分身，可对接人物渲染和实时感知模型
 - <a href="https://creatify.ai" target="_blank">Creatify</a> - Creatify 从产品页 URL 生成广告视频，搭配 AI 数字人、脚本和批量制作工具
 - <a href="https://www.arcads.ai" target="_blank">Arcads</a> - Arcads 从文字脚本生成由 AI 演员和定制数字人出演的视频广告
-- <a href="https://screen.studio/" target="_blank">Screen Studio</a> - Screen Studio 是 Mac 专用录屏软件，自动平滑光标轨迹、放大重点区域并优化动态效果
 - <a href="https://www.arcade.software/" target="_blank">Arcade</a> - Arcade 是无代码平台，用来搭建可交互的产品演示页面
-- <a href="https://www.goenhance.ai/" target="_blank">GoEnhance</a> - GoEnhance 是 AI 视频与图像生成及风格化平台，支持角色动画和镜头构图，能把实拍视频转成动漫、3D 或像素风
 - <a href="https://www.topview.ai/" target="_blank">TopView AI</a> - TopView AI 是 AI 视频编辑器，把产品链接和上传的素材做成多语言商业与社交短视频
-- <a href="https://www.jogg.ai" target="_blank">JoggAI</a> - JoggAI 是 AI 视频平台，用会说话的数字人制作短视频，还能把播客音频转成视频、翻译视频并做对口型
 - <a href="https://www.argil.ai/" target="_blank">Argil</a> - Argil 把文章或单个句子变成以人物或品牌为主角的 AI 视频
-- <a href="https://www.vidau.ai/" target="_blank">VidAU</a> - VidAU 把产品 URL 转成短视频广告，附带 AI 数字人、去字幕和多语言配音功能
-- <a href="https://www.vmeg.ai/" target="_blank">VMEG</a> - VMEG 是 AI 视频本地化平台，支持 170 多种语言的配音、翻译和对口型，也能生成短视频
 - <a href="https://www.momentslab.com/" target="_blank">Moments Lab</a> - Moments Lab 是 AI 视频索引平台，自动切分素材片段，并生成剪辑成片与社交短视频
-- <a href="https://www.gling.ai" target="_blank">Gling</a> - Gling 自动剪掉废镜头、静音和口头禅，还会加字幕并生成 YouTube 标题与章节
 - <a href="https://capsule.video/" target="_blank">Capsule</a> - Capsule 是 AI 视频编辑器，支持套用模板、保持品牌一致，并可一键生成 B-roll
 - <a href="https://www.rephraseai.com/" target="_blank">Rephrase.ai</a> - 以真人数字分身生成个性化营销视频的平台，2023 年 11 月被 Adobe 收购，团队并入其生成式视频业务
 - <a href="https://www.revid.ai" target="_blank">revid.ai</a> - revid.ai 是 AI 视频生成工具，从提示词或脚本生成面向 TikTok、Instagram 和 YouTube 的短视频
 - <a href="https://rotorvideos.com/" target="_blank">Rotor Videos</a> - Rotor Videos 是面向音乐人的 AI 剪辑平台，专注生成音乐视频
-- <a href="https://autoshorts.ai/" target="_blank">AutoShorts AI</a> - AutoShorts AI 一键生成无人出镜短视频并自动发布，专为 TikTok 和 YouTube Shorts 设计
 - <a href="https://async.com" target="_blank">Async</a> - Async 通过对话完成视频剪辑，能切素材、清理音频、添加字幕，还可按提示生成语音和音乐
-- <a href="https://cursorful.com/" target="_blank">Cursorful</a> - Cursorful 是浏览器录制插件，录演示视频时自动放大光标焦点区域
-- <a href="https://www.animon.ai/" target="_blank">Animon</a> - 东京 Animon 推出的动漫专用 AI 视频生成平台，订阅制不限量生成
+- <a href="https://hyperframes.studio" target="_blank">HyperFrames</a> - HeyGen 推出的开源代码驱动视频生成与渲染框架。
+- <a href="https://www.remotion.dev" target="_blank">Remotion</a> - 使用 React 编程式构建、预览与批量渲染视频的开源框架。
+- <a href="https://re.video" target="_blank">Revideo</a> - 基于 TypeScript 的开源自动化代码视频生成框架。
+- <a href="https://github.com/motion-canvas/motion-canvas" target="_blank">Motion Canvas</a> - 用于制作程序化矢量动画与技术演示视频的 TypeScript 开源框架。
+- <a href="https://shotstack.io" target="_blank">Shotstack</a> - 面向开发者的云端代码化视频剪辑与批量渲染 API 平台。
 
 <a id="section-filmmaking-localization"></a>
 
@@ -495,16 +507,13 @@
 - <a href="https://mydramawave.com/" target="_blank">DramaWave</a> - DramaWave 聚合竖屏短剧，支持高清播放，覆盖多种题材和语言
 - <a href="https://netshort.com/" target="_blank">NetShort</a> - NetShort 专做 1 分钟竖屏短剧，提供高清流媒体播放
 - <a href="https://www.melolo.org" target="_blank">Melolo</a> - Melolo 面向东南亚市场，免费提供本地化高清短剧并自动配上字幕
-- <a href="https://wavel.ai/" target="_blank">Wavel</a> - Wavel 是 AI 语音平台，提供自然语音克隆、多语言配音和视频剪辑
 - <a href="https://www.sereal.com/" target="_blank">Sereal+</a> - Sereal+ 是免费短剧平台，收录多国迷你剧，用 AI 做个性化推荐
 - <a href="https://www.unireel.tv/" target="_blank">UniReel</a> - UniReel 是短剧平台，独家剧集覆盖多种类型，全球均可观看
 - <a href="https://storeel.com/" target="_blank">StoReel</a> - StoReel 是专注 1-2 分钟短剧的手机应用，片库收韩剧和华语剧，支持按集付费或看广告解锁
 - <a href="https://free-reels.com/" target="_blank">FreeReels</a> - FreeReels 是完全免费的短剧平台，更新频繁并内置智能推荐
 - <a href="https://flickreels.net/" target="_blank">FlickReels</a> - FlickReels 汇集悬疑、奇幻等微短剧，全天候都能观看
 - <a href="https://hei.io/" target="_blank">HeiTech (Hei.io)</a> - HeiTech（Hei.io）是 AI 配音公司，为视频和音频提供字幕、翻译、人声与音效服务
-- <a href="https://www.solotwinstudios.com/" target="_blank">SOLO</a> - SOLO 是 AI 影视制作公司，用 AI 制作短片和广告
 - <a href="https://www.utopaistudios.com/" target="_blank">Utopai Studios</a> - 人类执导、AI 加持的影视工作室，自研 PAI 制作引擎辅助创意团队开发多部影视剧集
-- <a href="https://escape.ai/" target="_blank">Escape</a> - Escape 是 AI 艺术聚合平台，展示并推广新形态的数字娱乐
 
 <a id="group-voice-audio"></a>
 
@@ -534,7 +543,6 @@
 - <a href="https://www.dialpad.com/" target="_blank">Dialpad</a> - Dialpad 是 AI 驱动的云通信平台，整合通话、消息、会议、实时摘要与洞察
 - <a href="https://wisprflow.ai/" target="_blank">Wispr Flow</a> - Wispr Flow 是 AI 语音听写工具，在任何桌面应用中把语音转成排好版的文字
 - <a href="https://www.plaud.ai/" target="_blank">PLAUD</a> - PLAUD 是 AI 录音与总结工具，自动转录多语言对话并生成要点与行动项
-- <a href="https://superwhisper.com/" target="_blank">Superwhisper</a> - Superwhisper 是语音听写应用，把说话转成带格式的文字，桌面和移动应用都能用
 - <a href="https://turboscribe.ai/" target="_blank">TurboScribe</a> - TurboScribe 提供不限量的 AI 音频转录服务，支持 98 种语言，可批量处理长录音
 - <a href="https://poly.ai/en" target="_blank">PolyAI</a> - PolyAI 专注为企业客户提供语音助手解决方案
 - <a href="https://www.delphi.co/" target="_blank">Delphi</a> - Delphi 是为专家和创作者创建数字分身（「Digital Minds」）的平台
@@ -548,6 +556,8 @@
 - <a href="https://www.clipto.com/" target="_blank">Clipto.AI</a> - Clipto.AI 是本地运行的 AI 媒体助手，自动转录音视频，并提供字幕、编辑和下载工具
 - <a href="https://willowvoice.com/" target="_blank">Willow Voice</a> - 按住快捷键即可向任意应用听写的语音输入工具，支持离线与上百种语言，覆盖三大桌面移动端
 - <a href="https://autio.com/" target="_blank">Autio</a> - 自驾游 GPS 语音导览应用，自动播放两万五千多条位置故事，Kevin Costner 联合创立
+- <a href="https://docs.mistral.ai/studio/audio/voice-agents/overview" target="_blank">Mistral Voice Agents</a> - Mistral 推出的低延迟实时语音对话智能体平台。
+- <a href="https://www.deepl.com/voice" target="_blank">DeepL Voice</a> - DeepL 推出的实时跨语言会议语音同传翻译产品。
 
 <a id="section-music-podcasts"></a>
 
@@ -572,21 +582,12 @@
 - <a href="https://musicfy.lol" target="_blank">Musicfy</a> - Musicfy 用 AI 人声生成翻唱与原创歌曲，支持声音克隆、文生音乐和恶搞音色
 - <a href="https://www.loudly.com" target="_blank">Loudly</a> - Loudly 从文字提示生成免版税曲目，支持分轨定制并可分发到流媒体服务
 - <a href="https://www.simplecast.com/" target="_blank">Simplecast</a> - Simplecast 是企业级播客托管与分发平台，提供深度统计、自定义网站和广告插播控制
-- <a href="https://rss.com/" target="_blank">RSS.com</a> - RSS.com 是播客托管服务，提供无限存储、跨平台统计与动态广告
-- <a href="https://fireside.fm/" target="_blank">Fireside</a> - Fireside 是播客托管平台，提供响应式网站、定时发布、可嵌入播放器和数据统计，支持自定义域名并可以从其他平台一键导入
-- <a href="https://www.snipd.com" target="_blank">Snipd</a> - Snipd 是 AI 播客播放器，自动转录单集，听众可保存高光片段、与单集对话并导出笔记
 - <a href="https://w.ai/" target="_blank">W.AI</a> - 汇聚全球闲置 GPU 的去中心化 AI 算力网络，由 WOMBO 转型而来
 - <a href="https://altered.ai/" target="_blank">Altered</a> - Altered（Altered Studio）提供专业级 AI 变声软件与服务，面向媒体和后期制作中的声音表演
-- <a href="https://musi-co.com/" target="_blank">Musico</a> - Musico 是生成式音乐引擎，产出可自适应的免版税配乐
 - <a href="https://aimi.fm/" target="_blank">AiMi</a> - 浏览器端 AI 音乐工作室，把提示词变成可编辑的多轨工程，免费使用，AI 操作按积分计费
-- <a href="https://podwise.ai" target="_blank">Podwise</a> - Podwise 是播客学习应用，转录单集并生成结构化摘要、思维导图和笔记
 - <a href="https://www.wondera.ai/" target="_blank">Wondera</a> - iOS 与 Android 上的 AI 音乐共创应用，可从灵感做成成品歌曲，输出内容完整授权
 - <a href="https://mozartai.app/" target="_blank">Mozartai</a> - AI 写歌应用，把照片、灵感或歌词在一分钟内变成带人声的完整歌曲，支持声音克隆
-- <a href="https://tunee.ai" target="_blank">Tunee</a> - Tunee 是 AI 音乐创作平台，可从文字、图片、音频或视频生成歌曲，内置母带处理、Remix、分轨分离与音乐视频工具
-- <a href="https://agent.mix.audio/" target="_blank">Mix Audio Agent</a> - Mix Audio Agent 是一套 AI 音乐工具集，覆盖配乐、Remix、分轨分离和音乐分析
-- <a href="https://www.midiagent.com/" target="_blank">MIDI Agent</a> - MIDI Agent 是 VST 与 AU 插件，借助自然语言与主流 AI 模型（ChatGPT、Claude、Gemini、Grok）生成和转录 MIDI
 - <a href="https://www.rct.ai/" target="_blank">RCT Studio</a> - 创意 AI 工作室，其 Morpheus 引擎将剧本拆成分支叙事并以 3D 与 VR 呈现，团队出自百度渡鸦，入选 YC W19
-- <a href="https://www.you-ai.nl/" target="_blank">YouAI</a> - 阿姆斯特丹工作室，用 GAN 让历史画像与老照片开口说话，为博物馆与品牌定制会说话的肖像
 
 <a id="group-search-web-data"></a>
 
@@ -603,7 +604,6 @@
 - <a href="https://consensus.app" target="_blank">Consensus</a> - Consensus 是学术研究 AI 搜索引擎，从数百万篇同行评审论文中提取并归纳研究结论，回答科研问题
 - <a href="https://iask.ai/" target="_blank">iAsk</a> - iAsk 是 AI 问答搜索引擎，用自然语言提问即可即时获得答案
 - <a href="https://andisearch.com/" target="_blank">Andi</a> - Andi 用自然语言对话的方式搜索，用于推荐与知识发现
-- <a href="https://komo.ai/" target="_blank">Komo</a> - Komo 是无广告的生成式 AI 搜索平台，支持对话式搜索与社区驱动的发现
 - <a href="https://yep.com/" target="_blank">Yep</a> - Yep 是注重隐私的搜索引擎，会把大部分广告收入返还给创作者
 
 <a id="section-search-api-services"></a>
@@ -617,7 +617,6 @@
 - <a href="https://you.com" target="_blank">You.com</a> - You.com 现为 LLM 和企业应用提供网页搜索 API，此前曾做消费级 AI 搜索引擎
 - <a href="https://bochaai.com/" target="_blank">博查 (Bocha)</a> - 博查（Bocha）是面向 AI 应用的多模态搜索引擎，以知识检索 API 形式提供给 agent 使用
 - <a href="https://parallel.ai" target="_blank">Parallel AI</a> - Parallel AI 面向 AI agent 提供网页搜索 API，返回带证据的长篇内容供 LLM 使用，并支持异步深度研究任务和 MCP
-- <a href="https://s1.dev/" target="_blank">Search1 API</a> - Search1 API 为 AI agent 提供网页访问基础设施，经由 REST、MCP 和 CLI 交付多引擎网页与新闻搜索、agentic 搜索、抓取及 sitemap API
 - <a href="https://brave.com/search/api/" target="_blank">Brave Search API</a> - 基于 Brave 独立网页索引的搜索 API，为应用返回网页检索结果。
 - <a href="https://open.bigmodel.cn/" target="_blank">GLM Web Search</a> - 智谱 BigModel 的搜索服务，提供独立搜索 API、GLM 模型内置搜索工具及 MCP 接入。
 - <a href="https://keenable.ai/" target="_blank">Keenable</a> - 提供网页搜索、内容提取、结构化查询及 MCP 和 SDK 接入的搜索 API 服务。
@@ -636,7 +635,6 @@
 ### 搜索引擎结果页 API
 
 - <a href="https://serpapi.com" target="_blank">SerpApi</a> - SerpApi 抓取 Google 等搜索引擎的结果，返回结构化数据，代理、验证码和解析都由它处理
-- <a href="https://serper.dev" target="_blank">Serper</a> - Serper 是搜索 API 服务，为应用和 AI agent 返回结构化的 Google 搜索结果
 
 <a id="section-model-search-tools"></a>
 
@@ -675,6 +673,7 @@
 - <a href="https://www.perplexity.ai/comet" target="_blank">Perplexity Comet</a> - Perplexity Comet 是 Perplexity 推出的 AI 浏览器，助手能替用户执行 agentic 浏览任务
 - <a href="https://www.diabrowser.com" target="_blank">Dia Browser</a> - Dia 浏览器出自 The Browser Company，内置写作辅助，聊天助手会从用户的浏览行为中学习
 - <a href="https://strawberrybrowser.com" target="_blank">Strawberry</a> - Strawberry 是内置 AI 助手的桌面浏览器，能跨标签页自动完成任务（包括登录后的操作），并基于网页内容生成文档
+- <a href="https://fellou.ai" target="_blank">Fellou</a> - 支持跨网页深度操作与任务执行的智能体浏览器。
 
 <a id="section-browser-infrastructure"></a>
 
@@ -684,7 +683,6 @@
 - <a href="https://www.browserbase.com" target="_blank">Browserbase</a> - Browserbase 提供云端无头浏览器会话基础设施，供 AI agent 和网页自动化使用，附带 Fetch 与 Search API、无服务器 Functions 和可观测性工具
 - <a href="https://www.browserless.io/" target="_blank">Browserless</a> - Browserless 把无头浏览器做成服务，支持 Docker 部署，自带反爬能力、REST API 和 BrowserQL 查询语言，用于页面自动化与抓取
 - <a href="https://lightpanda.io" target="_blank">Lightpanda</a> - Lightpanda 是用 Zig 写的开源无头浏览器，兼容 Puppeteer 和 Playwright，面向网页自动化、抓取与 AI agent，另提供云服务
-- <a href="https://outcrawl.ai/" target="_blank">Outcrawl</a> - 面向 AI Agent 的网页基础设施，提供通过 CDP 连接的云浏览器会话、网页搜索、抓取与爬取 API、会话回放，以及开源浏览器 Agent。
 
 <a id="group-data-cloud"></a>
 
@@ -719,8 +717,6 @@
 - <a href="https://www.daytona.io" target="_blank">Daytona</a> - Daytona 是开源基础设施运行时，为执行 AI 生成代码和 agent 工作流快速开通沙箱环境
 - <a href="https://www.inngest.com/" target="_blank">Inngest</a> - Inngest 是 durable functions 平台，用于执行 AI 工作流与后台任务，内置状态管理
 - <a href="https://webcontainers.io" target="_blank">WebContainers</a> - WebContainers 是 StackBlitz 推出的浏览器运行时，可直接在浏览器中本地运行 Node.js 环境，用于浏览器 IDE 与沙箱化的 agent 执行
-- <a href="https://scrapybara.com" target="_blank">Scrapybara</a> - Scrapybara 为 AI agent 即时开通云端桌面环境，让 agent 远程操作浏览器与计算机
-- <a href="https://novita.ai" target="_blank">Novita AI</a> - 通过 API 调用大量 AI 模型的云平台，同时提供面向训练与推理的弹性 GPU 算力
 - <a href="https://upsun.com/" target="_blank">Upsun</a> - 构建、部署与扩展多语言 Web 应用的云 PaaS 平台，由 Platform.sh 更名而来
 - <a href="https://www.gmicloud.ai/" target="_blank">GMI Cloud</a> - GMI Cloud 是全球化 AI 云平台，提供 GPU 实例、集群和高吞吐推理 API
 - <a href="https://www.hyperstack.cloud/" target="_blank">Hyperstack</a> - Hyperstack 是欧洲的绿色 GPU 云，为训练与推理提供 NVIDIA 基础设施
@@ -728,7 +724,6 @@
 - <a href="https://verda.com/" target="_blank">Verda (formerly DataCrunch)</a> - Verda 是欧洲 GPU 云，提供按需集群与无服务器推理，支持 NVIDIA B/H 系列 GPU；前身为 DataCrunch，2025 年 11 月更名
 - <a href="https://jarvislabs.ai/" target="_blank">Jarvis Labs</a> - Jarvis Labs 是 GPU 云平台，一键即可创建预置深度学习框架的环境
 - <a href="https://www.leadergpu.it/" target="_blank">LeaderGPU</a> - LeaderGPU 提供 GPU 服务器租用，专注深度学习负载，涵盖训练与图像处理
-- <a href="https://irendering.net/" target="_blank">iRender</a> - iRender 是面向创作者的 GPU 渲染云，为 Blender、Unreal 等软件提供渲染加速
 - <a href="https://www.algolia.com/" target="_blank">Algolia</a> - Algolia 为企业和开发者提供即时站内搜索与内容发现 API 服务
 - <a href="https://jina.ai/" target="_blank">Jina AI</a> - Jina AI 已于 2025 年 10 月被 Elastic 收购，现提供面向多模态与多语言 Embedding、重排序、检索和 RAG 的 AI 搜索模型与 API 产品线
 - <a href="https://www.meilisearch.com" target="_blank">Meilisearch</a> - Meilisearch 是通过 REST API 使用的搜索引擎，速度快、能容忍拼写错误，既可开源自部署，也提供托管云服务
@@ -769,9 +764,6 @@
 - <a href="https://www.ibm.com/products/informix" target="_blank">Informix</a> - 老牌关系型数据库，现由 HCL/Actian 运营，为金融应用提供向量检索能力
 - <a href="https://www.tonic.ai" target="_blank">Tonic.ai</a> - 用 AI 与机器学习生成合成数据的公司
 - <a href="https://mostly.ai" target="_blank">Mostly AI</a> - 合成数据生成工具与知识中心，聚焦隐私保护的数据生成
-- <a href="https://www.morph-data.io/" target="_blank">Morph</a> - 集表格、数据库与 AI 分析于一体的无代码数据工作室
-- <a href="https://www.kater.ai/" target="_blank">Kater</a> - 企业 AI 报表平台，用自然语言提问即可获得决策洞察与分析流程
-- <a href="https://datasquirrel.ai/" target="_blank">DataSquirrel</a> - 无代码 BI 工具，自动完成数据清洗、分析与可视化
 - <a href="https://datachat.ai/" target="_blank">DataChat</a> - 对话式生成分析平台，无需编码即可查询数据并获得洞察；2025 年被 Mews 收购
 - <a href="https://vizly.ai/" target="_blank">Vizly</a> - AI 数据分析师，支持聊天式提问并自动生成可视化报告
 - <a href="https://www.coactive.ai/" target="_blank">Coactive</a> - 多模态视觉内容平台，用 AI 自动为图像与视频打标签、检索并分析
@@ -780,6 +772,8 @@
 - <a href="https://aindo.com" target="_blank">Aindo</a> - 数据技术公司，用 AI 生成合成数据
 - <a href="https://www.withdavid.ai/" target="_blank">David AI</a> - 音频数据服务，为对话 AI 构建语音训练数据集
 - <a href="https://paradigmai.com" target="_blank">Paradigm</a> - 电子表格形态的智能体研究平台，单元格内可运行 AI agent，并行完成数据搜索、增强与操作
+- <a href="https://www.databricks.com/product/genie/code" target="_blank">Databricks Genie Code</a> - Databricks 推出的面向数据工程与 SQL 分析的 AI 编程助手。
+- <a href="https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview" target="_blank">BigQuery Data Engineering Agent</a> - Google Cloud BigQuery 内置的数据管道与工程智能体。
 
 <a id="section-model-access"></a>
 
@@ -799,12 +793,14 @@
 
 - <a href="https://huggingface.co" target="_blank">Hugging Face Hub</a> - 托管、分享和发现机器学习模型的平台，内容涵盖模型、数据集、Spaces 演示与应用
 - <a href="https://civitai.com/" target="_blank">Civitai</a> - 生成式视觉模型社区，创作者在此发布 checkpoint、LoRA，以及附带提示词与元数据的生成图片和视频
+- <a href="https://modelscope.cn/" target="_blank">ModelScope</a> - 阿里云推出的开源 AI 模型社区与托管平台（魔搭社区）。
 
 <a id="section-model-runtime-tools"></a>
 
 ### 模型运行工具
 
 - <a href="https://lmstudio.ai/" target="_blank">LM Studio</a> - 在本地运行开源 LLM 的桌面工具，既能对话使用，也能把模型部署成本地微服务
+- <a href="https://ollama.com" target="_blank">Ollama</a> - 支持本地一键运行与管理开源大语言模型的跨平台运行时工具。
 
 <a id="group-productivity-knowledge"></a>
 
@@ -825,8 +821,6 @@
 - <a href="https://scribe.com" target="_blank">Scribe</a> - 录制屏幕上的操作，自动生成带截图的分步指南，可用于培训、客服支持和流程文档
 - <a href="https://updf.com/" target="_blank">UPDF</a> - 跨平台 AI PDF 编辑器，支持阅读、编辑、批注与对话
 - <a href="https://get.mem.ai/" target="_blank">Mem</a> - AI 笔记工作区，自动整理笔记、会议与研究资料，内置 agent 可对话检索并主动提醒待办
-- <a href="https://feather.so/" target="_blank">Feather</a> - 发布平台，把 Notion 页面变成面向 SEO 的博客
-- <a href="https://stenography.dev/" target="_blank">Stenography</a> - 结合 AI 与代码解析的代码文档工具，保存即更新文档，提供 VS Code 插件与解释 API
 
 <a id="section-productivity-automation"></a>
 
@@ -853,12 +847,14 @@
 - <a href="https://cal.com" target="_blank">Cal.com</a> - 开源且可自托管的会议预约基础设施，服务个人、团队与开发者
 - <a href="https://quip.com/" target="_blank">Quip</a> - 嵌入 Salesforce 的实时文档协作工具，整合了电子表格与聊天功能
 - <a href="https://tally.so/" target="_blank">Tally</a> - 无代码表单构建工具，编辑方式类似 Notion，可免费创建各类表单
-- <a href="https://pig.dev" target="_blank">Pig</a> - 用 computer-use AI 操作 Windows 桌面应用的自动化平台，提供聊天界面、agent API 和 SDK，默认自托管
 - <a href="https://flowith.io" target="_blank">Flowith</a> - 带无限画布的 agentic AI 工作区，跨线程衔接知识、创作与多步任务执行
-- <a href="https://www.induced.ai/" target="_blank">Induced</a> - Human-in-the-loop 的 RPA，用 AI 自动执行网页端任务
-- <a href="https://www.dasis.ai/" target="_blank">Dasis</a> - 团队工作区，借助 AI 辅助的工作流协同处理运营任务
 - <a href="https://www.airtime.com/" target="_blank">Airtime</a> - mmhmm 推出的视频办公工具，整合主讲人镜头特效、屏幕与幻灯片录制和互动共享屏幕
 - <a href="https://withmana.com" target="_blank">Mana</a> - 自动处理日常工作的 AI agent，能解答 HR 问题、办理文件事务，也可用于学习与娱乐
+- <a href="https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/" target="_blank">Copilot Cowork</a> - 微软 Microsoft 365 推出的企业协同工作智能体。
+- <a href="https://www.notion.com/help/custom-agents" target="_blank">Notion Custom Agents</a> - Notion 推出的可定制知识库与工作流智能体。
+- <a href="https://openai.com/index/introducing-workspace-agents-in-chatgpt/" target="_blank">OpenAI Workspace Agents</a> - OpenAI 在 ChatGPT 中推出的面向企业办公协同的 Workspace Agents。
+- <a href="https://www.doubao.com/work/" target="_blank">Doubao Work</a> - 字节跳动豆包推出的企业级办公与协同智能体套件。
+- <a href="https://qwenwork.ai/" target="_blank">QwenWork</a> - 阿里巴巴通义千问与钉钉深度集成的企业办公智能体平台。
 
 <a id="section-enterprise-assistants"></a>
 
@@ -894,13 +890,7 @@
 - <a href="https://www.recall.ai/" target="_blank">Recall.ai</a> - 统一 API，一个接口即可获取 Zoom/Meet 会议录制、实时转录和元数据
 - <a href="https://www.claap.io/" target="_blank">Claap</a> - 销售对话平台，录制客户会议并整理通话数据，用于销售辅导和跟进
 - <a href="https://grain.com/" target="_blank">Grain</a> - 会议录制与笔记平台，产出转写文本、摘要和行动项
-- <a href="https://www.meetjamie.ai/" target="_blank">Jamie</a> - 会议助手，记录谈话内容，生成笔记、摘要和行动项
 - <a href="https://cogram.com/" target="_blank">Cogram</a> - AI 平台，自动生成会议笔记、行动项和摘要
-- <a href="https://noty.ai/" target="_blank">Noty.ai</a> - 会议助手，转录并总结谈话，把讨论内容转成待办任务
-- <a href="https://www.leexi.ai/" target="_blank">Leexi</a> - 会议助手，录制并转录通话，生成摘要和后续待办
-- <a href="https://paxo.ai/" target="_blank">Paxo</a> - 移动端优先的 AI 会议速记应用，在 iPhone 上录音并生成清晰可执行的笔记，主打随身速记场景
-- <a href="https://www.fieldy.ai/" target="_blank">Fieldy</a> - 可穿戴设备加配套应用，捕捉线下面对面谈话并生成笔记
-- <a href="https://myminutes.ai/" target="_blank">MyMinutes</a> - 音频笔记应用，转录录音并整理成结构化笔记
 - <a href="https://adot.ai" target="_blank">Adot</a> - 韩国移动端 AI 助手，把语音录音转成结构化、可搜索的笔记，适用于会议、讲座和头脑风暴
 
 <a id="group-marketing-service"></a>
@@ -915,16 +905,13 @@
 - <a href="https://gptzero.me/" target="_blank">GPTZero</a> - 免费的 AI 文本检测器，逐句分析文本是否由 AI 生成
 - <a href="https://writesonic.com" target="_blank">Writesonic</a> - AI 写作与 SEO 平台，用来生成文章并追踪品牌在 AI 搜索引擎中的曝光
 - <a href="https://www.weglot.com/" target="_blank">Weglot</a> - 无代码多语言网站翻译平台，附带 SEO 优化与内容编辑能力
-- <a href="https://originality.ai/" target="_blank">Originality AI</a> - 内容质量工具，集 AI 检测、抄袭查重、事实核查和可读性评估于一体
 - <a href="https://anyword.com/" target="_blank">Anyword</a> - AI 营销文案生成工具，支持多语言优化和跨渠道分析
-- <a href="https://www.clearscope.io/" target="_blank">Clearscope</a> - 内容优先的 AI SEO 工具，通过关键词优化和竞争分析带动流量增长
 - <a href="https://www.frase.io/" target="_blank">Frase</a> - SEO 内容优化与 AI 写作工具，支持自动化生成内容
 - <a href="https://undetectable.ai/" target="_blank">Undetectable.ai</a> - 汇总多个 AI 检测器的判定结果，并提供改写服务帮助 AI 内容规避检测
 - <a href="https://beacons.ai" target="_blank">Beacons</a> - 创作者平台，提供「Link in Bio」页面、媒体资料包、在线店面和粉丝变现工具
 - <a href="https://scrunch.com/" target="_blank">Scrunch AI</a> - Agent Experience Platform（AXP），把品牌内容以压缩、结构化、机器可读的形式提供给 AI agent 和爬虫，按 LLM 解析、理解与返回内容的方式做了优化
 - <a href="https://www.airops.com/" target="_blank">Airops</a> - 内容运营 AI 平台，自动生成经过 SEO 优化的内容
 - <a href="https://www.pepper.inc/" target="_blank">Pepper Content</a> - 具备 AI 能力的内容营销平台，同时运营一个由专家把关的创作者人才市场
-- <a href="https://byword.ai/" target="_blank">Byword</a> - AI SEO 写作助手，一键生成结构化、利于排名的文案
 - <a href="https://regie.ai/" target="_blank">Regie</a> - 面向销售团队的 AI 内容平台，生成个性化销售素材和沟通文案
 - <a href="https://nooks.ai/" target="_blank">Nooks</a> - 销售平台，集成了电话拨号器、对话数据以及潜客开发和辅导工具
 - <a href="https://hyperbound.ai/" target="_blank">Hyperbound</a> - 销售培训平台，模拟买家对话供销售做角色扮演演练并接受辅导
@@ -933,11 +920,7 @@
 - <a href="https://www.bluefishai.com/" target="_blank">Bluefish</a> - AI 可见性分析平台，帮助品牌优化其在各 AI 搜索平台中的露出
 - <a href="https://www.evertune.ai/" target="_blank">Evertune</a> - GEO 优化平台，帮助品牌在 AI 搜索结果中获得更多可见性
 - <a href="https://www.withdaydream.com" target="_blank">Daydream</a> - SEO 与 AI 搜索可见性公司，整合服务、AI agent 和平台，帮助品牌增长自然流量以及在各 AI 助手中的露出
-- <a href="https://www.globalseo.ai/" target="_blank">GlobalSEO</a> - 用 AI 自动把网站翻译成多种语言，带动国际自然搜索流量增长
 - <a href="https://lit.link/" target="_blank">lit.link</a> - 免费的「Link in Bio」服务，聚合多个社交媒体链接，提供多种设计选项
-- <a href="https://campsite.bio/" target="_blank">Campsite.bio</a> - 制作适配移动端的「Link in Bio」页面，用来整理和追踪社交媒体链接
-- <a href="https://portaly.cc/" target="_blank">Portaly</a> - AI 平台，从社交媒体内容一键生成品牌展示页
-- <a href="https://terrakotta.ai/" target="_blank">Terrakotta</a> - 商业地产行业的潜客开发平台，把房源数据与电话外呼流程结合起来
 - <a href="https://digitalfirst.ai/" target="_blank">Digital First AI</a> - 营销平台，用 AI 制定并执行营销计划
 - <a href="https://www.anoki.ai/" target="_blank">Anoki</a> - 面向 CTV 广告的多模态 AI 平台，提供场景级上下文视频智能和品牌安全保障，支持用 GenAI 创建和个性化广告
 - <a href="https://icon.com" target="_blank">Icon</a> - UGC 广告平台，为品牌制作创作者出镜的视频广告，配套广告活动管理软件用于追踪效果和迭代
@@ -945,7 +928,6 @@
 - <a href="https://www.commonroom.io/" target="_blank">Common Room</a> - Common Room 是 GTM 情报平台，将产品使用、社区、CRM 与营销信号统一成以人为粒度的买家视图，并提供联系人补全与 AI 潜客挖掘、评分
 - <a href="https://juicebox.ai" target="_blank">Juicebox</a> - Juicebox 是 AI 招聘平台，内置的 PeopleGPT 搜索用自然语言检索庞大的全球档案库，另配招聘 CRM 和负责寻访与外联的 AI agent
 - <a href="https://harmonic.ai" target="_blank">Harmonic</a> - Harmonic 是面向投资人的初创公司情报数据库，结合自有数据采集与 AI，梳理非上市公司、融资与人物信息
-- <a href="https://www.openvc.app" target="_blank">OpenVC</a> - OpenVC 是免费平台，帮初创公司创始人对接庞大的投资人数据库，并提供路演 Deck 分享、CRM 和自动跟进功能
 - <a href="https://lessie.ai/" target="_blank">Lessie AI</a> - Lessie AI 是 agentic 人物搜索引擎，输入一段自然语言描述，就能在 LinkedIn、X、GitHub 等来源的档案里找到影响者、销售线索、投资人和人才
 - <a href="https://www.clado.ai" target="_blank">Clado</a> - Clado 是面向招聘与销售团队的 AI 人物搜索和档案补全平台，由 agent 在大规模公开档案库中开展深度调研，按自然语言条件匹配人选
 
@@ -975,7 +957,6 @@
 - <a href="https://voctiv.com/" target="_blank">Voctiv</a> - 用于客户沟通和通话处理的 AI 语音与消息软件
 - <a href="https://marrlabs.com/" target="_blank">Marr Labs</a> - 客户语音与聊天自动化平台；2026 年 9 月被 PayNearMe 收购
 - <a href="https://www.edgetier.com/" target="_blank">Edge Tier</a> - 用 NLP 优化客服对话质量的技术，支持异常检测与自动化决策辅助
-- <a href="https://smartly.ai/" target="_blank">Smartly.ai</a> - 用于搭建跨设备对话式应用的平台，覆盖 Messenger、Alexa 等渠道
 
 <a id="group-commerce"></a>
 
@@ -995,23 +976,16 @@
 - <a href="https://www.whering.co/" target="_blank">Whering</a> - 带社交功能的数字衣橱应用，登记衣物、规划穿搭并分享造型
 - <a href="https://www.acloset.app/" target="_blank">Acloset</a> - 数字衣橱应用，登记衣物并推荐穿搭
 - <a href="https://cladwell.com/" target="_blank">Cladwell</a> - 衣橱规划应用，帮助用户整理衣物并规划穿搭
-- <a href="https://www.myindyx.com/" target="_blank">Indyx</a> - 数字衣橱应用，支持登记衣物、规划穿搭并记录穿着情况
 - <a href="https://www.altadaily.com/" target="_blank">Alta</a> - AI 穿搭助手应用，从衣物照片建立数字衣橱，依据现有衣物和天气推荐每日穿搭
 - <a href="https://faircado.com/" target="_blank">Faircado</a> - AI 浏览器插件与应用，聚合数百万级二手商品平台，支持智能搜索与比价
 - <a href="https://getmanifest.ai/" target="_blank">Manifest AI</a> - 电商助手，回答购物者提问、推荐商品并提供客服支持
 - <a href="https://raspberry.ai/" target="_blank">Raspberry AI</a> - 时尚团队用的设计平台，可创作和编辑商品图与设计概念
 - <a href="https://glam.ai/" target="_blank">Glam AI</a> - 面向时尚电商的虚拟试穿 API，用图生图技术把服装贴合到顾客照片，附滤镜与图像生成能力
 - <a href="https://www.shopencore.ai/" target="_blank">Encore</a> - AI 二手购物助手，聚合多个平台，通过对话搜索商品
-- <a href="https://spoken.ai/" target="_blank">Spoken</a> - 围绕价格进行商品发现与搜索的平台
 - <a href="https://phia.ai/" target="_blank">Phia</a> - AI 购物助手，在任意商品页寻找更低价替代，覆盖 22 万余个含二手电商在内的网站，提供 iOS 应用与 Chrome 扩展
 - <a href="https://retrofit.ai/" target="_blank">Retrofit</a> - 面向二手商品的商品发现与搜索平台
-- <a href="https://www.openwardrobe.co" target="_blank">OpenWardrobe</a> - 数字衣橱应用，用来整理衣物和创建穿搭
-- <a href="https://lookverse.ai/" target="_blank">Lookverse</a> - 主打时尚品类的 AI 视觉购物平台，把商品搜索与发现做成个性化、预测式体验
 - <a href="https://onton.com/" target="_blank">Onton</a> - 无广告的 AI 家居购物搜索引擎，支持自然语言与以图搜图，可跨上百家零售商检索商品
-- <a href="https://thehumind.com/" target="_blank">Humind</a> - 面向网店的购物助手，回答商品问题并通过同步的商品目录引导顾客
 - <a href="https://alhena.ai/" target="_blank">Alhena</a> - 面向网店的客服平台，回答购物者问题并辅助商品发现
-- <a href="https://cherry.ai/" target="_blank">Cherry</a> - 面向成年用户（18+）的 AI 伴侣与角色扮演聊天应用，支持图像生成
-- <a href="https://printgen.ai/" target="_blank">PrintGen</a> - 按需定制印花服务，把文字描述变成 T 恤与卫衣图案，下单才生产、无起订量，美国境内免运费
 
 <a id="group-finance"></a>
 
@@ -1028,7 +1002,6 @@
 - <a href="https://skit.ai/" target="_blank">Skit.ai</a> - 为催收和应收账款团队提供语音与消息自动化
 - <a href="https://www.kastle.ai/" target="_blank">Kastle AI</a> - 金融服务语音 AI agent 平台，专注抵押贷款业务
 - <a href="https://www.aviaryai.co/" target="_blank">Aviary AI</a> - 面向金融服务运营的语音 AI agent 平台
-- <a href="https://www.evalyze.ai" target="_blank">Evalyze</a> - AI 融资平台，审阅路演 PPT、评估融资准备度，并帮创始人匹配投资人
 
 <a id="group-education-research"></a>
 
@@ -1063,32 +1036,26 @@
 - <a href="https://instaread.co/" target="_blank">Instaread</a> - 专业撰写的 15 分钟书籍摘要，覆盖热门畅销书
 - <a href="https://solvely.ai" target="_blank">Solvely</a> - 拍照解题的 AI 学习助手，给出分步解答，并辅助生成测验、作文与笔记
 - <a href="https://cameramath.com/" target="_blank">UpStudy</a> - 多学科作业拍照解题工具，逐步讲解并配有导师辅导
-- <a href="https://www.mindgrasp.ai/" target="_blank">Mindgrasp</a> - AI 学习平台，上传文档即可生成笔记、闪卡与测验
 - <a href="https://www.studyfetch.com/" target="_blank">Study Fetch</a> - 学习助手，把录音文件转成 AI 笔记和测验
 - <a href="https://www.scholarcy.com" target="_blank">Scholarcy</a> - 网页工具，将论文、书籍等文献整理为结构化摘要、闪卡和引文摘录，辅助文献综述
 - <a href="https://www.mathos.ai/" target="_blank">Mathos</a> - AI 数学解题器，键入或上传题目即可获得分步解答、交互式绘图与作业辅导
-- <a href="https://math-gpt.org/" target="_blank">MathGPT</a> - 图片识题的数学计算器，用视频和动画演示解题过程
 - <a href="https://qanda.ai/" target="_blank">QANDA</a> - 用 OCR 识别题目的 AI 数学学习平台，一步给出解答，注册用户超 9000 万
-- <a href="https://www.trancy.org/" target="_blank">Trancy</a> - 自动为视频生成双语字幕，并配套生成学习卡片
-- <a href="https://gliglish.com/" target="_blank">Gliglish</a> - 通过与 AI 角色的语音对话练习，提升口语和听力
 - <a href="https://praktika.ai/" target="_blank">Praktika.ai</a> - AI 语言导师应用，以对话练习提升口语
 - <a href="https://www.boldvoice.com" target="_blank">BoldVoice</a> - 美式英语发音与口音训练应用，跟着语音教练的视频课练习，即时获得 AI 反馈
 - <a href="https://www.apeuni.com/" target="_blank">APEUni</a> - 免费 AI 驱动的 PTE 备考练习平台，评估口语与写作表现
-- <a href="https://penseum.com/" target="_blank">Penseum</a> - 按上传资料定制笔记、闪卡与测验内容的 AI 学习平台
 - <a href="https://curipod.com/" target="_blank">Curipod</a> - 面向 K-12 的 AI 互动课堂工具，可生成投票和测验
 - <a href="https://classcompanion.com/" target="_blank">Class Companion</a> - 教师 AI 批改与辅导工具；2025 年 4 月被 Panorama Education 收购
-- <a href="https://www.doctrina.ai/" target="_blank">Doctrina AI</a> - AI 教育平台，可生成笔记、测验、作文与对话
 - <a href="https://echolabs.ai/" target="_blank">Echolabs</a> - 面向高等教育的 AI 字幕平台，最快二十四小时产出字幕与口述影像，接入 Canvas 等系统
 - <a href="https://www.coconote.app/" target="_blank">Coconote</a> - AI 笔记与学习 App，把课堂录音、文档和视频转成笔记、转录、测验、闪卡与模拟试卷，并可生成播客摘要；已并入 Quizlet，仍作为独立应用运营
-- <a href="https://sobrief.com/" target="_blank">Sobrief</a> - 书籍摘要库，提供 10 分钟 AI 音频与文本摘要，支持 40 种语言
 - <a href="https://www.bohrium.com/en" target="_blank">Bohrium</a> - 科学计算研究平台，内置 AI 辅助的文献探索、文章检索与问答工具
 
 <a id="section-research-writing"></a>
 
 ### 研究与学术写作
 
-- <a href="https://paperguide.ai/" target="_blank">Paperguide</a> - AI 研究助手，自动检索文献、起草文献综述并管理引用
-- <a href="https://eduwriter.ai/" target="_blank">EduWriter</a> - AI 辅助论文写作工具，实时生成可下载的论文草稿
+- <a href="https://openai.com/index/introducing-prism" target="_blank">Prism</a> - OpenAI 推出的科研写作与论文辅助环境。
+- <a href="https://paperpal.com/" target="_blank">Paperpal</a> - 面向学术研究者与期刊投稿的 AI 英文论文润色与写作助手。
+- <a href="https://www.scribbr.com" target="_blank">Scribbr</a> - 提供学术校对、引用生成与查重服务的科研写作平台。
 
 <a id="group-hr-recruiting"></a>
 
@@ -1111,15 +1078,9 @@
 - <a href="https://www.ribbon.ai/" target="_blank">Ribbon</a> - 语音 AI 招聘员，全天候用 10 种语言进行自适应双向面试，按评分标准自动打分，可与 60 多个 ATS 同步
 - <a href="https://www.carv.com" target="_blank">Carv</a> - AI 招聘平台，由自主 agent 承担岗位需求受理、筛选和 ATS 更新等招聘行政工作
 - <a href="https://joinbrix.com" target="_blank">Brix</a> - 面向应用型 AI 人才的智能体招聘平台，生成职位描述、搜寻并筛选候选人，并在 120 多个国家办理合同、薪酬发放与合规
-- <a href="https://lightscreen.ai/" target="_blank">Lightscreen</a> - 语音 AI 招聘平台，AI 面试官评估沟通与匹配度，自动完成简历筛选、背调与约面
-- <a href="https://www.lockedinai.com" target="_blank">LockedIn AI</a> - 实时面试与会议助手，提供回答建议、编程副驾驶，并支持自动投递求职申请
-- <a href="https://www.senseicopilot.com/" target="_blank">Sensei AI</a> - 浏览器内的面试助手，实时生成结构化回答
-- <a href="https://www.vervecopilot.com/" target="_blank">Verve AI</a> - AI 面试陪练助手，实时给出建议，并优化冷邮件与简历
 - <a href="https://himalayas.app/" target="_blank">Himalayas</a> - 远程与 AI 岗位平台，为用户匹配职位并生成求职信
-- <a href="https://www.thecorrelate.com" target="_blank">Correlate AI</a> - 求职工具，按岗位定制简历并一键投递匹配职位
 - <a href="https://nodeflair.com/" target="_blank">NODEFLAIR</a> - 东南亚技术人才求职平台，提供简历工具和公开透明的职位、薪资信息
 - <a href="https://helloboss.com/" target="_blank">Hello Boss</a> - 面向日式招聘的求职应用，提供 AI 职位推荐并一键生成履历
-- <a href="https://corecruit.com/" target="_blank">CoRecruit</a> - 招聘机构 AI 助手（原 Quil，更名 CoRecruit），自动写面试笔记并同步 ATS
 
 <a id="group-healthcare"></a>
 
@@ -1145,12 +1106,10 @@
 - <a href="https://www.soniahealth.com" target="_blank">Sonia</a> - Sonia Health 推出的 AI 心理健康陪伴应用
 - <a href="https://www.develophealth.ai/" target="_blank">Develop Health</a> - 医疗 AI 平台，为处方医生自动化预授权全流程，支持实时保障核验与自动申诉
 - <a href="https://superdial.com/" target="_blank">Super Dial</a> - 帮医疗收入循环团队对接保险公司的语音自动化工具
-- <a href="https://arini.ai/" target="_blank">Arini</a> - 牙科诊所的 AI 电话前台与患者互动软件
 - <a href="https://www.hellopatient.com" target="_blank">Hello Patient</a> - 医疗沟通软件，处理患者来电与消息，支持预约排期和初诊登记
 - <a href="https://standardpractice.ai/" target="_blank">Standard Practice</a> - 语音自动化工具，替诊所完成面向保险公司和药房的外呼
 - <a href="https://assorthealth.com/" target="_blank">Assort Health</a> - 语音形式的患者接入软件，负责预约、转诊、登记与随访
 - <a href="https://www.clarionhealth.com/" target="_blank">Clarion</a> - 医疗前台自动化，处理患者来电、转诊、预约与主动外联
-- <a href="https://healthharbor.co" target="_blank">Health Harbor</a> - 帮医疗机构自动拨打保险福利核验电话并接听患者来电的软件
 - <a href="https://www.getmagical.com/" target="_blank">Magical</a> - 医疗运营平台，部署 AI agent 执行患者接入与收入循环流程
 
 <a id="group-legal"></a>
@@ -1168,6 +1127,7 @@
 - <a href="https://www.evenuplaw.com/" target="_blank">EvenUp</a> - 替律所自动化处理人身伤害案件的平台，涵盖索赔材料、医疗记录时间线与文件审查
 - <a href="https://legora.com/" target="_blank">Legora</a> - 律师的 AI 工作空间，加速文书起草、法律检索与团队协作
 - <a href="https://www.supio.com/" target="_blank">Supio</a> - 专为原告律师打造的法律 AI 平台
+- <a href="https://gc.ai/" target="_blank">GC AI</a> - 面向企业法务团队与总法律顾问的 AI 合同与合规助手。
 
 <a id="group-spatial"></a>
 
@@ -1191,6 +1151,7 @@
 - <a href="https://ai-build.com/" target="_blank">AI Build</a> - 结合 3D 打印与 CNC 技术、用于自动化生产的制造平台
 - <a href="https://spline.design" target="_blank">Spline</a> - Spline 是浏览器中的协作式 3D 设计工具，可用 AI 生成对象与场景，并制作供网页和应用使用的交互体验
 - <a href="https://csm.ai" target="_blank">CSM</a> - CSM 是将图像和文本转为三维模型与场景的生成式 AI 平台，其开发公司 Common Sense Machines 已被 Google 收购
+- <a href="https://marble.worldlabs.ai/" target="_blank">Marble</a> - World Labs 推出的交互式 3D 空间世界生成与编辑产品。
 
 <a id="group-games"></a>
 
@@ -1209,12 +1170,7 @@
 - <a href="https://www.layer.ai/" target="_blank">Layer</a> - 面向游戏团队的 AI 资产生成平台，聚合 300 多个模型，可训练专属画风
 - <a href="https://modl.ai/" target="_blank">Modl.ai</a> - Modl.ai 提供面向游戏的 AI 工具，用于自动化测试和内容生成
 - <a href="https://regression.gg/" target="_blank">Regression Games</a> - Regression Games 是 AI 游戏与电竞平台，用户通过编程控制游戏角色
-- <a href="https://agentic.xyz/" target="_blank">Agentic</a> - Agentic 是虚拟世界创建平台，可训练并部署 AI 玩家
-- <a href="https://epochml.com/" target="_blank">Epoch</a> - Epoch 是游戏 QA 测试工具，支持机器学习任务
 - <a href="https://www.ggpredict.io/" target="_blank">GG Predict</a> - GG Predict 是 CS:GO 训练平台，由 AI 定制挑战并给出反馈
-- <a href="https://incymo.ai/" target="_blank">Incymo</a> - Incymo 是游戏变现平台，提供广告优化和玩家行为分析
-- <a href="https://www.oneirocom.ai/" target="_blank">Oneirocom</a> - Oneirocom 是元宇宙平台，将 AI 与分布式沉浸式叙事技术结合，提供互动体验
-- <a href="https://theculturedao.com/" target="_blank">The Culture DAO</a> - 用 $CULTUR 代币资助虚拟人、AI 游戏与电影创作的 Web3 组织
 
 <a id="group-writing"></a>
 
@@ -1238,28 +1194,10 @@
 - <a href="https://fizzo.org/" target="_blank">Fizzo</a> - 阅读娱乐平台，集小说、漫画与短剧于一体，主打本地化内容
 - <a href="https://www.prezent.ai/" target="_blank">Prezent</a> - Prezent 是面向生命科学与科技企业的一体化 AI 演示平台，按行业、公司和受众定制，结合 AI agent、软件与专家服务
 - <a href="https://www.squibler.io/" target="_blank">Squibler</a> - AI 故事写作平台，生成故事开头和写作提示，帮助作者开启新项目
-- <a href="https://audiopen.ai/" target="_blank">AudioPen</a> - 录音转文字应用，把口述录音整理、编辑成有条理的文字
-- <a href="https://www.bedtimestory.ai/" target="_blank">Bedtimestory.ai</a> - Bedtimestory.ai 根据提示词即时生成高度个性化的睡前故事
 - <a href="https://www.compose.ai/" target="_blank">Compose</a> - Compose 是免费的 Chrome 扩展，用 AI 自动补全和生成文本
-- <a href="https://cleftnotes.com/" target="_blank">Cleft</a> - 语音笔记应用，把口述的想法转写成结构化的文字笔记
 - <a href="https://www.rosebud.app/" target="_blank">Rosebud</a> - AI 日记应用，以追问展开对话并记住既往条目、关联行为模式，配合每周报告与习惯追踪，支持网页与移动端
-- <a href="https://mindsera.com/" target="_blank">mindsera</a> - AI 心理健身日记应用，支持文字、语音与拍照记录，自动分析情绪并内置 50 多种思维模型模板
-- <a href="https://www.gomoonbeam.com/" target="_blank">Go Moonbeam</a> - Go Moonbeam 是文本内容生成服务，覆盖多种内容类型
-- <a href="https://www.pirr.ai/" target="_blank">Pirr</a> - Pirr 是创作浪漫与情色故事的 AI 平台
 - <a href="https://www.presentations.ai/" target="_blank">Presentations.AI</a> - Presentations.AI 是快速生成图表、时间线、报告与演示幻灯片的 AI 助手
-- <a href="https://slidesgpt.com/" target="_blank">SlidesGPT AI</a> - SlidesGPT AI 基于文本提示生成幻灯片，输出自带备注和主题样式
-- <a href="https://storybee.app/" target="_blank">StoryBee</a> - StoryBee 是专注童话题材的 AI 故事与插画生成平台
-- <a href="https://www.storiesforkids.ai/" target="_blank">StoriesForKids.ai</a> - StoriesForKids.ai 是把真实情境转化为图画书故事和插画的 AI 平台
-- <a href="https://www.storywizard.ai/" target="_blank">Storywizard.ai</a> - Storywizard.ai 是 AI 教育工具，为孩子生成个性化的学习故事
-- <a href="https://www.storybooks.app/" target="_blank">Storybooks</a> - Storybooks 是 AI 平台，一键生成可互动的儿童故事和插画
-- <a href="https://www.aistorygenerator.org/" target="_blank">AI Story Generator</a> - AI Story Generator 是免费的 AI 写作工具，可快速生成故事
 - <a href="https://www.story.com/" target="_blank">Story.com</a> - Story.com 用于创作带互动选项和 AI 动画视频的 AI 故事
-- <a href="https://www.storybookai.app/" target="_blank">StoryBook AI</a> - StoryBook AI 是根据提示词创作互动儿童睡前故事与插画的平台
-- <a href="https://storyspark.ai/" target="_blank">Story Spark</a> - Story Spark 是不限长度的 AI 故事生成器，支持续写和记忆
-- <a href="https://fabled.ai/" target="_blank">Fabled AI</a> - Fabled AI 支持上传书籍并与书中角色对话，展开互动式文学冒险
-- <a href="https://www.childbook.ai/" target="_blank">Child Book</a> - Child Book 是 AI 儿童故事生成工具，可快速制作个性化儿童书
-- <a href="https://www.scarlettpanda.com/" target="_blank">Scarlett Panda</a> - Scarlett Panda 能在 30 秒内生成定制插画的睡前故事，适合家庭亲子共读
-- <a href="https://www.bookbildr.com/" target="_blank">BookBildr</a> - BookBildr 是在线图画书编辑平台，集成 AI 插画、排版和 PDF/打印导出
 - <a href="https://www.ainia.ai/" target="_blank">Ainia</a> - Ainia 是互动式情感教育平台，孩子与角色互动，激发同理心和想象力
 - <a href="https://www.lumistory.ai/" target="_blank">Story Lumi</a> - Story Lumi 由 Colin Kaepernick 创立，帮助创作者发布文字和图像内容
 
@@ -1283,16 +1221,12 @@
 - <a href="https://spicychat.ai" target="_blank">Spicychat.ai</a> - 网页端角色扮演聊天平台，不设内容审查，用户创建的 AI 角色库庞大，含成人（NSFW）内容
 - <a href="https://crushon.ai" target="_blank">CrushOn.AI</a> - 成人向角色聊天平台，支持自定义角色并保留长期对话记忆，仅限 18 岁以上用户使用
 - <a href="https://www.polybuzz.ai" target="_blank">Polybuzz</a> - AI 角色聊天平台，支持角色扮演对话与 AI 生成条漫，并可自定义创建角色
-- <a href="https://www.chub.ai/" target="_blank">Chub AI</a> - 角色扮演 AI 聊天平台，支持自定义角色体验与互动叙事
 - <a href="https://www.joyland.ai" target="_blank">Joyland</a> - AI 角色创建与聊天平台，涵盖动漫风陪伴角色、互动故事和角色扮演，配有社区角色库
 - <a href="https://moescape.ai/" target="_blank">Moescape AI</a> - 动漫角色聊天与图像生成平台，前身为 Yodayo，现已更名 Moescape
 - <a href="https://chaton.ai/" target="_blank">ChatOn</a> - 移动端 AI 聊天助手，组合对话模型、图像生成、联网搜索、文档处理与写作语气工具，用于写作和办公任务
 - <a href="https://novaapp.ai" target="_blank">Nova</a> - 基于 GPT-4o 和 Gemini 的跨平台聊天助手，提供问答、写作帮助和文字校对
-- <a href="https://www.popai.pro/" target="_blank">PopAi</a> - AI 助手应用，支持与文档对话、制作幻灯片、解答作业和生成图像
 - <a href="https://chatboxai.app/" target="_blank">ChatBox</a> - 跨平台 AI 客户端，处理对话、文档、图片和代码，辅助写作与办公
 - <a href="https://chatbotai.com/" target="_blank">Genie</a> - 集成 GPT-4o、Gemini 等模型的 AI 聊天助手，可用于写作、客服等场景
-- <a href="https://www.autoresponder.ai/" target="_blank">AutoResponder.ai</a> - AI 自动回复机器人生成器，支持 WhatsApp、Telegram 等平台
-- <a href="https://crosstalk.ai/" target="_blank">CrossTalk</a> - 基于圣经的对话式 AI 助手，用于互动学习、经文索引与祷告交流
 
 <a id="group-industry-solutions"></a>
 
@@ -1331,10 +1265,8 @@
 - <a href="https://slang.ai/" target="_blank">slang.ai</a> - slang.ai 为餐厅提供语音 AI 电话应答，接待顾客咨询、处理订位
 - <a href="https://loman.ai/" target="_blank">Loman.ai</a> - 为餐厅接听电话的 AI，处理点餐、订位和顾客咨询
 - <a href="https://avoca.ai/" target="_blank">Avoca</a> - Avoca 专为家庭上门服务行业打造语音 AI agent，用于客服对话场景
-- <a href="https://sameday.ai/" target="_blank">Sameday AI</a> - 面向暖通、水管、屋顶、光伏等上门服务行业的语音 AI 接线平台，全天候接听并下单，发起外呼营销，对接 ServiceTitan
 - <a href="https://www.fleetworks.ai/" target="_blank">Fleetworks</a> - 货运语音 AI 平台，为经纪人与车队拨打跟踪电话、议价并订舱，全天候运转
 - <a href="https://myplantin.com/" target="_blank">Plantin</a> - AI 植物识别与养护助手，凭照片识别植物，给出定制养护方案和病害诊断
-- <a href="https://www.celebrateally.com/" target="_blank">CelebrateAlly</a> - AI 庆典助手，可生成定制演讲稿与贺卡文案，并辅助派对策划
 
 <a id="group-discovery"></a>
 
@@ -1344,7 +1276,8 @@
 
 ### AI 工具目录
 
-- <a href="http://generativeai.net/" target="_blank">Generative AI</a> - Generative AI 是独立博客兼咨询服务，做生成式 AI 的科普教学与资源汇总
+- <a href="https://www.toolify.ai" target="_blank">Toolify.ai</a> - 收录全球 AI 产品、流量排行与分类导航的 AI 工具目录平台。
+- <a href="https://futurepedia.io" target="_blank">Futurepedia</a> - 按工作流与行业分类的 AI 工具发现与评测目录。
 
 <a id="group-research"></a>
 
@@ -1375,7 +1308,6 @@
 - <a href="https://www.tinyfish.ai/" target="_blank">TinyFish</a> - 提供独立网页搜索、URL 正文读取、云浏览器、目标式自动化、研究及页面或主题监测 API 的平台。
 - <a href="https://you.com" target="_blank">You.com</a> - You.com 现为 LLM 和企业应用提供网页搜索 API，此前曾做消费级 AI 搜索引擎
 - <a href="https://jina.ai/" target="_blank">Jina AI</a> - Jina AI 已于 2025 年 10 月被 Elastic 收购，现提供面向多模态与多语言 Embedding、重排序、检索和 RAG 的 AI 搜索模型与 API 产品线
-- <a href="https://www.valyu.ai" target="_blank">Valyu</a> - 提供证据检索与 DeepResearch 服务的平台，可交付带引用的报告、结构化结果和文件。
 - <a href="https://docs.perplexity.ai/docs/agent-api/quickstart" target="_blank">Perplexity Agent API</a> - 将模型推理、网页搜索与工具组合为带引用研究和结构化回答的托管 Agent API。
 - <a href="https://ai.google.dev" target="_blank">Google Gemini API</a> - Google Gemini 模型 API，提供多模态生成及通过 google_search 工具进行搜索 Grounding。
 

@@ -19,12 +19,21 @@ SELECTION = ROOT / "catalog" / "selection.yaml"
 NAVIGATION = ROOT / "catalog" / "navigation.yaml"
 MODEL_TYPES = {"model-family", "model-version"}
 MODEL_CATEGORY_SECTION = {
-    "llm": "language-models", "llm-search": "language-models", "llm-web-dev": "language-models",
+    "llm": "language-models", "llm-search": "language-models", "llm-web-dev": "language-models", "coding": "language-models",
     "image-generation": "image-models", "video-generation": "video-models",
     "speech-models": "speech-models", "music-generation": "music-models", "3d": "spatial-models",
 }
+MODEL_CAPABILITY_SECTION = {
+    "text-to-image": "image-models",
+    "image-editing": "image-models",
+    "text-to-video": "video-models",
+    "image-to-video": "video-models",
+    "speech-to-text": "speech-models",
+    "text-to-speech": "speech-models",
+    "music-generation": "music-models",
+}
 SECTION_CATEGORIES = {
-    "agent-platforms": "agent-infrastructure",
+    "agent-platforms": "agent-infrastructure agent-memory agent-tool-access personal-context",
     "agent-builders": "agent-builder",
     "llm-frameworks": "llm-framework",
     "agent-payments-identity": "agent-payments auth",
@@ -36,7 +45,7 @@ SECTION_CATEGORIES = {
     "creative-workflows": "content-creation",
     "design-tools": "design user-research",
     "video-generation-editing": "video-generation video-editing avatar screen-recording",
-    "filmmaking-localization": "filmmaking short-drama video-translation",
+    "filmmaking-localization": "filmmaking short-drama short-drama-platform short-drama-creation video-translation",
     "speech-applications": "voice-services transcription voice-changer speech-models",
     "music-podcasts": "music-tools music-generation audio-creation podcast-hosting podcast-tools",
 
@@ -49,7 +58,7 @@ SECTION_CATEGORIES = {
     "model-access": "model-routing",
     "model-hubs": "model-hub",
     "model-runtime-tools": "model-runtime",
-    "data-platforms": "data-analytics data-annotation data-infrastructure data-viz synthetic-data spreadsheet",
+    "data-platforms": "data-analytics data-annotation data-infrastructure data-orchestration data-tools data-viz synthetic-data spreadsheet",
     "documents-knowledge": "knowledge-management documentation pdf-tools",
     "meeting-notes": "meeting-notes",
     "productivity-automation": "project-management forms scheduling collaborative-workspace workspace-assistant task-execution automation rpa",
@@ -93,12 +102,20 @@ SEARCH_DELIVERY_SECTION = {'openai-web-search': 'model-search-tools', 'claude-we
 RESEARCH_REFERENCE_SECTION = {'chatgpt': 'deep-research-applications', 'gemini': 'deep-research-applications', 'claude-ai': 'deep-research-applications', 'perplexity': 'deep-research-applications', 'kimi': 'deep-research-applications', 'genspark': 'deep-research-applications', 'notebooklm': 'deep-research-applications', 'copilot': 'deep-research-applications', 'felo': 'deep-research-applications', 'tavily': 'research-api-services', 'parallel': 'research-api-services', 'exa': 'research-api-services', 'linkup': 'research-api-services', 'tiny-fish': 'research-api-services', 'you-com': 'research-api-services', 'jina-ai': 'research-api-services', 'valyu': 'research-api-services', 'perplexity-agent-api': 'research-api-services', 'google-gemini-api': 'research-api-services', 'elicit': 'academic-research', 'consensus': 'academic-research', 'gpt-researcher': 'research-software', 'open-deep-research': 'research-software', 'deerflow': 'research-software', 'tongyi-deepresearch': 'research-software', 'storm': 'research-software', 'openai-api': 'research-model-workflows', 'scispace': 'academic-research', 'manus': 'research-model-workflows'}
 
 
+def is_model_entity(entity: dict) -> bool:
+    return entity.get("type") in MODEL_TYPES or entity.get("product_kind") == "model-series"
+
+
 def allowed_sections(entity: dict) -> set[str]:
     if entity.get("id") in SEARCH_DELIVERY_SECTION:
         return {SEARCH_DELIVERY_SECTION[entity["id"]]}
-    if entity["type"] in MODEL_TYPES:
-        return {MODEL_CATEGORY_SECTION[cat] for cat in entity.get("categories", [])
+    if is_model_entity(entity):
+        secs = {MODEL_CATEGORY_SECTION[cat] for cat in entity.get("categories", [])
                 if cat in MODEL_CATEGORY_SECTION}
+        if not secs:
+            secs = {MODEL_CAPABILITY_SECTION[cap] for cap in entity.get("capabilities", [])
+                    if cap in MODEL_CAPABILITY_SECTION}
+        return secs
     return {CATEGORY_SECTION[cat] for cat in entity.get("categories", []) if cat in CATEGORY_SECTION}
 
 
@@ -131,7 +148,7 @@ def main() -> int:
                 for e in [json.loads(path.read_text(encoding="utf-8"))]}
     all_categories = {cat for section in selection["sections"] for item in section["items"]
                       for cat in entities[item["registry_id"]].get("categories", [])
-                      if entities[item["registry_id"]]["type"] not in MODEL_TYPES}
+                      if not is_model_entity(entities[item["registry_id"]])}
     missing = sorted(all_categories - CATEGORY_SECTION.keys())
     if missing:
         print(f"UNMAPPED CATEGORIES: {missing}")
