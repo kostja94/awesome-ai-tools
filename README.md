@@ -821,6 +821,7 @@ For knowledge management, [knowledge-base organization and retrieval](https://al
 - <a href="https://scribe.com" target="_blank">Scribe</a> - Captures on-screen workflows and turns them into step-by-step guides with screenshots for training, support and process documentation.
 - <a href="https://updf.com/" target="_blank">UPDF</a> - Cross-platform AI PDF editor with reading, editing, annotation, and chat capabilities
 - <a href="https://get.mem.ai/" target="_blank">Mem</a> - AI workspace that auto-organizes notes, meetings and research, with an agent that answers questions and nudges follow-ups.
+- <a href="https://remyndai.com" target="_blank">ReMynd</a> - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support
 
 <a id="section-productivity-automation"></a>
 
