@@ -151,6 +151,7 @@ Quick reference index of selected products.
 | [Coval](https://www.coval.ai/) | Agent & Model Evaluation | active |
 | [Cekura](https://www.cekura.ai/) | Agent & Model Evaluation | active |
 | [Hamming](https://hamming.ai/) | Agent & Model Evaluation | active |
+| [Mercor](https://www.mercor.com) | Agent & Model Evaluation | active |
 | [Gemini Enterprise Agent Platform](https://cloud.google.com/products/gemini-enterprise-agent-platform) | Agent Development Platforms | active |
 | [RASA](https://rasa.com/) | Agent Development Platforms | active |
 | [Kore.ai](https://kore.ai/) | Agent Development Platforms | active |
@@ -280,7 +281,6 @@ Quick reference index of selected products.
 | [Remotion](https://www.remotion.dev) | Video Generation & Editing | active |
 | [Revideo](https://re.video) | Video Generation & Editing | active |
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Video Generation & Editing | active |
-| [Shotstack](https://shotstack.io) | Video Generation & Editing | active |
 | [DramaBox](https://www.dramaboxdb.com/) | Filmmaking & Localization | active |
 | [LTX Studio](https://ltx.io/studio) | Filmmaking & Localization | active |
 | [Rask](https://www.rask.ai) | Filmmaking & Localization | active |
@@ -621,7 +621,6 @@ Quick reference index of selected products.
 | [Glam AI](https://glam.ai/) | Commerce & Shopping | active |
 | [Encore](https://www.shopencore.ai/) | Commerce & Shopping | active |
 | [Phia](https://phia.ai/) | Commerce & Shopping | active |
-| [Retrofit](https://retrofit.ai/) | Commerce & Shopping | active |
 | [Onton](https://onton.com/) | Commerce & Shopping | active |
 | [Alhena](https://alhena.ai/) | Commerce & Shopping | active |
 | [Bill](https://www.bill.com/) | Finance & Accounting | active |
@@ -669,7 +668,6 @@ Quick reference index of selected products.
 | [Prism](https://openai.com/index/introducing-prism) | Research & Academic Writing | active |
 | [Paperpal](https://paperpal.com/) | Research & Academic Writing | active |
 | [Scribbr](https://www.scribbr.com) | Research & Academic Writing | active |
-| [Mercor](https://www.mercor.com) | Recruiting & Careers | active |
 | [Turing](https://www.turing.com/) | Recruiting & Careers | active |
 | [BrightHire](https://www.brighthire.com/) | Recruiting & Careers | active |
 | [Metaview](https://www.metaview.ai/) | Recruiting & Careers | active |

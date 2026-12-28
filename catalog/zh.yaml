@@ -1682,8 +1682,8 @@ descriptions:
     source: approved zh translation; facts per registry entity, 2026-10-19
   mercor:
     status: approved
-    text: AI 招聘市场，为专业岗位搜寻并面试候选人，同时处理全球合同与付款
-    source: approved zh translation; facts per registry entity, 2026-10-19
+    text: 专家匹配与面试平台，连接领域专家参与 AI 训练数据生产、模型评测与合约工作。
+    source: approved zh translation; facts per registry entity, 2026-12-14
   meshy:
     status: approved
     text: AI 3D 模型生成器，从文本提示或图片生成带贴图的网格模型，并提供编辑工具和面向游戏、AR 的导出格式
@@ -2283,10 +2283,6 @@ descriptions:
   retool:
     status: approved
     text: 低代码平台，用于搭建内部业务应用和工作流，可直接连接公司数据与系统
-    source: approved zh translation; facts per registry entity, 2026-10-19
-  retrofit:
-    status: approved
-    text: 面向二手商品的商品发现与搜索平台
     source: approved zh translation; facts per registry entity, 2026-10-19
   rev-ai:
     status: approved
@@ -3271,10 +3267,6 @@ descriptions:
   motion-canvas:
     status: approved
     text: 用于制作程序化矢量动画与技术演示视频的 TypeScript 开源框架。
-    source: approved zh translation; facts per registry entity, 2026-12-10
-  shotstack:
-    status: approved
-    text: 面向开发者的云端代码化视频剪辑与批量渲染 API 平台。
     source: approved zh translation; facts per registry entity, 2026-12-10
   ora-platform:
     status: approved

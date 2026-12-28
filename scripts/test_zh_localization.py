@@ -1,3 +1,4 @@
+import re
 import unittest
 
 from zh_localization import description, load_locale, validate_locale
@@ -77,7 +78,7 @@ class ChineseLocalizationTests(unittest.TestCase):
         docs = catalog.render_documents(selection, selected)
         for name in ("README.md", "README-CN.md"):
             lines = docs[name].splitlines()
-            self.assertEqual(sum(line.startswith('- <a href="') for line in lines), len(selected))
+            self.assertEqual(sum(bool(re.match(r"^- \[.+?\]\(https?://", line)) for line in lines), len(selected))
             for section in selection["sections"]:
                 sid = section["id"]
                 self.assertEqual(docs[name].count(f'id="section-{sid}"'), 1)

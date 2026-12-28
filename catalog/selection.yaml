@@ -195,6 +195,7 @@ sections:
   - registry_id: coval
   - registry_id: cekura
   - registry_id: hamming
+  - registry_id: mercor
 - id: agent-builders
   title: Agent Development Platforms
   group_id: agents
@@ -371,7 +372,6 @@ sections:
   - registry_id: remotion
   - registry_id: revideo
   - registry_id: motion-canvas
-  - registry_id: shotstack
 - id: filmmaking-localization
   title: Filmmaking & Localization
   group_id: video-film
@@ -831,7 +831,6 @@ sections:
   - registry_id: glam-ai
   - registry_id: encore
   - registry_id: phia
-  - registry_id: retrofit
   - registry_id: onton
   - registry_id: alhena
 - id: finance-accounting
@@ -899,7 +898,6 @@ sections:
   group_id: hr-recruiting
   group_title: HR & Recruiting
   items:
-  - registry_id: mercor
   - registry_id: turing
   - registry_id: brighthire
   - registry_id: metaview

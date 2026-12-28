@@ -3,12 +3,12 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
-import shutil
+import runpy
+import stat
 import sys
-import uuid
 from collections import OrderedDict
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -21,27 +21,13 @@ from zh_localization import description as zh_description, load_locale, validate
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "selection.yaml"
 DEFAULT_REGISTRY = Path(r"E:\data\ai-product-registry")
-TEMP_RUNS = Path(r"E:\temp\runs")
 ALLOWED_TYPES = {
-    "product", "model-family", "model-version", "open-source-project"
+    "product", "model-version"
 }
 DEFAULT_EXCLUDED_STATUSES = {"inactive", "shutdown", "acquired", "discontinued", "merged", "unknown"}
 
-SECTION_RE = re.compile(r"^(#{2,3})\s+(.+?)\s*$")
-ENTRY_RE = re.compile(r"^\s*-\s+(.*)$")
-
-
 def load_yaml(path: Path) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-
-
-def save_yaml(path: Path, value: dict) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        yaml.safe_dump(value, allow_unicode=True, sort_keys=False, width=120),
-        encoding="utf-8",
-        newline="\n",
-    )
 
 
 def load_entities(registry: Path) -> dict[str, dict]:
@@ -52,137 +38,25 @@ def load_entities(registry: Path) -> dict[str, dict]:
     return entities
 
 
-def load_mappings(registry: Path) -> dict[str, str]:
-    result: dict[str, str] = {}
-    for path in sorted((registry / "data" / "mappings").glob("map-aat-*.json")):
-        mapping = json.loads(path.read_text(encoding="utf-8"))
-        if mapping.get("project") != "awesome-ai-tools" or mapping.get("status") != "mapped":
-            continue
-        ref = (mapping.get("project_ref") or {}).get("value")
-        if ref:
-            result[ref] = mapping["registry_entity"]
-    return result
-
-
-def parse_readme(path: Path) -> list[dict]:
-    rows: list[dict] = []
-    section = ""
-    order_by_section: dict[str, int] = {}
-    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        heading = SECTION_RE.match(line)
-        if heading:
-            title = heading.group(2).strip()
-            if title not in {"Contents", "About", "Data Sources", "License", "Acknowledgments"}:
-                section = title
-            else:
-                section = ""
-            continue
-        entry = ENTRY_RE.match(line)
-        if not entry or not section:
-            continue
-        body = entry.group(1).strip()
-        if body.startswith("[!") or body.startswith("!["):
-            continue
-        name, url, rest = parse_entry(body)
-        if not name:
-            continue
-        order_by_section[section] = order_by_section.get(section, 0) + 1
-        rows.append(
-            {
-                "ref": f"{section}#{html.unescape(name).strip()}",
-                "section": section,
-                "order": order_by_section[section],
-                "name": html.unescape(name).strip(),
-                "url": url.strip() if url else None,
-                "legacy_text": re.sub(r"\s+", " ", rest or "").strip(),
-            }
-        )
-    return rows
-
-
-def parse_entry(body: str) -> tuple[str | None, str | None, str]:
-    match = re.match(r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a>(.*)$', body)
-    if match:
-        return html.unescape(match.group(2)).strip(), match.group(1).strip(), match.group(3)
-    match = re.match(r"\[([^\]]+)\]\(([^)]+)\)(.*)$", body)
-    if match:
-        return match.group(1).strip(), match.group(2).strip(), match.group(3)
-    match = re.match(r"(`[^`]+`|__[^_]+__|\*\*[^*]+\*\*|[A-Za-z0-9][^-(]{0,80}?)(\s*[-–—](?:\s*\(|\s)(.*))?$", body)
-    if match:
-        return match.group(1).strip("`_* "), None, match.group(3) or ""
-    return None, None, body
-
-
 def command_bootstrap(args: argparse.Namespace) -> int:
-    registry = Path(args.registry)
-    mappings = load_mappings(registry)
-    entities = load_entities(registry)
-    prior = load_yaml(CATALOG) if CATALOG.exists() else {}
-    exclusions = prior.get("exclusions") or []
-    excluded_refs = {row["ref"] for row in exclusions if row.get("ref")}
-    prior_items: dict[str, tuple[dict, int, dict]] = {}
-    for prior_section in prior.get("sections") or []:
-        for index, item in enumerate(prior_section.get("items") or []):
-            prior_items[item["registry_id"]] = (prior_section, index, item)
-    rows = parse_readme(ROOT / "README.md")
-    sections: OrderedDict[str, list[dict]] = OrderedDict()
-    section_meta: dict[str, dict] = {}
-    unresolved: list[dict] = []
-    seen_ids: set[str] = set()
-
-    for row in rows:
-        if row["ref"] in excluded_refs:
-            continue
-        registry_id = mappings.get(row["ref"])
-        if registry_id and registry_id in entities:
-            entity = entities[registry_id]
-            prior_item = prior_items.get(registry_id)
-            if entity.get("status") in DEFAULT_EXCLUDED_STATUSES and not (
-                prior_item and prior_item[2].get("include_inactive_reason")
-            ):
-                unresolved.append({**row, "registry_id": registry_id,
-                                   "reason": f"Registry status requires editorial review: {entity.get('status')}"})
-                continue
-            if registry_id in seen_ids:
-                unresolved.append({**row, "reason": f"duplicate registry_id: {registry_id}"})
-                continue
-            seen_ids.add(registry_id)
-            destination = prior_item[0]["id"] if prior_item else slugify(row["section"])
-            section_meta[destination] = prior_item[0] if prior_item else {"id": destination, "title": row["section"]}
-            item = dict(prior_item[2]) if prior_item else {"registry_id": registry_id}
-            sections.setdefault(destination, []).append(item)
-        else:
-            unresolved.append({**row, "reason": "no verified Registry mapping"})
-
-    # Preserve curated selections that cannot be reconstructed from a unique README
-    # reference (for example, the legacy README repeats the same label twice).
-    for registry_id, (prior_section, _index, item) in prior_items.items():
-        if registry_id not in seen_ids and registry_id in entities:
-            destination = prior_section["id"]
-            section_meta[destination] = prior_section
-            sections.setdefault(destination, []).append(dict(item))
-            seen_ids.add(registry_id)
-
-    document = {
-        "schema": prior.get("schema", "awesome-selection/v1"),
-        "registry_root": registry.as_posix(),
-        "generated_from": "README.md plus Registry map-aat-* mappings",
-        "publish_ready": prior.get("publish_ready", False),
-        "sections": [{**{k: v for k, v in section_meta[sid].items() if k != "items"}, "items": items}
-                     for sid, items in sections.items()],
-        "exclusions": exclusions,
-        "unresolved": unresolved,
-    }
-    if CATALOG.exists() and not args.force:
-        raise SystemExit(f"{CATALOG} already exists; pass --force to replace it")
-    save_yaml(CATALOG, document)
-    print(f"wrote {CATALOG}: {len(seen_ids)} selected, {len(unresolved)} unresolved")
+    """Initialize an unpublished selection once. Never reconstruct it from rendered text."""
+    if CATALOG.exists():
+        if args.force:
+            print("--force cannot replace a curated selection", file=sys.stderr)
+            return 1
+        current = load_yaml(CATALOG)
+        if (current.get("sections") == [] and current.get("publish_ready") is False
+                and current.get("schema") == "awesome-selection/v2"):
+            print("No selections yet. Add reviewed registry_id entries to catalog/selection.yaml.")
+            return 0
+        return command_check(args)
+    CATALOG.parent.mkdir(parents=True, exist_ok=True)
+    selection = dict(schema="awesome-selection/v2", registry_root=Path(args.registry).as_posix(),
+                     publish_ready=False, sections=[], exclusions=[], unresolved=[])
+    with CATALOG.open("x", encoding="utf-8") as stream:
+        yaml.safe_dump(selection, stream, allow_unicode=True, sort_keys=False)
+    print("Created empty selection. Add reviewed IDs and section guides before publication.")
     return 0
-
-
-def slugify(value: str) -> str:
-    value = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
-    return value or "section"
 
 
 def validate(selection: dict, entities: dict[str, dict]) -> tuple[list[str], list[str], list[tuple[dict, dict]]]:
@@ -191,6 +65,8 @@ def validate(selection: dict, entities: dict[str, dict]) -> tuple[list[str], lis
     selected: list[tuple[dict, dict]] = []
     seen: dict[str, str] = {}
     research_seen: set[tuple[str, str]] = set()
+    if not selection.get("sections"):
+        errors.append("An empty unpublished catalog cannot be rendered or published")
     errors.extend(validate_guides(load_guides(), selection))
 
     if selection.get("schema") not in {"awesome-selection/v1", "awesome-selection/v2"}:
@@ -267,28 +143,72 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
     def entry(entity: dict, *, chinese: bool = False) -> str:
         site = (entity.get("websites") or [""])[0]
         name = entity["name"]
-        line = f'- <a href="{site}" target="_blank">{name}</a>' if site else f"- **{name}**"
+        line = f"- [{name}]({site})" if site else f"- **{name}**"
         prose = zh_description(locale, entity["id"]) if chinese else entity.get("description")
         if prose:
-            line += f" - {prose}"
+            clean_prose = re.sub(r"\.{2,}$", ".", prose.strip())
+            line += f" - {clean_prose}"
         return line
 
-    body = ['<a href="README.md" target="_blank">English</a> | <a href="README-CN.md" target="_blank">中文</a>', "", "# Awesome AI Tools", "", "> A curated selection backed by AI Product Registry facts.", "", "## Contents", ""]
-    body_cn = ['<a href="README.md" target="_blank">English</a> | 中文', "", "# Awesome AI Tools", "", "> 由 AI Product Registry 客观事实驱动的精选 AI 工具目录。", "", "## 目录", ""]
+    body = [
+        "[English](README.md) | [中文](README-CN.md)",
+        "",
+        "# Awesome AI Tools: Curated AI Products & Infrastructure Directory",
+        "",
+        "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)",
+        "[![GitHub stars](https://img.shields.io/github/stars/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/stargazers)",
+        "[![Last commit](https://img.shields.io/github/last-commit/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/commits/main)",
+        "",
+        "> A curated directory of active AI models, developer tools, agents, and applications backed by **AI Product Registry** facts.",
+        "",
+        "- **Verified inclusion:** Every entry maps to an active Registry entity (or explicitly documented exception); inactive, shutdown, and unverified entries are excluded.",
+        "- **How to browse:** Jump to a category below, browse the flat [Product Index](INDEX.md), or switch to [中文版](README-CN.md).",
+        "- **Editorial disclosure:** Curated by Kostja (Alignify); inclusion, ordering, and optional section reading guides are editorial choices, separate from Registry product facts.",
+        "",
+        "## Contents",
+        "",
+    ]
+    body_cn = [
+        "[English](README.md) | 中文",
+        "",
+        "# Awesome AI Tools：精选 AI 产品与基础设施目录",
+        "",
+        "[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)",
+        "[![GitHub stars](https://img.shields.io/github/stars/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/stargazers)",
+        "[![Last commit](https://img.shields.io/github/last-commit/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/commits/main)",
+        "",
+        "> 由 **AI Product Registry** 客观事实驱动的精选 AI 模型、开发工具、Agent 与应用目录。",
+        "",
+        "- **实体核验收录：** 每条收录均绑定 Registry 核验实体，默认过滤已关停、收购或状态未明的工具。",
+        "- **浏览方式：** 按下方分类快速跳转，或查看平铺总表 [Product Index](INDEX.md) / [English](README.md)。",
+        "- **编辑披露：** 本目录由 Kostja（Alignify）维护，收录、排序与章节延伸阅读导览属于独立编辑选择，区别于 Registry 产品事实。",
+        "",
+        "## 目录",
+        "",
+    ]
     index = ["# Product Index", "", "Quick reference index of selected products.", "", "| Product | Category | Status |", "|---|---|---|"]
+    toc_en: list[str] = []
+    toc_cn: list[str] = []
+    group_links_en: list[str] = []
+    group_links_cn: list[str] = []
     seen_groups: set[str] = set()
     for group, title in grouped:
         sid = section_ids[(group, title)]
         gid = section_group_ids[(group, title)]
         if group and gid not in seen_groups:
-            body.append(f"- [{group}](#group-{gid})")
-            body_cn.append(f"- [{locale['groups'][gid]}](#group-{gid})")
+            group_links_en.append(f"[{group}](#group-{gid})")
+            group_links_cn.append(f"[{locale['groups'][gid]}](#group-{gid})")
+            toc_en.append(f"- [{group}](#group-{gid})")
+            toc_cn.append(f"- [{locale['groups'][gid]}](#group-{gid})")
             seen_groups.add(gid)
         indent = "  " if group else ""
-        body.append(f"{indent}- [{title}](#section-{sid})")
-        body_cn.append(f"{indent}- [{locale['sections'][sid]}](#section-{sid})")
-    body.append("")
-    body_cn.append("")
+        toc_en.append(f"{indent}- [{title}](#section-{sid})")
+        toc_cn.append(f"{indent}- [{locale['sections'][sid]}](#section-{sid})")
+    if group_links_en:
+        body += [" · ".join(group_links_en), ""]
+        body_cn += [" · ".join(group_links_cn), ""]
+    body += [f"<details>", f"<summary>Browse all {len(grouped)} sections</summary>", ""] + toc_en + ["", "</details>", ""]
+    body_cn += [f"<details>", f"<summary>展开全部 {len(grouped)} 个子分类目录</summary>", ""] + toc_cn + ["", "</details>", ""]
     last_group = None
     for (group, title), entities in grouped.items():
         if group and group != last_group:
@@ -312,16 +232,16 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
             name = f"[{entity['name']}]({site})" if site else entity["name"]
             index.append(f"| {name} | {title} | {entity.get('status', '')} |")
     body += [
-        "---", "", "## About", "",
+        "---", "", "## About & Contributing", "",
         "Curated and maintained by **[Kostja](https://alignify.co)**. Product facts are maintained in AI Product Registry; inclusion and placement are editorial choices for this list.", "",
-        "Contributions are welcome through [GitHub Issues](https://github.com/kostja94/awesome-ai-tools/issues) or **zyjstc@gmail.com**.", "",
+        "To suggest a tool or correction, please review the naming and verification rules in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a [GitHub Issue](https://github.com/kostja94/awesome-ai-tools/issues) or emailing **zyjstc@gmail.com**.", "",
         "## License", "", "This project is licensed under the [MIT License](LICENSE).", "",
         "## Acknowledgments", "", "Thanks to contributors and the AI community for their support and feedback.", "",
     ]
     body_cn += [
-        "---", "", "## 关于", "",
+        "---", "", "## 关于与贡献", "",
         "本目录由 **[Kostja](https://alignify.co)** 整理维护。产品事实在 AI Product Registry 中维护；本清单的收录与栏目位置属于编辑选择。", "",
-        "欢迎通过 [GitHub Issues](https://github.com/kostja94/awesome-ai-tools/issues) 或 **zyjstc@gmail.com** 提交建议。", "",
+        "如需推荐新工具或提交勘误，请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 中的命名与核验规范，再通过 [GitHub Issues](https://github.com/kostja94/awesome-ai-tools/issues) 或 **zyjstc@gmail.com** 提交。", "",
         "## 许可证", "", "本项目采用 [MIT 许可证](LICENSE)。", "",
         "## 致谢", "", "感谢贡献者与 AI 社区的支持和反馈。", "",
     ]
@@ -332,31 +252,68 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
     }
 
 
-def create_temp_run(retention: str) -> tuple[Path, Path]:
-    now = datetime.now(timezone(timedelta(hours=8)))
-    name = f"{now:%Y%m%d-%H%M%S}-awesome-ai-tools-catalog-{uuid.uuid4().hex[:6]}"
-    run_dir = TEMP_RUNS / name
-    work_dir = run_dir / "work"
-    work_dir.mkdir(parents=True, exist_ok=False)
-    manifest = {
-        "schema": "temp-run/v1",
-        "created_at": now.isoformat(timespec="seconds"),
-        "project": "awesome-ai-tools",
-        "task": "catalog-render",
-        "owner": "catalog.py",
-        "status": "running",
-        "retention": retention,
-        "source_root": ROOT.as_posix(),
-    }
-    save_yaml(run_dir / "manifest.yaml", manifest)
-    return run_dir, work_dir
+def run_manager():
+    """Resolve the trusted local manager only for render and publish."""
+    if os.name != "nt":
+        raise RuntimeError("Rendering requires the Windows temporary workspace manager")
+    key = "AGENT_TEMP_RUN_MANAGER"
+    location = os.environ.get(key)
+    if not location:
+        import winreg
+        try:
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as env:
+                location = winreg.QueryValueEx(env, key)[0]
+        except FileNotFoundError:
+            pass
+    path = Path(location or "")
+    if not path.is_absolute() or path.name != "temp_run.py" or not path.is_file():
+        raise RuntimeError(f"Set {key} to the absolute path of the trusted temp_run.py")
+    if path.resolve() != path or path.is_relative_to(ROOT) or path.drive.startswith("\\\\"):
+        raise RuntimeError("Expected an external local workspace manager without redirection")
+    return runpy.run_path(str(path))["execute"]
 
 
-def update_temp_status(run_dir: Path, status: str) -> None:
-    manifest_path = run_dir / "manifest.yaml"
-    manifest = load_yaml(manifest_path)
-    manifest["status"] = status
-    save_yaml(manifest_path, manifest)
+def output_documents(docs: dict[str, str], publish: bool) -> None:
+    if set(docs) != {"README.md", "README-CN.md", "INDEX.md"}:
+        raise ValueError("Unexpected catalog output set")
+    execute = run_manager()
+    run = execute(dict(op="new", project="awesome-ai-tools", owner="catalog.py",
+                       task="catalog-publish" if publish else "catalog-render",
+                       source=str(ROOT), session=os.environ.get("CODEX_THREAD_ID"),
+                       retention="delete-on-success" if publish else "delete-daily"))
+    auth = dict(path=run["Path"], token=run["Token"])
+    work = Path(run["Work"])
+    targets = []
+    try:
+        for name, text in docs.items():
+            with (work / name).open("xb") as stream:
+                stream.write(text.encode("utf-8"))
+        for name, text in docs.items():
+            if (work / name).read_bytes() != text.encode("utf-8"):
+                raise OSError(f"Preview verification failed for {name}")
+        if publish:
+            for name in docs:
+                target = ROOT / name
+                if os.path.lexists(target):
+                    info = target.lstat()
+                    if (not stat.S_ISREG(info.st_mode) or info.st_nlink != 1
+                            or info.st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT):
+                        raise OSError(f"Unsafe publish destination for {name}")
+                targets.append(str(target))
+            for name, text in docs.items():
+                (ROOT / name).write_bytes(text.encode("utf-8"))
+            for name, text in docs.items():
+                if (ROOT / name).read_bytes() != text.encode("utf-8"):
+                    raise OSError(f"Publication verification failed for {name}")
+    except Exception:
+        # All preview files are reproducible from the source catalog.
+        try:
+            execute(dict(op="failed", **auth))
+        except Exception as error:
+            print(f"Unable to record failure for {work.parent.name}: {error}", file=sys.stderr)
+        raise
+    execute(dict(op="verified", artifacts=targets, **auth))
+    print("published README.md, README-CN.md and INDEX.md" if publish else f"rendered preview to {work}")
 
 
 def command_check(args: argparse.Namespace, render: bool = False, publish: bool = False) -> int:
@@ -387,17 +344,7 @@ def command_check(args: argparse.Namespace, render: bool = False, publish: bool 
                 print(f"ERROR {message}")
             print(f"ERROR Chinese publication blocked: {len(locale_errors)} locale errors")
             return 1
-        docs = render_documents(selection, selected)
-        run_dir, work_dir = create_temp_run("delete-on-success" if publish else "delete-daily")
-        for name, text in docs.items():
-            (work_dir / name).write_text(text, encoding="utf-8", newline="\n")
-        update_temp_status(run_dir, "completed")
-        print(f"rendered preview to {work_dir}")
-        if publish:
-            for name in docs:
-                shutil.copyfile(work_dir / name, ROOT / name)
-            shutil.rmtree(run_dir)
-            print("published README.md, README-CN.md and INDEX.md")
+        output_documents(render_documents(selection, selected), publish)
     return 0
 
 
@@ -405,7 +352,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build Awesome AI Tools as a curated Registry projection")
     parser.add_argument("command", choices=("bootstrap", "check", "render", "publish"))
     parser.add_argument("--registry", default=str(DEFAULT_REGISTRY))
-    parser.add_argument("--force", action="store_true")
+    parser.add_argument("--force", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.command == "bootstrap":
         return command_bootstrap(args)
