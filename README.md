@@ -201,7 +201,7 @@ Model selection starts with [general-purpose LLM capabilities and evaluation tra
 
 ### Music Models
 
-- [Lyria](https://deepmind.google/models/lyria/) - Google DeepMind music-model family for generating vocal and instrumental audio.
+- [Lyria](https://deepmind.google/models/lyria/) - Google DeepMind music model family for generating and editing songs, lyrics and instrumental tracks.
 - [MusicGen](https://github.com/facebookresearch/audiocraft) - Meta's open-source music generation model, part of the AudioCraft repository.
 - [ACE-Step](https://github.com/ACE-Step/ACE-Step) - Music generation model series jointly developed by ACE Studio and StepFun.
 - [Eleven Music](https://elevenlabs.io/docs/overview/models) - Eleven Music model family for music generation tasks.
@@ -297,7 +297,7 @@ Model selection starts with [general-purpose LLM capabilities and evaluation tra
 
 [Model and application evaluation workflows](https://alignify.co/tools/evaluation) provide context for choosing benchmarks and testing tools.
 
-- [LMArena](https://lmarena.ai/) - Platform for blind side-by-side comparison and community voting on LLM responses, producing crowdsourced model rankings.
+- [LMArena](https://arena.ai/) - Platform for blind side-by-side comparison and community voting on LLM responses, producing crowdsourced model rankings.
 - [Braintrust](https://www.braintrust.dev) - Platform for evaluating and observing AI agents and LLM applications, including tracing, evaluations, and experimentation.
 - [Galileo](https://galileo.ai/) - Platform for evaluating and monitoring LLM and AI agent applications, covering hallucination, groundedness and agent-trajectory metrics.
 - [Phoenix](https://arize.com/phoenix) - LLM observability and agent evaluation platform from Arize, providing tracing, evaluation datasets and experiment tracking; source-available under the Elastic License 2.0.
@@ -350,7 +350,7 @@ Model selection starts with [general-purpose LLM capabilities and evaluation tra
 [AI coding workflows](https://alignify.co/tools/coding) span completion, editing and broader development assistance.
 
 - [GitHub Copilot](https://github.com/features/copilot) - GitHub's AI pair programmer, providing code completion and pull-request code review across GitHub.com, VS Code, JetBrains and other IDEs, GitHub CLI and GitHub Mobile.
-- [Cursor](https://cursor.com) - AI code editor with codebase-aware autocomplete, chat and agent modes for software development tasks.
+- [Grok Build](https://cursor.com) - Desktop AI code editor formerly named Cursor. The Grok Build desktop app retains the IDE and agent sessions under the unified coding brand.
 - [OpenAI Codex](https://openai.com/codex/) - OpenAI software-development agent for inspecting repositories, editing code, running commands and reviewing changes across supported developer interfaces.
 - [Devin](https://devin.ai) - Autonomous AI software engineer agent that plans and executes coding tasks such as bug fixes, refactors and code migrations.
 - [Replit](https://replit.com/) - Cloud-based IDE and development platform supporting coding, real-time collaboration and deployment, with an AI agent that builds apps from natural language.
@@ -540,7 +540,7 @@ For the filmmaking side of this section, [AI-assisted film production](https://a
 
 Speech applications include both [speech recognition and transcription](https://alignify.co/tools/speech-to-text) and [text-to-speech synthesis](https://alignify.co/tools/text-to-speech).
 
-- [ElevenLabs](https://elevenlabs.io) - Voice AI platform offering text-to-speech, voice cloning, dubbing and audio generation, with APIs and a large voice library across many languages. Feature: ElevenCreative Flows — ElevenLabs node-based creative canvas that chains image, video and audio models — including speech, sound effects and lip sync nodes — into reusable AI content pipelines. Feature: Voice Changer — ElevenLabs speech-to-spee
+- [ElevenLabs](https://elevenlabs.io) - Voice AI platform offering text-to-speech, voice cloning, dubbing and audio generation, with APIs and a multilingual voice library. Feature: ElevenCreative Flows — node-based canvas for reusable image, video and audio workflows including speech, sound effects and lip sync. Feature: Voice Changer — ElevenLabs speech-to-speech conversion for recorded audio.
 - [AssemblyAI](https://www.assemblyai.com/) - Speech-to-text and speech understanding API with real-time transcription, speaker identification and audio intelligence features.
 - [Amazon Polly](https://aws.amazon.com/polly/) - AWS text-to-speech API with 100+ voices in 40+ languages, SSML customization and a billion-parameter generative speech engine.
 - [OpenAI TTS](https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/) - OpenAI's text-to-speech API models for synthesizing speech in applications and voice pipelines.
@@ -638,7 +638,7 @@ For music creation within this section, [AI music-generation workflows](https://
 - [Perplexity Search API](https://docs.perplexity.ai/docs/search/quickstart) - Web retrieval API returning ranked results and extracted page text for application-controlled processing, separate from generated research answers.
 - [Ceramic.ai Search](https://www.ceramic.ai) - Lexical web search API for LLM applications and agents, returning search results from a pre-built index.
 - [Linkup](https://www.linkup.so) - Web data APIs for search, URL retrieval, sourced research and structured extraction.
-- [DeepSeek API](https://platform.deepseek.com) - Developer platform providing DeepSeek language model inference, standalone web search and page-fetching APIs.
+- [DeepSeek API](https://platform.deepseek.com) - Developer platform for DeepSeek model inference, web search, page retrieval, document recognition, speech transcription and speech synthesis.
 - [Doubao Search](https://docs.volcengine.com/docs/networked-search/networked-search?lang=zh) - Web search service from Volcengine exposing standalone search and model-integrated search interfaces.
 - [Baidu AI Search](https://cloud.baidu.com/doc/BAIDU_AI_SEARCH/index.html) - Baidu cloud service providing web retrieval and search-generated responses for AI applications.
 - [Kimi Search API](https://platform.kimi.ai) - Standalone web search and URL-fetching APIs from Kimi Open Platform.
@@ -794,7 +794,7 @@ For music creation within this section, [AI music-generation workflows](https://
 
 ### Model Access & Routing
 
-- [Amazon Bedrock](https://aws.amazon.com/bedrock/) - Single API to access multiple foundation models, enabling text, image, and multimodal inference Feature: Amazon Bedrock Guardrails — Amazon Bedrock capability combining content filters, denied topics, word filters, sensitive information filters, contextual grounding checks and Automated Reasoning checks, callable within Bedrock or standalone via the ApplyGuardrail API.
+- [Amazon Bedrock](https://aws.amazon.com/bedrock/) - Single API to access multiple foundation models, enabling text, image, and multimodal inference. Feature: Amazon Bedrock Guardrails — Amazon Bedrock capability combining content filters, denied topics, word filters, sensitive information filters, contextual grounding checks and Automated Reasoning checks, callable within Bedrock or standalone via the ApplyGuardrail API.
 - [OpenRouter](https://openrouter.ai/) - API platform offering unified access to a large catalog of language models from multiple providers through a single endpoint.
 - [Eden AI](https://www.edenai.co/) - Unified API platform providing access to a marketplace of AI models
 - [Not Diamond](https://www.notdiamond.ai) - Model router that selects which LLM should handle each request, used by coding agents and LLM applications to optimize cost, latency and quality.
@@ -1010,7 +1010,7 @@ For automation in this section, [workflow orchestration and integration](https:/
 ### Finance & Accounting
 
 - [Bill](https://www.bill.com/) - Financial operations platform for small and medium businesses, automatically handling invoice generation, payments, billing, expense management, and budget control.
-- [Rogo AI](https://rogo.com/) - AI analysis platform for financial institutions that automatically researches data, generates insights, and accelerates investment decisions.
+- [Rogo AI](https://rogo.com/) - AI platform for investment research, financial modeling and drafting documents using financial data and internal materials.
 - [Rillet](https://www.rillet.com/) - AI-native ERP system that automatically completes month-end closing, consolidation, GAAP reporting, and invoice processing.
 - [Samaya AI](https://samaya.ai/) - AI-powered knowledge discovery platform for financial services and investment banking domain experts
 - [Skit.ai](https://skit.ai/) - Voice and messaging automation for debt collection and accounts receivable teams.

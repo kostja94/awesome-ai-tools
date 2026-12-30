@@ -297,7 +297,7 @@
 
 [模型与应用评测流程](https://alignify.co/zh/tools/evaluation)提供了选择基准和测试工具的背景。
 
-- [LMArena](https://lmarena.ai/) - 让用户盲测并排比较 LLM 回答并投票的平台，汇总大众投票生成模型排行榜
+- [LMArena](https://arena.ai/) - 让用户盲测并排比较 LLM 回答并投票的平台，汇总大众投票生成模型排行榜
 - [Braintrust](https://www.braintrust.dev) - 对 AI agent 和 LLM 应用做评估与观测的平台，功能涵盖追踪、评估和实验
 - [Galileo](https://galileo.ai/) - 评估并监控 LLM 与 AI agent 应用的平台，覆盖幻觉、事实一致性（groundedness）和 agent 轨迹等指标
 - [Phoenix](https://arize.com/phoenix) - Arize 推出的 LLM 可观测与 agent 评估平台，包含追踪、评估数据集和实验跟踪；源码可获取，采用 Elastic License 2.0
@@ -350,7 +350,7 @@
 [AI 编程工具的工作流与适用场景](https://alignify.co/zh/tools/coding)涵盖补全、编辑及更广泛的开发辅助。
 
 - [GitHub Copilot](https://github.com/features/copilot) - GitHub 的 AI 结对编程助手，跨 GitHub.com、VS Code、JetBrains 等 IDE、GitHub CLI 与 GitHub Mobile 提供代码补全和 PR 代码审查
-- [Cursor](https://cursor.com) - AI 代码编辑器，自动补全理解整个代码库，另带 Chat 与 Agent 模式处理软件开发任务
+- [Grok Build](https://cursor.com) - AI 代码编辑器，自动补全理解整个代码库，另带 Chat 与 Agent 模式处理软件开发任务
 - [OpenAI Codex](https://openai.com/codex/) - OpenAI 的编码 Agent，在云端、IDE 和终端端到端完成软件工程任务，支持多 Agent 工作流、自定义技能和代码审查自动化
 - [Devin](https://devin.ai) - 自主执行编码任务的 AI 软件工程师 Agent，负责规划并完成缺陷修复、重构和代码迁移等工作
 - [Replit](https://replit.com/) - 云端 IDE 与开发平台，支持编程、实时协作和部署，内置可按自然语言构建应用的 AI Agent

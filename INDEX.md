@@ -142,7 +142,7 @@ Quick reference index of selected products.
 | [Nekuda](https://nekuda.ai/) | Agent Payments & Identity | active |
 | [Authing](https://www.authing.com/) | Agent Payments & Identity | active |
 | [Protegee AI](https://protegee.ai) | Agent Payments & Identity | active |
-| [LMArena](https://lmarena.ai/) | Agent & Model Evaluation | active |
+| [LMArena](https://arena.ai/) | Agent & Model Evaluation | active |
 | [Braintrust](https://www.braintrust.dev) | Agent & Model Evaluation | active |
 | [Galileo](https://galileo.ai/) | Agent & Model Evaluation | active |
 | [Phoenix](https://arize.com/phoenix) | Agent & Model Evaluation | active |
@@ -174,7 +174,7 @@ Quick reference index of selected products.
 | [Griptape](https://www.griptape.ai) | LLM & Agent Frameworks | active |
 | [Deepset](https://deepset.ai/) | LLM & Agent Frameworks | active |
 | [GitHub Copilot](https://github.com/features/copilot) | Coding Tools | active |
-| [Cursor](https://cursor.com) | Coding Tools | active |
+| [Grok Build](https://cursor.com) | Coding Tools | active |
 | [OpenAI Codex](https://openai.com/codex/) | Coding Tools | active |
 | [Devin](https://devin.ai) | Coding Tools | active |
 | [Replit](https://replit.com/) | Coding Tools | active |
