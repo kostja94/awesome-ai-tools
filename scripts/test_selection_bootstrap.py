@@ -9,6 +9,21 @@ import bootstrap_zh
 
 
 class SelectionBootstrap(unittest.TestCase):
+    def test_registry_workspace_and_override(self):
+        import registry_path as paths
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            (root / "data/entities").mkdir(parents=True)
+            with patch.object(paths, "workspace", return_value={"argument": lambda key: str(root) if key == paths.REGISTRY else None}):
+                self.assertEqual(paths.registry_path({"registry_root": paths.REGISTRY}), root)
+                with self.assertRaises(ValueError):
+                    paths.registry_path({"registry_root": "@CLIENTS_ROOT/wrong"})
+            self.assertEqual(paths.registry_path({}, str(root)), root)
+            with self.assertRaises(ValueError):
+                paths.registry_path({}, "relative")
+            with self.assertRaises(FileNotFoundError):
+                paths.registry_path({}, str(root / "missing"))
+
     def test_no_overwrite_or_readme_dependency(self):
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp) / "selection.yaml"

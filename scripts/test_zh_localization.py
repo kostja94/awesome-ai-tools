@@ -72,7 +72,7 @@ class ChineseLocalizationTests(unittest.TestCase):
         import catalog
 
         selection = catalog.load_yaml(catalog.CATALOG)
-        entities = catalog.load_entities(catalog.DEFAULT_REGISTRY)
+        entities = catalog.load_entities(catalog.registry_path(selection))
         errors, _, selected = catalog.validate(selection, entities)
         self.assertEqual(errors, [])
         docs = catalog.render_documents(selection, selected)

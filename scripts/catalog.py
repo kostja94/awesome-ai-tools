@@ -13,6 +13,10 @@ from pathlib import Path
 
 import yaml
 
+if __name__ == "__main__" and sys.flags.isolated:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from registry_path import REGISTRY, registry_path
 from section_guides import load_guides, validate_guides
 from purpose_projection import audit as audit_purpose_projection, RESEARCH_REFERENCE_SECTION
 from zh_localization import description as zh_description, load_locale, validate_locale
@@ -20,7 +24,6 @@ from zh_localization import description as zh_description, load_locale, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "selection.yaml"
-DEFAULT_REGISTRY = Path(r"E:\data\ai-product-registry")
 ALLOWED_TYPES = {
     "product", "model-version"
 }
@@ -51,7 +54,7 @@ def command_bootstrap(args: argparse.Namespace) -> int:
             return 0
         return command_check(args)
     CATALOG.parent.mkdir(parents=True, exist_ok=True)
-    selection = dict(schema="awesome-selection/v2", registry_root=Path(args.registry).as_posix(),
+    selection = dict(schema="awesome-selection/v2", registry_root=REGISTRY,
                      publish_ready=False, sections=[], exclusions=[], unresolved=[])
     with CATALOG.open("x", encoding="utf-8") as stream:
         yaml.safe_dump(selection, stream, allow_unicode=True, sort_keys=False)
@@ -318,7 +321,7 @@ def output_documents(docs: dict[str, str], publish: bool) -> None:
 
 def command_check(args: argparse.Namespace, render: bool = False, publish: bool = False) -> int:
     selection = load_yaml(CATALOG)
-    registry = Path(args.registry or selection.get("registry_root") or DEFAULT_REGISTRY)
+    registry = registry_path(selection, args.registry)
     entities = load_entities(registry)
     errors, warnings, selected = validate(selection, entities)
     for message in warnings:
@@ -351,7 +354,7 @@ def command_check(args: argparse.Namespace, render: bool = False, publish: bool 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build Awesome AI Tools as a curated Registry projection")
     parser.add_argument("command", choices=("bootstrap", "check", "render", "publish"))
-    parser.add_argument("--registry", default=str(DEFAULT_REGISTRY))
+    parser.add_argument("--registry", help="Explicit absolute path to read-only Registry")
     parser.add_argument("--force", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.command == "bootstrap":

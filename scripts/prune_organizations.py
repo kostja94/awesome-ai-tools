@@ -12,6 +12,12 @@ from pathlib import Path
 
 import yaml
 
+import sys
+
+if __name__ == "__main__" and sys.flags.isolated:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from registry_path import registry_path
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SELECTION = ROOT / "catalog" / "selection.yaml"
@@ -22,7 +28,7 @@ def main() -> int:
     parser.add_argument("--apply", action="store_true")
     args = parser.parse_args()
     selection = yaml.safe_load(SELECTION.read_text(encoding="utf-8"))
-    registry = Path(selection["registry_root"])
+    registry = registry_path(selection)
     types = {
         item["id"]: item["type"]
         for path in (registry / "data" / "entities").glob("*/*.json")

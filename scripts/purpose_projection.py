@@ -13,6 +13,12 @@ from pathlib import Path
 
 import yaml
 
+import sys
+
+if __name__ == "__main__" and sys.flags.isolated:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from registry_path import registry_path
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SELECTION = ROOT / "catalog" / "selection.yaml"
@@ -38,7 +44,7 @@ SECTION_CATEGORIES = {
     "llm-frameworks": "llm-framework",
     "agent-payments-identity": "agent-payments auth",
     "agent-evaluation": "model-evaluation",
-    "coding-tools": "coding coding-task-execution code-completion code-security developer-environment software-testing sre-incident-response terminal-tools",
+    "coding-tools": "coding source-hosting coding-task-execution code-completion code-security developer-environment software-testing sre-incident-response terminal-tools",
     "app-builders": "app-builder ui-code-generation website-builder",
     "developer-platforms": "developer-platform",
     "image-creation-editing": "image-generation image-editing",
@@ -58,7 +64,7 @@ SECTION_CATEGORIES = {
     "model-access": "model-routing",
     "model-hubs": "model-hub",
     "model-runtime-tools": "model-runtime",
-    "data-platforms": "data-analytics data-annotation data-infrastructure data-orchestration data-tools data-viz synthetic-data spreadsheet",
+    "data-platforms": "recognition data-analytics data-annotation data-infrastructure data-orchestration data-tools data-viz synthetic-data spreadsheet",
     "documents-knowledge": "knowledge-management documentation pdf-tools",
     "meeting-notes": "meeting-notes",
     "productivity-automation": "project-management forms scheduling collaborative-workspace workspace-assistant task-execution automation rpa",
@@ -143,7 +149,7 @@ def main() -> int:
     args = parser.parse_args()
     selection = yaml.safe_load(SELECTION.read_text(encoding="utf-8"))
     navigation = yaml.safe_load(NAVIGATION.read_text(encoding="utf-8"))
-    registry = Path(selection["registry_root"])
+    registry = registry_path(selection)
     entities = {e["id"]: e for path in (registry / "data" / "entities").glob("*/*.json")
                 for e in [json.loads(path.read_text(encoding="utf-8"))]}
     all_categories = {cat for section in selection["sections"] for item in section["items"]

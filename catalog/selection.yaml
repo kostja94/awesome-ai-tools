@@ -1,5 +1,5 @@
 schema: awesome-selection/v2
-registry_root: E:/data/ai-product-registry
+registry_root: "@DATA_ROOT/ai-product-registry"
 generated_from: Registry facts plus catalog/navigation.yaml editorial crosswalk
 sections:
 - id: language-models

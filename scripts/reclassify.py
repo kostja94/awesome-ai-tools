@@ -9,6 +9,12 @@ from pathlib import Path
 
 import yaml
 
+import sys
+
+if __name__ == "__main__" and sys.flags.isolated:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from registry_path import registry_path
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SELECTION = ROOT / "catalog" / "selection.yaml"
@@ -109,7 +115,7 @@ def main() -> int:
     args = parser.parse_args()
     selection = read_yaml(SELECTION)
     navigation = read_yaml(NAVIGATION)
-    entities = load_entities(Path(selection["registry_root"]))
+    entities = load_entities(registry_path(selection))
     if selection.get("schema") == "awesome-selection/v2":
         expected = {section["id"]: (group["id"], group["title"], section["title"])
                     for group in navigation.get("groups") or [] for section in group.get("sections") or []}

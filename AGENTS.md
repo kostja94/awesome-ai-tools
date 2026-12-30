@@ -16,6 +16,8 @@ Maintain source data and rendering rules in:
 
 Use `catalog/selection.yaml` as the sole inclusion list. Add reviewed Registry IDs there. `catalog.py bootstrap` creates an empty unpublished selection only when absent and checks an existing selection. `bootstrap_zh.py` initializes a missing locale and reports gaps by ID for manual review. Neither command imports generated READMEs or rewrites curated records. Run both checks before publishing.
 
+On Mac and Windows, scripts/registry_path.py resolves the logical Registry using the managed workspace. For a standalone catalog check use --registry with an absolute Registry root. Missing sources stop validation. Rendering and publication still require the Windows temporary workspace manager.
+
 Run from the repository root (`scripts/` tests import from `scripts/`):
 
 ```bash
@@ -29,6 +31,6 @@ python scripts/catalog.py publish
 
 ## Editorial & SSOT Boundaries
 
-- **Registry is the product-fact SSOT** (`E:\data\ai-product-registry` default): Do not invent product facts, websites, or unverified claims inside `catalog/*.yaml` or rendered templates.
+- **Registry is the product-fact SSOT** (`@DATA_ROOT/ai-product-registry` default): Do not invent product facts, websites, or unverified claims inside `catalog/*.yaml` or rendered templates.
 - **Keep reading guides scoped**: Only add `section-guides.yaml` entries keyed by existing section IDs with descriptive anchor text (no generic `"click here"` anchors; verify target Alignify routes first).
 - **Never commit secrets or unreviewed candidates**: Keep API keys, workstation-only secrets, and unapproved machine translations out of published outputs.
