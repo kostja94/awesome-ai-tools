@@ -1237,9 +1237,9 @@ For character-based interaction, [character chat and role-playing applications](
 - [Joyland](https://www.joyland.ai) - Platform for creating and chatting with custom AI characters, including anime-style companions, interactive stories and roleplay, plus a community character library.
 - [Moescape AI](https://moescape.ai/) - Anime-focused AI platform combining character chat, image generation, and character creation; rebranded from Yodayo to Moescape in 2024.
 - [ChatOn](https://chaton.ai/) - AI chat assistant mobile app combining conversational models with image generation, web search, document processing and writing-tone tools for writing and productivity tasks.
-- [Nova](https://novaapp.ai) - Cross-platform AI chat assistant built on GPT-4o and Gemini models, offering question answering, writing help and proofreading.
+- [Nova](https://novaapp.ai) - Cross-device assistant for asking questions, drafting text and producing visual content with multiple AI models. Listed in the HubX portfolio.
 - [ChatBox](https://chatboxai.app/) - Cross-platform AI client handling conversations, documents, images, and code, assisting with writing and productivity
-- [Genie](https://chatbotai.com/) - AI chat assistant integrating GPT-4o, Gemini, and other models for writing, customer service, and other use cases.
+- [Genie](https://chatbotai.com/) - AI assistant for answering questions, drafting and rewriting text and working with multiple AI models in a chat interface.
 
 <a id="group-industry-solutions"></a>
 
@@ -1256,7 +1256,7 @@ For character-based interaction, [character chat and role-playing applications](
 - [Helsing](https://helsing.ai/) - Developing AI-driven autonomous military systems including combat and underwater drones for democratic nations
 - [Shield AI](https://shield.ai/) - Defense technology company developing autonomous AI flight systems (Nova, V-BAT) for tactical reconnaissance and operations
 - [Placer.ai](https://www.placer.ai/) - Location analytics platform providing offline foot traffic, business district, and competitive intelligence, visualizing visitor trends
-- [PictureThis](https://www.picturethisai.com) - Plant identification app that recognizes plant species from photos and provides disease diagnosis and care guidance.
+- [PictureThis](https://www.picturethisai.com) - Mobile plant identification assistant that processes photos to identify species, suggest diagnoses and give care guidance.
 - [HomeLight](https://www.homelight.com/) - US real estate platform that matches home buyers and sellers with agents and offers cash-purchase and buy-before-you-sell services.
 - [Carbyne](https://carbyne.com/) - Cloud-native communication platform for emergency response centers with real-time location and video interaction to improve rescue efficiency
 - [Altana](https://altana.ai/) - Global supply chain data platform with AI-driven risk visualization, compliance, and cost optimization
