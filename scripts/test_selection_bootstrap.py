@@ -9,6 +9,21 @@ import bootstrap_zh
 
 
 class SelectionBootstrap(unittest.TestCase):
+    @unittest.skipUnless(catalog.os.name == "nt", "Windows render manager")
+    def test_render_manager_uses_workspace(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp).resolve() / "temp_run.py"
+            path.write_text("execute = 'official'", encoding="utf8")
+            def resolve(key, relative):
+                self.assertEqual((key, relative), ("AGENT_ROOT", "agents/infrastructure/temp-run/temp_run.py"))
+                return path
+            with patch.object(catalog, "workspace", return_value={"resolve": resolve}), patch.dict(
+                    catalog.os.environ, AGENT_TEMP_RUN_MANAGER="stale"):
+                self.assertEqual(catalog.run_manager(), "official")
+                path.unlink()
+                with self.assertRaises(RuntimeError):
+                    catalog.run_manager()
+
     def test_registry_workspace_and_override(self):
         import registry_path as paths
         with tempfile.TemporaryDirectory() as tmp:

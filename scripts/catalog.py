@@ -16,7 +16,7 @@ import yaml
 if __name__ == "__main__" and sys.flags.isolated:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from registry_path import REGISTRY, registry_path
+from registry_path import REGISTRY, registry_path, workspace
 from section_guides import load_guides, validate_guides
 from purpose_projection import audit as audit_purpose_projection, RESEARCH_REFERENCE_SECTION
 from zh_localization import description as zh_description, load_locale, validate_locale
@@ -259,18 +259,10 @@ def run_manager():
     """Resolve the trusted local manager only for render and publish."""
     if os.name != "nt":
         raise RuntimeError("Rendering requires the Windows temporary workspace manager")
-    key = "AGENT_TEMP_RUN_MANAGER"
-    location = os.environ.get(key)
-    if not location:
-        import winreg
-        try:
-            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as env:
-                location = winreg.QueryValueEx(env, key)[0]
-        except FileNotFoundError:
-            pass
-    path = Path(location or "")
-    if not path.is_absolute() or path.name != "temp_run.py" or not path.is_file():
-        raise RuntimeError(f"Set {key} to the absolute path of the trusted temp_run.py")
+    # Already-running shells can retain an obsolete manager in their environment.
+    path = workspace()["resolve"]("AGENT_ROOT", "agents/infrastructure/temp-run/temp_run.py")
+    if not path.is_absolute() or not path.is_file():
+        raise RuntimeError("Missing temporary workspace manager in the execution repository")
     if path.resolve() != path or path.is_relative_to(ROOT) or path.drive.startswith("\\\\"):
         raise RuntimeError("Expected an external local workspace manager without redirection")
     return runpy.run_path(str(path))["execute"]

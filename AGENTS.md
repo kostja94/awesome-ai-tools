@@ -16,7 +16,7 @@ Maintain source data and rendering rules in:
 
 Use `catalog/selection.yaml` as the sole inclusion list. Add reviewed Registry IDs there. `catalog.py bootstrap` creates an empty unpublished selection only when absent and checks an existing selection. `bootstrap_zh.py` initializes a missing locale and reports gaps by ID for manual review. Neither command imports generated READMEs or rewrites curated records. Run both checks before publishing.
 
-On Mac and Windows, scripts/registry_path.py resolves the logical Registry using the managed workspace. For a standalone catalog check use --registry with an absolute Registry root. Missing sources stop validation. Rendering and publication still require the Windows temporary workspace manager.
+On Mac and Windows, scripts/registry_path.py resolves the logical Registry using the managed workspace. For a standalone catalog check use --registry with an absolute Registry root. Missing sources stop validation. Rendering and publication resolve the Windows temporary workspace manager through the managed workspace, independent of shell environment overrides.
 
 Run from the repository root (`scripts/` tests import from `scripts/`):
 
