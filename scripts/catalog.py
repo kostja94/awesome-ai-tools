@@ -162,7 +162,7 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
         "[![GitHub stars](https://img.shields.io/github/stars/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/stargazers)",
         "[![Last commit](https://img.shields.io/github/last-commit/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/commits/main)",
         "",
-        "> A curated directory of active AI models, developer tools, agents, and applications backed by **AI Product Registry** facts.",
+        "> A curated directory of active AI models, developer tools, agents, and applications backed by **Citatlas** facts.",
         "",
         "- **Verified inclusion:** Every entry maps to an active Registry entity (or explicitly documented exception); inactive, shutdown, and unverified entries are excluded.",
         "- **How to browse:** Jump to a category below, browse the flat [Product Index](INDEX.md), or switch to [中文版](README-CN.md).",
@@ -180,7 +180,7 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
         "[![GitHub stars](https://img.shields.io/github/stars/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/stargazers)",
         "[![Last commit](https://img.shields.io/github/last-commit/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/commits/main)",
         "",
-        "> 由 **AI Product Registry** 客观事实驱动的精选 AI 模型、开发工具、Agent 与应用目录。",
+        "> 由 **Citatlas** 客观事实驱动的精选 AI 模型、开发工具、Agent 与应用目录。",
         "",
         "- **实体核验收录：** 每条收录均绑定 Registry 核验实体，默认过滤已关停、收购或状态未明的工具。",
         "- **浏览方式：** 按下方分类快速跳转，或查看平铺总表 [Product Index](INDEX.md) / [English](README.md)。",
@@ -236,14 +236,14 @@ def render_documents(selection: dict, selected: list[tuple[dict, dict]]) -> dict
             index.append(f"| {name} | {title} | {entity.get('status', '')} |")
     body += [
         "---", "", "## About & Contributing", "",
-        "Curated and maintained by **[Kostja](https://alignify.co)**. Product facts are maintained in AI Product Registry; inclusion and placement are editorial choices for this list.", "",
+        "Curated and maintained by **[Kostja](https://alignify.co)**. Product facts are maintained in Citatlas; inclusion and placement are editorial choices for this list.", "",
         "To suggest a tool or correction, please review the naming and verification rules in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a [GitHub Issue](https://github.com/kostja94/awesome-ai-tools/issues) or emailing **zyjstc@gmail.com**.", "",
         "## License", "", "This project is licensed under the [MIT License](LICENSE).", "",
         "## Acknowledgments", "", "Thanks to contributors and the AI community for their support and feedback.", "",
     ]
     body_cn += [
         "---", "", "## 关于与贡献", "",
-        "本目录由 **[Kostja](https://alignify.co)** 整理维护。产品事实在 AI Product Registry 中维护；本清单的收录与栏目位置属于编辑选择。", "",
+        "本目录由 **[Kostja](https://alignify.co)** 整理维护。产品事实在 Citatlas 中维护；本清单的收录与栏目位置属于编辑选择。", "",
         "如需推荐新工具或提交勘误，请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 中的命名与核验规范，再通过 [GitHub Issues](https://github.com/kostja94/awesome-ai-tools/issues) 或 **zyjstc@gmail.com** 提交。", "",
         "## 许可证", "", "本项目采用 [MIT 许可证](LICENSE)。", "",
         "## 致谢", "", "感谢贡献者与 AI 社区的支持和反馈。", "",

@@ -17,8 +17,8 @@ class SelectionBootstrap(unittest.TestCase):
             def resolve(key, relative):
                 self.assertEqual((key, relative), ("AGENT_ROOT", "agents/infrastructure/temp-run/temp_run.py"))
                 return path
-            with patch.object(catalog, "workspace", return_value={"resolve": resolve}), patch.dict(
-                    catalog.os.environ, AGENT_TEMP_RUN_MANAGER="stale"):
+            with patch.object(catalog, "workspace", return_value={"resolve": resolve}), patch.object(
+                    catalog.os, "environ", dict(catalog.os.environ, AGENT_TEMP_RUN_MANAGER="stale")):
                 self.assertEqual(catalog.run_manager(), "official")
                 path.unlink()
                 with self.assertRaises(RuntimeError):

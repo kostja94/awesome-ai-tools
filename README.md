@@ -6,7 +6,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/kostja94/awesome-ai-tools)](https://github.com/kostja94/awesome-ai-tools/commits/main)
 
-> A curated directory of active AI models, developer tools, agents, and applications backed by **AI Product Registry** facts.
+> A curated directory of active AI models, developer tools, agents, and applications backed by **Citatlas** facts.
 
 - **Verified inclusion:** Every entry maps to an active Registry entity (or explicitly documented exception); inactive, shutdown, and unverified entries are excluded.
 - **How to browse:** Jump to a category below, browse the flat [Product Index](INDEX.md), or switch to [中文版](README-CN.md).
@@ -1353,7 +1353,7 @@ For character-based interaction, [character chat and role-playing applications](
 
 ## About & Contributing
 
-Curated and maintained by **[Kostja](https://alignify.co)**. Product facts are maintained in AI Product Registry; inclusion and placement are editorial choices for this list.
+Curated and maintained by **[Kostja](https://alignify.co)**. Product facts are maintained in Citatlas; inclusion and placement are editorial choices for this list.
 
 To suggest a tool or correction, please review the naming and verification rules in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a [GitHub Issue](https://github.com/kostja94/awesome-ai-tools/issues) or emailing **zyjstc@gmail.com**.
 

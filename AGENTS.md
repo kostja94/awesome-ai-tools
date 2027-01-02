@@ -31,6 +31,6 @@ python scripts/catalog.py publish
 
 ## Editorial & SSOT Boundaries
 
-- **Registry is the product-fact SSOT** (`@DATA_ROOT/ai-product-registry` default): Do not invent product facts, websites, or unverified claims inside `catalog/*.yaml` or rendered templates.
+- **Registry is the product-fact SSOT** (`@PROJECTS_ROOT/Citatlas/database` default): Do not invent product facts, websites, or unverified claims inside `catalog/*.yaml` or rendered templates.
 - **Keep reading guides scoped**: Only add `section-guides.yaml` entries keyed by existing section IDs with descriptive anchor text (no generic `"click here"` anchors; verify target Alignify routes first).
 - **Never commit secrets or unreviewed candidates**: Keep API keys, workstation-only secrets, and unapproved machine translations out of published outputs.

@@ -1,6 +1,6 @@
 # Contributing to Awesome AI Tools
 
-> Product facts are maintained in AI Product Registry. This repository maintains the curated inclusion set, categories, and order in `catalog/selection.yaml`; `README.md`, `README-CN.md`, and `INDEX.md` are generated outputs. New submissions must be matched to a verified Registry entity before publication.
+> Product facts are maintained in Citatlas. This repository maintains the curated inclusion set, categories, and order in `catalog/selection.yaml`; `README.md`, `README-CN.md`, and `INDEX.md` are generated outputs. New submissions must be matched to a verified Registry entity before publication.
 
 Thank you for your interest in contributing to Awesome AI Tools! This document provides guidelines and instructions for contributing.
 
@@ -12,7 +12,7 @@ Section reading context is maintained only in `catalog/section-guides.yaml`, key
 
 1. **Check if the product already exists**
    - Search the README.md and INDEX.md to ensure the product hasn't been added
-   - Search AI Product Registry and identify the stable `registry_id`
+   - Search Citatlas and identify the stable `registry_id`
 
 2. **Create a new Issue**
    - Go to the [Issues](https://github.com/kostja94/awesome-ai-tools/issues) page

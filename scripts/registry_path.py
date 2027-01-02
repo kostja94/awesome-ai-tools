@@ -3,7 +3,7 @@ from pathlib import Path
 import runpy
 import sys
 
-REGISTRY = "@DATA_ROOT/ai-product-registry"
+REGISTRY = "@PROJECTS_ROOT/Citatlas/database"
 
 
 def workspace():
